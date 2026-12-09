@@ -328,12 +328,17 @@ function vComp(){
 function vProfile(id){
   const c=compById(id);if(!c)return `<p class="msg warn">${lang!=='zh'?E('Not found.'):'未找到该公司。'}</p>`;
   const prods=data().prods.filter(p=>p.mfr===id);
-  const f=(k,lz,le)=>`<dt>${esc(lang==='zh'?lz:E(le))}</dt><dd>${c[k]==null||L(c[k])===''?`<span class="na">${esc(t('na'))}</span>`:esc(L(c[k]))}</dd>`;
-  const link=u=>{const s=L(u);return /^https?:\/\//.test(s)?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>`:s?esc(s):`<span class="na">${esc(t('na'))}</span>`};
+  const fsrc=k=>c.fs&&c.fs[k]?` <span class="srcs">${srcLink(c.fs[k])}</span>`:'';
+  const isND=v=>/^(未公开|不适用)/.test(L(v))||/^(Not disclosed|Not applicable)/.test((v&&v.en)||'');
+  const f=(k,lz,le)=>`<dt>${esc(lang==='zh'?lz:E(le))}</dt><dd>${c[k]==null||L(c[k])===''?`<span class="na">${esc(t('na'))}</span>`:isND(c[k])?`<span class="na">${esc(L(c[k]))}</span>`:esc(L(c[k]))+fsrc(k)}</dd>`;
+  const link=u=>{const s=L(u);const m=s.match(/^https?:\/\/[^\s（(]+/);return m?`<a href="${esc(m[0])}" target="_blank" rel="noopener">${esc(m[0])}</a>${esc(s.slice(m[0].length))}${fsrc('web')}`:s?esc(s):`<span class="na">${esc(t('na'))}</span>`};
+  const PF=['web','wechat','linkedin','contact','hq','owner','founded','employees','rd','capacity','model','industries','lines','depth','diff','certs','export','channels','support','pricing','perception'];
+  const filled=PF.filter(k=>c[k]!=null&&L(c[k])!==''&&!isND(c[k])).length,sourced=PF.filter(k=>c.fs&&c.fs[k]).length;
   return `<p class="note"><a href="#competitors">← ${esc(t('comp'))}</a></p>
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between"><div><h1>${esc(nm(c))}</h1><p class="lede">${esc(lang!=='zh'?c.name.zh:c.name.en||'')}</p></div>
    <div class="filters">${c.self?'':clsTag(c.cls)}${c.threat?tag(c.threat,(lang!=='zh'?E('Threat: '):'威胁：')+t('t_'+c.threat)):''}<button class="btn small" data-flag="${esc('c:'+c.id)}">${esc(t('flag'))}</button></div></div>
   <p style="max-width:80ch;font-size:16px">${esc(L(c.summary))}</p>
+  <p class="note">${lang!=='zh'?E`Profile completeness: ${filled} of ${PF.length} fields filled, ${sourced} with a field-level source. Fields marked “not disclosed” were searched and not found.`:`档案完整度：${PF.length} 个字段中已填 ${filled} 个，其中 ${sourced} 个标注了逐项来源。标为“未公开”的字段已查找但未找到。`}</p>
   ${c.threatWhy?`<div class="msg${c.threat==='high'?' warn':''}"><b>${lang!=='zh'?E('Threat rating rationale'):'威胁评级理由'}${CO()}</b>${esc(L(c.threatWhy))}</div>`:''}
   <div class="prof"><div>
    <h2>${lang!=='zh'?E('Profile'):'公司档案'}</h2>
