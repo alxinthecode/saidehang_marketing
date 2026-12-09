@@ -1,0 +1,9603 @@
+{
+"meta": {
+"built": "2026-12-08",
+"version": "1.0",
+"note": {
+"zh": "初版数据：仅使用公开来源。数值均为厂商声明或论文/媒体数据，除非标注“独立验证”。未找到的数据标为“未公开”。",
+"en": "First release, public sources only. Figures are manufacturer claims or paper/media data unless marked independently verified. Missing data is marked Not publicly available."
+}
+},
+"sources": [
+{
+"id": "S1",
+"t": "Cedrat — DTT35XS-SGS product page",
+"u": "https://cedrat-technologies.com/produit/dtt35xs-sgs/",
+"pub": "Cedrat Technologies",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S2",
+"t": "Cedrat — Fine & fast steering mirrors brochure (PDF)",
+"u": "https://cedrat-technologies.com/wp-content/uploads/2023/03/Brochure-FSM.pdf",
+"pub": "Cedrat Technologies",
+"d": "2023-03",
+"k": "official"
+},
+{
+"id": "S3",
+"t": "Cedrat — DTT15XS-SG datasheet",
+"u": "https://cedrat-technologies.com/wp-content/uploads/products/datasheets/DTT15XS-SG.pdf",
+"pub": "Cedrat Technologies",
+"d": "2022-08",
+"k": "official"
+},
+{
+"id": "S4",
+"t": "Cedrat — DTT35XS-SG product page",
+"u": "https://cedrat-technologies.com/produit/dtt35xs-sg/",
+"pub": "Cedrat Technologies",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S5",
+"t": "DirectIndustry — Cedrat APA400MML",
+"u": "https://www.directindustry.com/prod/cedrat-technologies/product-54728-1461951.html",
+"pub": "DirectIndustry",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S6",
+"t": "DirectIndustry — Cedrat APA600M",
+"u": "https://directindustry.com/prod/cedrat-technologies/product-54728-1461861.html",
+"pub": "DirectIndustry",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S7",
+"t": "DirectIndustry — Cedrat APA60S (incl. LASER World of Photonics China 2025 booth)",
+"u": "https://directindustry.com/prod/cedrat-technologies/product-54728-407645.html",
+"pub": "DirectIndustry",
+"d": "2025",
+"k": "listing"
+},
+{
+"id": "S8",
+"t": "DirectIndustry — Cedrat APA500L",
+"u": "https://directindustry.com/prod/cedrat-technologies/product-54728-1461991.html",
+"pub": "DirectIndustry",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S9",
+"t": "DirectIndustry — Cedrat APA120ML",
+"u": "https://www.directindustry.com/prod/cedrat-technologies/product-54728-1461957.html",
+"pub": "DirectIndustry",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S10",
+"t": "Cedrat — PPA80L catalogue page",
+"u": "https://pdf.directindustry.com/pdf/cedrat-technologies/ppa80l/54728-846227.html",
+"pub": "Cedrat Technologies",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S11",
+"t": "Laluc et al., Piezo technology in synchrotron (MEDSI 2018)",
+"u": "https://epaper.kek.jp/medsi2018/papers/thopma01.pdf",
+"pub": "MEDSI / JACoW",
+"d": "2018",
+"k": "paper"
+},
+{
+"id": "S12",
+"t": "Cedrat — CA45 catalogue",
+"u": "https://pdf.directindustry.com/pdf/cedrat-technologies/ca45/54728-818393.html",
+"pub": "Cedrat Technologies",
+"d": "2017-03",
+"k": "official"
+},
+{
+"id": "S13",
+"t": "Cedrat — UC45 catalogue",
+"u": "https://pdf.directindustry.com/pdf/cedrat-technologies/uc45/54728-818347.html",
+"pub": "Cedrat Technologies",
+"d": "2016-04",
+"k": "official"
+},
+{
+"id": "S14",
+"t": "赛得航科技 官网 saidehang.com",
+"u": "https://saidehang.com/",
+"pub": "赛得航科技（上海）",
+"d": "2026-09-22 (modified)",
+"k": "official"
+},
+{
+"id": "S15",
+"t": "DirectIndustry Trends — Cedrat DTT35XS / company note",
+"u": "https://trends.directindustry.com/cedrat-technologies/project-54728-177882.html",
+"pub": "DirectIndustry",
+"d": "n/a",
+"k": "listing"
+},
+{
+"id": "S16",
+"t": "职友集 — 哈尔滨芯明天科技有限公司 公司简介与招聘",
+"u": "https://en.jobui.com/company/8294133/",
+"pub": "职友集 jobui",
+"d": "2026-12-08 (accessed)",
+"k": "media"
+},
+{
+"id": "S17",
+"t": "CoreMorrow — Fast steering mirrors / piezo tilt platform page",
+"u": "http://www.coremorrow.com/en/proshow-20-295-1.html",
+"pub": "CoreMorrow 芯明天",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S18",
+"t": "CoreMorrow — Piezo tilt platform/FSM aids satellite breakthroughs (news)",
+"u": "http://www.coremorrow.com/en/newsshow-66-1232-1.html",
+"pub": "CoreMorrow 芯明天",
+"d": "c. 2025-07",
+"k": "official"
+},
+{
+"id": "S19",
+"t": "Made-in-China — CoreMorrow piezo tip tilt platform listing",
+"u": "https://xmtkj2012.en.made-in-china.com/product/VwXAPlJjhipU/China-CoreMorrow-Piezo-Tip-Tilt-Platform-for-Optical-Beam-Deflection.html",
+"pub": "Made-in-China",
+"d": "c. 2022",
+"k": "listing"
+},
+{
+"id": "S20",
+"t": "新思界 — 压电快反镜应用空间广阔 芯明天拥有宇航级供应能力",
+"u": "http://www.newsijie.com/chanye/dianzidianqi/jujiao/2024/1115/11348448.html",
+"pub": "新思界产业研究中心",
+"d": "2024-11-15",
+"k": "report"
+},
+{
+"id": "S21",
+"t": "新思界 — 快速控制反射镜（FSM）应用价值高",
+"u": "http://www.newsijie.com/chanye/dianzidianqi/jujiao/2024/1115/11348447.html",
+"pub": "新思界产业研究中心",
+"d": "2024-11-15",
+"k": "report"
+},
+{
+"id": "S22",
+"t": "新思界 — 音圈快反镜 我国布局企业逐渐增多",
+"u": "http://www.newsijie.com/chanye/dianzidianqi/jujiao/2026/0202/11362389.html",
+"pub": "新思界产业研究中心",
+"d": "2026-02-02",
+"k": "report"
+},
+{
+"id": "S23",
+"t": "聚亿信息咨询 — 2025年全球压电快反镜市场调查研究报告（摘要）",
+"u": "https://caifuhao.eastmoney.com/news/20250604135223514738540",
+"pub": "东方财富 财富号",
+"d": "2025-06-04",
+"k": "report"
+},
+{
+"id": "S24",
+"t": "重庆巅慧科技 — 音圈快反镜(FSM) 产品页及产品目录",
+"u": "https://www.dhwisdom.com/product/yqw/KFJ/",
+"pub": "重庆巅慧科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S25",
+"t": "ITES China — Anhui Ruikongxin Optoelectronic exhibitor profile",
+"u": "https://global.iteschina.com/en/exhibitor-list/details/11809",
+"pub": "ITES 深圳工业展",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S26",
+"t": "36氪 PitchHub — 隐冠半导体 项目与融资",
+"u": "https://pitchhub.36kr.com/project/1679807993074437",
+"pub": "36氪",
+"d": "2025-08",
+"k": "media"
+},
+{
+"id": "S27",
+"t": "财联社 — 上海隐冠科创板IPO回复首轮问询",
+"u": "https://www.cls.cn/detail/2521320",
+"pub": "科创板日报",
+"d": "2026-10-30",
+"k": "media"
+},
+{
+"id": "S28",
+"t": "虎嗅 — 上海隐冠IPO：精密运动平台与压电产品",
+"u": "https://www.huxiu.com/article/4871781.html",
+"pub": "虎嗅",
+"d": "2026-07-01",
+"k": "media"
+},
+{
+"id": "S29",
+"t": "隐冠半导体 — 用于快反镜的压电陶瓷及驱控系统",
+"u": "https://yg-st.com/productshow-290-661-1.html",
+"pub": "上海隐冠半导体",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S30",
+"t": "SEMI ECS Directory — Sanying MotionControl Instruments",
+"u": "https://www.semi.org/en/resources/ecs-directory/sanying-motioncontrol-instruments-ltd",
+"pub": "SEMI",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S31",
+"t": "天津三英精密仪器 半年报（含三英精控子公司释义）",
+"u": "https://pdf.dfcfw.com/pdf/H2_AN202307281592802051_1.pdf",
+"pub": "全国股转系统披露",
+"d": "2023-07-28",
+"k": "filing"
+},
+{
+"id": "S32",
+"t": "北京纳兹精密科技 — 音圈快反镜FSM",
+"u": "http://www.nano-stage.com/cpzs/ydqt/198.html",
+"pub": "北京纳兹精密科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S33",
+"t": "专利 CN121978949A — 北京迅来光电技术有限公司（快反镜控制）",
+"u": "https://www.goveda.com/patent/CN-121978949-A",
+"pub": "Goveda patent database",
+"d": "2026-05-05",
+"k": "patent"
+},
+{
+"id": "S34",
+"t": "大族激光 — UltraScan 振镜规格",
+"u": "https://www.hanslaser.com:443/pro-scanner/119.html",
+"pub": "大族激光",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S35",
+"t": "DirectIndustry — Aigtek ATA-67100 high voltage amplifier",
+"u": "https://www.directindustry.com/prod/xi-an-aigtek-electronic-technology-co-ltd/product-244190-2832891.html",
+"pub": "DirectIndustry",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S36",
+"t": "PI — 查找合适的定位解决方案（中文样本，pi-china.cn）",
+"u": "https://www.pi-usa.us/fileadmin/user_upload/pi_cn/files/PI-BRO71CN-Find-Your-Best-Positioning-Solution.pdf",
+"pub": "Physik Instrumente",
+"d": "n/a",
+"k": "official"
+},
+{
+"id": "S37",
+"t": "PI — S-330 piezo tip/tilt platform datasheet",
+"u": "https://www.pi-usa.us/fileadmin/user_upload/pi_us/files/product_datasheets/S330_Piezo_Tip_Tilt_Platform_Mirror.pdf",
+"pub": "Physik Instrumente",
+"d": "n/a",
+"k": "official"
+},
+{
+"id": "S38",
+"t": "optics.org — piezosystem jena PSH 20/2 & PSH 35/2",
+"u": "https://optics.org/press/6055",
+"pub": "optics.org",
+"d": "2025-01-16",
+"k": "media"
+},
+{
+"id": "S39",
+"t": "仪器信息网 — 北京欧兰科技 MCL 产品页",
+"u": "https://m.instrument.com.cn/netshow/SH101446/C196969.html",
+"pub": "仪器信息网",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S40",
+"t": "IT之家 — 上海微系统所 集成角度传感器的MEMS快反镜",
+"u": "https://www.ithome.com/0/864/791.htm",
+"pub": "IT之家",
+"d": "6月30日（年份未在摘录中注明）",
+"k": "media"
+},
+{
+"id": "S41",
+"t": "周子夜等，紧凑型压电式高性能快反镜结构设计，中国激光 48(13)",
+"u": "https://www.researching.cn/ArticlePdf/m00001/2021/48/13/1305002.pdf",
+"pub": "中国激光",
+"d": "2021-07",
+"k": "paper"
+},
+{
+"id": "S42",
+"t": "卫星激光通信 FSM 综述（提及长春光机所音圈FSM）",
+"u": "https://www.researching.cn/ArticlePdf/m00002/2023/60/15/1500003.pdf",
+"pub": "激光与光电子学进展",
+"d": "2023",
+"k": "paper"
+},
+{
+"id": "S43",
+"t": "李国会等，基于车载平台的快反镜光轴稳定技术，激光技术 42(4)",
+"u": "https://jgjs.net.cn/fileJGJS/journal/article/jgjs/2018/4/PDF/jgjs-42-4-470.pdf",
+"pub": "激光技术",
+"d": "2018-07",
+"k": "paper"
+},
+{
+"id": "S44",
+"t": "昆山同茂电子 — 快反镜中的音圈马达",
+"u": "https://www.sztmmotor.com/articles/kfjzdy.html",
+"pub": "昆山同茂电子",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S45",
+"t": "Cedrat — DTT35XS-SG datasheet",
+"u": "https://cedrat-technologies.com/wp-content/uploads/products/datasheets/DTT35XS-SG.pdf",
+"pub": "Cedrat Technologies",
+"d": "2023-04",
+"k": "official"
+},
+{
+"id": "S46",
+"t": "Cedrat — Piezo controllers range page",
+"u": "https://cedrat-technologies.com/categorie-produit/piezo-controllers/page/3",
+"pub": "Cedrat Technologies",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S47",
+"t": "CoreMorrow — precision machining applications (VS series, P33, P93)",
+"u": "https://issuu.com/coremorrow/docs/1__12_",
+"pub": "CoreMorrow 芯明天",
+"d": "n/a",
+"k": "official"
+},
+{
+"id": "S48",
+"t": "Kitairu — CoreMorrow product listing (E00/E01 controller note)",
+"u": "https://kitairu.net/cn/electrical-equipment-and-supplies/883133.html",
+"pub": "Kitairu B2B",
+"d": "n/a",
+"k": "listing"
+},
+{
+"id": "S49",
+"t": "Made-in-China — CoreMorrow Ltd. supplier profile",
+"u": "https://www.made-in-china.com/factory/piezo-ceramic.html",
+"pub": "Made-in-China",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S50",
+"t": "PI — Fast steering mirror platforms overview (S-331, S-335, S-340)",
+"u": "https://www.pi-usa.us/en/products/fast-steering-mirrors-fsm-and-piezo-tiptilt-platforms-for-active-optics/",
+"pub": "Physik Instrumente",
+"d": "n/a",
+"k": "official"
+},
+{
+"id": "S51",
+"t": "证券之星 — 上海隐冠拟科创板上市募资12亿元",
+"u": "https://wap.stockstar.com/detail/RB2026093000028581",
+"pub": "证券之星",
+"d": "2026-09-30",
+"k": "media"
+},
+{
+"id": "S52",
+"t": "DirectIndustry — Cedrat APA60SM",
+"u": "https://directindustry.com/prod/cedrat-technologies/product-54728-407658.html",
+"pub": "DirectIndustry",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S53",
+"t": "麦锴科技 — MMS223 MEMS快速反射镜",
+"u": "https://www.mexpert.cn/product-center/fsm/2",
+"pub": "上海麦锴科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S54",
+"t": "电子工程专辑 — 深耕压电MEMS微镜技术，麦锴科技荣膺高新技术企业认定",
+"u": "https://www.eet-china.com/mp/a463101.html",
+"pub": "电子工程专辑 / 麦姆斯咨询",
+"d": "2025-12-27",
+"k": "media"
+},
+{
+"id": "S55",
+"t": "麦锴科技 官网首页（产品线与通用参数）",
+"u": "https://www.mexpert.cn/",
+"pub": "上海麦锴科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S56",
+"t": "黑龙江迪米电陶科技 官网首页",
+"u": "https://www.dm-pzt.cn/",
+"pub": "黑龙江迪米电陶科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S57",
+"t": "迪米电陶 — DMDT150-070736 叠堆压电陶瓷",
+"u": "https://dm-pzt.cn/sys-pd/170.html",
+"pub": "黑龙江迪米电陶科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S58",
+"t": "重庆巅慧科技 — 公司介绍与发展历程",
+"u": "https://www.dhwisdom.com/about/aboutUs/gsjs/",
+"pub": "重庆巅慧科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S59",
+"t": "巅慧 — FSM-240.02.300.SGS 压电快反镜",
+"u": "https://www.dhwisdom.com/product/ydw/kfj/428.html",
+"pub": "重庆巅慧科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S60",
+"t": "巅慧 — FSM-250.02.150.CAP 压电快反镜",
+"u": "https://www.dhwisdom.com/product/ydw/kfj/429.html",
+"pub": "重庆巅慧科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S61",
+"t": "巅慧 — FSM-2140.02.260.CAP 压电快反镜",
+"u": "https://www.dhwisdom.com/product/ydw/kfj/433.html",
+"pub": "重庆巅慧科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S62",
+"t": "巅慧 — 音圈快反镜 FSM-740.02 系列",
+"u": "https://www.dhwisdom.com/product/yqw/KFJ/456.html",
+"pub": "重庆巅慧科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S63",
+"t": "巅慧 — 音圈快反镜 FSM-8110.02.001.CAP",
+"u": "https://www.dhwisdom.com/product/yqw/KFJ/490.html",
+"pub": "重庆巅慧科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S64",
+"t": "巅慧 — 压电快反镜(FSM) 产品列表（含 AMP 驱动器）",
+"u": "https://www.dhwisdom.com/product/ydw/kfj/",
+"pub": "重庆巅慧科技",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S65",
+"t": "传感器专家网 — NanoMotions 上海纳动纳米 品牌页",
+"u": "https://m.sensorexpert.com.cn/brand/19746.html",
+"pub": "传感器专家网",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S66",
+"t": "Made-in-China — Sunny Technology / Suzhou PANT PTJ150 压电叠堆",
+"u": "https://www.made-in-china.com/product/Amplified-Piezoelectric-Actuator-Piezoelectric-Stack-Actuator-Ptj1501010406-cxLrgDlPvBkT.html",
+"pub": "Made-in-China",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S67",
+"t": "瑞控信 官网首页（产品目录）",
+"u": "https://www.raycon-tech.cn/",
+"pub": "安徽瑞控信光电",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S68",
+"t": "瑞控信 — FSMEFC-16/24 小型音圈快反镜发布",
+"u": "https://www.raycon-tech.cn/display/781799.html",
+"pub": "安徽瑞控信光电",
+"d": "2026-12-04",
+"k": "official"
+},
+{
+"id": "S69",
+"t": "猎聘 — 安徽瑞控信 合肥 光学工程师招聘",
+"u": "https://www.liepin.com/job/1973038977.shtml",
+"pub": "猎聘",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S70",
+"t": "三英精控 — PPS-60 高精度压电位移平台",
+"u": "https://www.symc-tec.com/product/459.html",
+"pub": "三英精控（天津）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S71",
+"t": "三英精控 — MMC-100 压电位移平台运动控制器",
+"u": "https://www.symc-tec.com/product/465.html",
+"pub": "三英精控（天津）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S72",
+"t": "北京国防装备展 — 展商推荐：迅来光电 快反镜",
+"u": "http://www.81guofang.com/cnt_1406.html",
+"pub": "中国（北京）国防信息化装备展",
+"d": "2026-01-19",
+"k": "media"
+},
+{
+"id": "S73",
+"t": "GoPhotonics — Harbin Core Tomorrow (CoreMorrow) profile",
+"u": "https://gophotonics.com/companies/4144/harbin-core-tomorrow-science-technology-co-ltd-",
+"pub": "GoPhotonics",
+"d": "2026-12-07",
+"k": "listing"
+},
+{
+"id": "S74",
+"t": "GoPhotonics — Sino-Galvo (Jiangsu) Technology profile",
+"u": "https://www.gophotonics.com/companies-amp/3047/advertise-with-us",
+"pub": "GoPhotonics",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S75",
+"t": "Edmund Optics 台湾 — Optotune Fast Steering Mirrors",
+"u": "https://edmundoptics.com.tw/f/optotune-fast-steering-mirrors/39643",
+"pub": "Edmund Optics",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S76",
+"t": "自动化网 — 北京艾玛特 Aerotech ANT95-3-V",
+"u": "https://m.zyzhan.com/st37879/product_4455608.html",
+"pub": "自动化网 zyzhan",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S77",
+"t": "Edmund Optics — Optotune dual-axis FSM family page (specs)",
+"u": "https://edmundoptics.ca/f/PdfExport/39643",
+"pub": "Edmund Optics",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S78",
+"t": "CoreMorrow — Piezo Tip/Tilt/Z Platform catalogue V22 (PDF, distributor-hosted)",
+"u": "https://omtools-russia.ru/upload/iblock/2df/8dlcwdd6o3zqlxgy8g9llu96lwn582v7/Piezo_Tip_Tilt_Z-Platform_CoreMorrow.pdf",
+"pub": "CoreMorrow（经 OMTools 俄罗斯代理托管）",
+"d": "V22（日期未注明）",
+"k": "official"
+},
+{
+"id": "S79",
+"t": "麦锴科技 — MMS223-AB 测试报告（PDF）",
+"u": "https://www.mexpert.cn/Public/Uploads/uploadfile/files/20240911/MMS223ceshibaogao.pdf",
+"pub": "上海麦锴科技",
+"d": "测试 2023-12-20；上传 2024-09-11",
+"k": "official"
+},
+{
+"id": "S80",
+"t": "CoreMorrow — E00.A14 piezo controller document (issuu)",
+"u": "https://issuu.com/coremorrow/docs/e00.a14_piezo_controller_driving_12_pieces_three-",
+"pub": "CoreMorrow 芯明天",
+"d": "n/a",
+"k": "official"
+},
+{
+"id": "S81",
+"t": "Made-in-China — CoreMorrow Ltd. 店铺首页（30 款产品 FOB 挂牌价）",
+"u": "https://xmtkj2012.en.made-in-china.com/",
+"pub": "Made-in-China",
+"d": "2026-10-06（平台存档）",
+"k": "listing"
+},
+{
+"id": "S82",
+"t": "photonics.com — piezosystem jena PSH 20/2 & PSH 35/2",
+"u": "https://photonics.com/Products/Tip-Tilt_Systems/pr70405",
+"pub": "Photonics.com",
+"d": "2025-01",
+"k": "media"
+},
+{
+"id": "S83",
+"t": "MKS Newport — Nanopositioning piezo stack actuators（美国目录价）",
+"u": "https://np.s2.mks.com/f/nanopositioning-piezo-stack-actuators",
+"pub": "MKS Newport",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S84",
+"t": "大族激光 品牌手册（振镜 7–50 mm 孔径）",
+"u": "https://www.hanslaser.com/public/uploads/files/20240315/3951dd6668edbbe9cf5f9d804e8f283c.pdf",
+"pub": "大族激光",
+"d": "2024-03",
+"k": "official"
+},
+{
+"id": "S85",
+"t": "Made-in-China — CoreMorrow S38 压电倾斜台（价格与参数）",
+"u": "https://xmtkj2012.en.made-in-china.com/product/VwXAPlJjhipU/China-Piezo-Tip-Tilt-Platform-for-Optical-Beam-Deflection-From-Coremorrow.html",
+"pub": "Made-in-China",
+"d": "2026-12-08 (accessed)",
+"k": "listing"
+},
+{
+"id": "S86",
+"t": "隐冠半导体 — 用于快反镜的压电陶瓷（当前页面，ygbdt.com）",
+"u": "https://www.ygbdt.com/productshow-290-661-1.html",
+"pub": "上海隐冠半导体",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S87",
+"t": "CoreMorrow 官网 — P33 压电偏转台（型号详表）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=192",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S88",
+"t": "CoreMorrow 官网 — P33H.T2S38Y 宇航级偏转台",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=193",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S89",
+"t": "CoreMorrow 官网 — S37 抗振偏转台",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=195",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S90",
+"t": "CoreMorrow 官网 — S37H.T4S55F 宇航级偏转台",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=198",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S91",
+"t": "CoreMorrow 官网 — S38H.T4S47Y 宇航级偏转台",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=238",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S92",
+"t": "CoreMorrow 官网 — P35 大行程偏转台",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=48&pid=254",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S93",
+"t": "CoreMorrow 官网 — P06.A 系列放大型压电促动器（29 个闭环型号表）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=2&tid=27&pid=319",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S94",
+"t": "CoreMorrow 官网 — E53 紧凑型压电控制器",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=9&tid=63&pid=355",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S95",
+"t": "CoreMorrow 官网新闻 — P06.2000SA10 闭环放大型促动器（行程 1.9 mm）",
+"u": "https://www.coremorrow.com/en/newsInfo/detail/81",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2024-11-13",
+"k": "official"
+},
+{
+"id": "S96",
+"t": "CoreMorrow 官网 — 偏转台 θxθy 高动态类目（含 5 款宇航级型号）",
+"u": "https://www.coremorrow.com/en/product/shopProductClass?oid=6&tid=46",
+"pub": "CoreMorrow 芯明天（官网，需浏览器打开）",
+"d": "2026-12-08 (accessed)",
+"k": "official"
+},
+{
+"id": "S97",
+"t": "百度搜索快照（8 个品类词 + 品牌词“赛得航”），2026-12-08",
+"u": "https://www.baidu.com/s?wd=%E5%BF%AB%E5%8F%8D%E9%95%9C",
+"pub": "百度",
+"d": "2026-12-08",
+"k": "test"
+},
+{
+"id": "S98",
+"t": "B 站用户搜索（各公司名），2026-12-08",
+"u": "https://search.bilibili.com/upuser?keyword=%E8%8A%AF%E6%98%8E%E5%A4%A9",
+"pub": "哔哩哔哩",
+"d": "2026-12-08",
+"k": "test"
+},
+{
+"id": "S99",
+"t": "百度 AI 回答快照：“压电快反镜哪家好”“国产快反镜厂家有哪些”等，2026-12-08",
+"u": "https://www.baidu.com/s?wd=%E5%8E%8B%E7%94%B5%E5%BF%AB%E5%8F%8D%E9%95%9C%E5%93%AA%E5%AE%B6%E5%A5%BD",
+"pub": "百度",
+"d": "2026-12-08",
+"k": "test"
+}
+],
+"competitors": [
+{
+"id": "saidehang",
+"self": true,
+"name": {
+"zh": "赛得航科技（上海）有限公司",
+"en": "Saidehang / CEDRAT TECHNOLOGIES (Shanghai)"
+},
+"cls": "self",
+"threat": "",
+"type": "foreign",
+"region": {
+"zh": "上海（母公司：法国 Meylan）",
+"en": "Shanghai (parent: Meylan, France)"
+},
+"cats": [
+"fsm",
+"act",
+"ctrl",
+"sys"
+],
+"fit": {
+"semi": 1,
+"laser": 1,
+"optics": 2,
+"sci": 2,
+"space": 2,
+"defense": 1,
+"med": 1,
+"research": 2
+},
+"score": {
+"tech": 8.5,
+"local": 5.5
+},
+"summary": {
+"zh": "Cedrat Technologies 2025 年在上海设立的子公司，提供 APA® 放大型压电促动器、PPA 预紧促动器、压电/磁驱快反镜与驱动电子。",
+"en": "Cedrat Technologies' Shanghai subsidiary (est. 2025): APA® amplified actuators, PPA pre-stressed actuators, piezo and magnetic FSMs, drive electronics."
+},
+"web": "https://saidehang.com/",
+"wechat": "赛得航科技 (saidehang keji)",
+"contact": "+86 180 1977 6592 · saidehang@cedrat-tec.com",
+"hq": {
+"zh": "中国（上海）自由贸易试验区祥科路298号；生产/研发在法国",
+"en": "Xiangke Rd 298, Shanghai FTZ; R&D and manufacturing in France"
+},
+"founded": "2025 (CN) / 1992 (Cedrat)",
+"employees": {
+"zh": "母公司约 40 人（DirectIndustry 公司介绍）；官网称 80 多名工程师——口径不一致，待核实",
+"en": "Parent ~40 (DirectIndustry note); website says 80+ engineers — inconsistent, to verify"
+},
+"evidence": [
+{
+"c": {
+"zh": "2025年成立的 Cedrat 中国子公司",
+"en": "Cedrat China subsidiary founded 2025"
+},
+"s": "S14"
+},
+{
+"c": {
+"zh": "PHARAO 双轴倾斜机构 2003 年为 CNES 研发",
+"en": "PHARAO DTT developed 2003 for CNES"
+},
+"s": "S15"
+},
+{
+"c": {
+"zh": "为 SODERN 研制 EarthCARE/ATLID 光束指向机构",
+"en": "ATLID beam steering mechanism for SODERN (EarthCARE)"
+},
+"s": "S2"
+},
+{
+"c": {
+"zh": "参展 2025 慕尼黑上海光博会 E6-6115",
+"en": "Exhibited LASER World of Photonics China 2025, E6-6115"
+},
+"s": "S7"
+}
+],
+"short": {
+"zh": "赛得航",
+"en": "Saidehang"
+}
+},
+{
+"id": "coremorrow",
+"profile": "detailed",
+"name": {
+"zh": "哈尔滨芯明天科技有限公司",
+"en": "Harbin CoreMorrow Technology"
+},
+"cls": "direct",
+"threat": "high",
+"type": "private",
+"region": {
+"zh": "黑龙江 哈尔滨",
+"en": "Harbin, Heilongjiang"
+},
+"cats": [
+"fsm",
+"act",
+"ctrl",
+"sys"
+],
+"cust": [
+"oem",
+"research",
+"space"
+],
+"fit": {
+"semi": 2,
+"laser": 2,
+"optics": 2,
+"sci": 2,
+"space": 2,
+"defense": 1,
+"med": 1,
+"research": 2
+},
+"score": {
+"tech": 7.5,
+"local": 9
+},
+"summary": {
+"zh": "国内产品线最全的压电纳米运动公司之一：促动器、纳米定位台、压电偏转镜（快反镜）、控制器、电容传感器全覆盖，并宣称宇航级快反镜已用于“夸父一号”。",
+"en": "One of China's broadest piezo nano-motion portfolios: actuators, nanopositioning stages, piezo tilt mirrors (FSM), controllers, capacitive sensors; claims space-grade FSM flown on the Kuafu-1 satellite."
+},
+"web": "https://www.coremorrow.com",
+"wechat": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"linkedin": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"contact": {
+"zh": "+86-451-51005805；17051647888（微信同号）；info@coremorrow.com",
+"en": "+86-451-51005805; 17051647888 (WeChat); info@coremorrow.com"
+},
+"hq": {
+"zh": "哈尔滨松北区智谷大街288号 深圳（哈尔滨）产业园 C7 栋",
+"en": "C7, Shenzhen (Harbin) Industrial Park, 288 Zhigu Ave, Songbei, Harbin"
+},
+"owner": {
+"zh": "民营（未见母公司信息）",
+"en": "Private (no parent disclosed)"
+},
+"founded": "2007",
+"employees": {
+"zh": "未公开；2025 年发布 39 个招聘岗位（较 2024 年 +63%）",
+"en": "Not public; 39 job openings in 2025 (+63% vs 2024)"
+},
+"rd": {
+"zh": "自有研发团队；20 多项专利（含发明、实用新型、软著）",
+"en": "In-house R&D; 20+ patents and software copyrights"
+},
+"capacity": {
+"zh": "未公开",
+"en": "Not public"
+},
+"model": {
+"zh": "产品制造商 + 定制方案",
+"en": "Product manufacturer + custom solutions"
+},
+"industries": {
+"zh": "半导体、光电子、通信与集成光学、光学仪器、医疗生物显微、精密加工、航空航天、纳米制造",
+"en": "Semiconductor, optoelectronics, communications, optical instruments, bio-microscopy, precision machining, aerospace, nanofabrication"
+},
+"lines": {
+"zh": "压电促动器（含封装/预紧型）、压电纳米定位台、压电偏转台/快反镜（V22 目录 18 个型号：P32–P35、S22–S37，0.7–50 mrad、谐振至 15 kHz）、压电控制器与功率放大器（E00/E01 系列）、电容传感器、光纤相位调制器、快刀伺服 P93",
+"en": "Piezo actuators (incl. preloaded), nanopositioning stages, tilt platforms/FSM (18 models in V22 catalogue: P32–P35, S22–S37, 0.7–50 mrad, up to 15 kHz), controllers & amplifiers (E00/E01), capacitive sensors, fibre phase modulators, P93 fast tool servo"
+},
+"depth": {
+"zh": "深：覆盖从叠堆到系统的完整链条",
+"en": "Deep: stack-to-system coverage"
+},
+"diff": {
+"zh": "宇航级偏转台（P33H、S37H、S38H）已公开 TID ≥100 krad、1000 g 冲击、20 g 随机振动、15–18 年等效寿命；偏转台行程 0.1–43 mrad；放大型促动器行程到 1.9 mm；本地交付",
+"en": "Space-grade tilt platforms (P33H, S37H, S38H) publish TID ≥100 krad, 1000 g shock, 20 g random, 15–18-year life; tilt 0.1–43 mrad; amplified actuators to 1.9 mm; local delivery"
+},
+"certs": {
+"zh": "国家高新技术企业、省专精特新、两化融合、ISO9001、CE、RoHS",
+"en": "National high-tech enterprise, provincial 'specialised & innovative', ISO 9001, CE, RoHS"
+},
+"export": {
+"zh": "出口欧洲、美洲、日本、韩国等；英文官网与 Made-in-China 店铺",
+"en": "Exports to Europe, Americas, Japan, Korea; English site and Made-in-China store"
+},
+"channels": {
+"zh": "直销 + B2B 平台；国内代理情况未核实",
+"en": "Direct + B2B platforms; distributors not verified"
+},
+"support": {
+"zh": "本地研发与生产，交期与定制预计优于进口（推断，待销售核实）",
+"en": "Local R&D/production; lead time and customisation likely better than imports (inference, to verify)"
+},
+"pricing": {
+"zh": "未公开报价",
+"en": "No public price"
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"news": [
+{
+"d": "2024-11-13",
+"zh": "发布 P06.2000SA10 闭环放大型促动器，行程 1.9 mm",
+"en": "P06.2000SA10 closed-loop amplified actuator, 1.9 mm stroke",
+"s": "S95"
+},
+{
+"d": "2025",
+"zh": "招聘岗位 39 个，较 2024 年增长 63%（扩张信号）",
+"en": "39 openings, +63% vs 2024 (expansion signal)",
+"s": "S16"
+},
+{
+"d": "c. 2025-07",
+"zh": "官网新闻：压电偏转镜助力卫星项目",
+"en": "News: piezo tilt platform supports satellite programmes",
+"s": "S18"
+},
+{
+"d": "2024-11",
+"zh": "第三方报告称其快反镜与驱控系统已用于“夸父一号”",
+"en": "Third-party report says its FSM and drive system flew on Kuafu-1",
+"s": "S20"
+}
+],
+"swot": {
+"s": {
+"zh": "全产品链、本地交付、宇航级鉴定数据公开、官网参数完整（含 PDF 图纸与 STEP）",
+"en": "Full range, local delivery, published space qualification, complete specs with PDF/STEP"
+},
+"w": {
+"zh": "放大型促动器同行程阻挡力远低于 APA®（如 400 μm 级 16 N vs 201 N）；宇航级工作温度 -25~60 °C",
+"en": "Amplified actuators have far lower force at equal stroke (e.g. 400 µm: 16 N vs 201 N); space grade −25…60 °C"
+},
+"o": {
+"zh": "国产替代、商业航天激光通信",
+"en": "Localisation, commercial space laser comms"
+},
+"t": {
+"zh": "在快反镜（含宇航级）与控制器上全面正面竞争",
+"en": "Head-on in FSMs (incl. space grade) and controllers"
+}
+},
+"threatWhy": {
+"zh": "产品覆盖赛得航全部品类，且宇航级快反镜已公开完整鉴定数据——航天不再是赛得航独有的差异点。",
+"en": "Covers all Saidehang categories and publishes full space qualification data — space heritage is no longer a unique Saidehang edge."
+},
+"bench": {
+"fsm": "equal",
+"act": "weaker",
+"ctrl": "equal",
+"sys": "equal"
+},
+"perception": {
+"zh": "官网与B2B平台强调“纳米级”“宇航级”；行业报告频繁点名（S20、S21、S23）",
+"en": "Web and B2B copy stress 'nanometre' and 'space-grade'; frequently named in industry reports (S20, S21, S23)"
+},
+"evidence": [
+{
+"c": {
+"zh": "成立于 2007 年；ISO9001、CE、RoHS；20 多项专利",
+"en": "Founded 2007; ISO 9001, CE, RoHS; 20+ patents"
+},
+"s": "S16"
+},
+{
+"c": {
+"zh": "宇航级快反镜用于“夸父一号”",
+"en": "Space-grade FSM on Kuafu-1"
+},
+"s": "S20"
+},
+{
+"c": {
+"zh": "快反镜 0–120V 最大偏转 10 mrad；空载谐振 3.1–3.7 kHz",
+"en": "FSM up to 10 mrad (0–120 V); unloaded resonance 3.1–3.7 kHz"
+},
+"s": "S17"
+},
+{
+"c": {
+"zh": "被列为国内压电快反镜主要生产商",
+"en": "Listed among main domestic piezo FSM makers"
+},
+"s": "S23"
+},
+{
+"c": {
+"zh": "地址、电话与出口市场",
+"en": "Address, phone, export markets"
+},
+"s": "S73"
+},
+{
+"c": {
+"zh": "V22 目录：P32–P35、S22–S37 等 18 个偏转台型号",
+"en": "V22 catalogue: 18 tilt models (P32–P35, S22–S37)"
+},
+"s": "S78"
+},
+{
+"c": {
+"zh": "宇航级偏转台鉴定数据（TID、冲击、振动、寿命）",
+"en": "Space-grade qualification data"
+},
+"s": "S90"
+},
+{
+"c": {
+"zh": "P06.A 放大型促动器 29 个闭环型号参数",
+"en": "29 closed-loop P06.A amplified actuators"
+},
+"s": "S93"
+},
+{
+"c": {
+"zh": "官网联系方式与地址",
+"en": "Official contact and address"
+},
+"s": "S95"
+}
+],
+"short": {
+"zh": "芯明天",
+"en": "CoreMorrow"
+}
+},
+{
+"id": "dhwisdom",
+"profile": "detailed",
+"name": {
+"zh": "重庆巅慧科技有限公司",
+"en": "Chongqing DH Wisdom Technology"
+},
+"cls": "direct",
+"threat": "high",
+"type": "spinoff",
+"region": {
+"zh": "重庆",
+"en": "Chongqing"
+},
+"cats": [
+"fsm",
+"act",
+"ctrl",
+"sys"
+],
+"cust": [
+"oem",
+"defense",
+"research"
+],
+"fit": {
+"semi": 1,
+"laser": 1,
+"optics": 2,
+"sci": 1,
+"space": 1,
+"defense": 1,
+"med": 0,
+"research": 1
+},
+"score": {
+"tech": 7,
+"local": 8
+},
+"summary": {
+"zh": "重庆大学衍生企业（2014），压电快反镜（9 个型号）与音圈快反镜（23 个型号）双线，并有驱动器、电容传感器与跟瞄系统；官网称 2025 年快反镜与电容传感器已在轨应用，同年获深创投投资。",
+"en": "Chongqing University spin-off (2014) with 9 piezo and 23 voice-coil FSM models, drivers, capacitive sensors and tracking systems; says its FSM and sensors flew in space in 2025; backed by Shenzhen Capital Group in 2025."
+},
+"web": "https://www.dhwisdom.com",
+"wechat": {
+"zh": "官网提供微信二维码（账号名未核实）",
+"en": "WeChat QR on site (account name not verified)"
+},
+"linkedin": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"contact": {
+"zh": "官网“联系我们”",
+"en": "Website contact page"
+},
+"hq": {
+"zh": "重庆高新区西永微电园（2024 年迁入独栋研发楼）",
+"en": "Xiyong Micro-Electronics Park, Chongqing High-tech Zone (since 2024)"
+},
+"owner": {
+"zh": "重庆大学精密与智能实验室衍生企业；2024 年天使轮，2025 年获深创投投资",
+"en": "Chongqing University lab spin-off; angel round 2024, Shenzhen Capital Group investment 2025"
+},
+"founded": "2014-06",
+"employees": {
+"zh": "未公开",
+"en": "Not public"
+},
+"rd": {
+"zh": "研究型企业；多项发明与实用新型专利（2018 年时 4 项发明）；2022 年获国家发改委能力建设项目支持；2025 年获批重庆市中小企业技术研发中心",
+"en": "Research-led; several invention/utility patents (4 invention patents by 2018); 2022 NDRC capability grant; 2025 Chongqing SME R&D centre"
+},
+"capacity": {
+"zh": "未公开",
+"en": "Not public"
+},
+"model": {
+"zh": "产品制造商 + 系统方案（跟瞄、自适应光学）",
+"en": "Manufacturer + systems (tracking, adaptive optics)"
+},
+"industries": {
+"zh": "国防装备、成像探测、卫星激光通信、半导体设备、医疗器械；低空安防",
+"en": "Defence, imaging/detection, satellite laser comms, semiconductor tools, medical; low-altitude security"
+},
+"lines": {
+"zh": "压电快反镜、微位移扫描平台、压电步进电机、压电促动器、调焦镜、变形镜、音圈快反镜（FSM-720 至 FSM-8110 系列）、快速扫描平台、激光振镜/谐振镜、电容位移/角度传感器、压电点胶阀",
+"en": "Piezo FSM, scanning stages, piezo steppers, actuators, focus mirrors, deformable mirrors, voice-coil FSM (FSM-720 … FSM-8110), galvo/resonant scanners, capacitive sensors, piezo dispensing valves"
+},
+"depth": {
+"zh": "宽：快反镜两种技术路线并行",
+"en": "Broad: both FSM technologies"
+},
+"diff": {
+"zh": "压电+音圈一站式，可按行程需求切换技术路线；自有电容角度传感器",
+"en": "One-stop piezo + voice coil; own capacitive angle sensors"
+},
+"certs": {
+"zh": "国家高新技术企业（2022）、科技型中小企业、重庆市专精特新（2023）、质量与环境管理体系认证（2017）",
+"en": "National high-tech (2022), tech SME, Chongqing 'specialised & innovative' (2023), quality & environmental management certified (2017)"
+},
+"export": {
+"zh": "官网有英文（America）入口",
+"en": "English site version exists"
+},
+"channels": {
+"zh": "直销为主（推断）",
+"en": "Mainly direct (inference)"
+},
+"support": {
+"zh": "提供产品试用与研发服务",
+"en": "Offers trials and engineering services"
+},
+"pricing": {
+"zh": "未公开报价",
+"en": "No public price"
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"news": [
+{
+"d": "2025",
+"zh": "官网：电容传感器与快反镜上天；获深创投投资",
+"en": "Site: capacitive sensor and FSM flown in space; Shenzhen Capital Group investment",
+"s": "S58"
+},
+{
+"d": "2026",
+"zh": "官网方案：低空经济红外捕获装置（ATP）、光电跟瞄用于空间光通信",
+"en": "Site solutions: low-altitude IR ATP, tracking for space optical comms",
+"s": "S24"
+},
+{
+"d": "2025-06",
+"zh": "第三方报告将其列为国内压电快反镜主要厂商之一",
+"en": "Third-party report lists it among main domestic piezo FSM makers",
+"s": "S23"
+}
+],
+"swot": {
+"s": {
+"zh": "两种技术路线、型号多、公开参数较完整、已有在轨与资本背书",
+"en": "Two technologies, many models, fairly complete public specs, flight and VC backing"
+},
+"w": {
+"zh": "详情页未给出工作温度、驱动电压与压电系列带宽；带镜谐振需核实",
+"en": "No temperature, voltage or piezo bandwidth on detail pages; loaded resonance to verify"
+},
+"o": {
+"zh": "低空安防、激光通信、半导体设备",
+"en": "Low-altitude security, laser comms, chip tools"
+},
+"t": {
+"zh": "用音圈覆盖大行程、用压电覆盖高精度，同时以国产+在轨经历进入航天",
+"en": "Covers large stroke with voice coil and precision with piezo, now with domestic flight reference"
+}
+},
+"threatWhy": {
+"zh": "压电与音圈双线覆盖赛得航全部快反镜型谱，公开参数与赛得航同量级，2025 年起具在轨经历与深创投资本，已是与芯明天并列的头号对手。",
+"en": "Covers Saidehang's whole FSM range in both technologies, with public specs in the same class, 2025 flight heritage and VC money — now on par with CoreMorrow as top rival."
+},
+"bench": {
+"fsm": "equal",
+"act": "weaker",
+"ctrl": "na",
+"sys": "equal"
+},
+"perception": {
+"zh": "内容营销活跃（B站、知乎、方案文章）",
+"en": "Active content marketing (Bilibili, Zhihu, solution articles)"
+},
+"evidence": [
+{
+"c": {
+"zh": "音圈快反镜共 23 个型号；产品目录含压电快反镜、促动器、振镜",
+"en": "23 voice-coil FSM models; piezo FSM, actuators, galvos in catalogue"
+},
+"s": "S24"
+},
+{
+"c": {
+"zh": "被列为国内压电与音圈快反镜生产企业",
+"en": "Named as domestic piezo and voice-coil FSM maker"
+},
+"s": "S20"
+},
+{
+"c": {
+"zh": "同上（音圈）",
+"en": "Same (voice coil)"
+},
+"s": "S22"
+},
+{
+"c": {
+"zh": "2014 年成立、重庆大学衍生、资质与融资",
+"en": "Founded 2014, university spin-off, certifications, funding"
+},
+"s": "S58"
+},
+{
+"c": {
+"zh": "压电快反镜 9 个型号与 AMP 驱动器",
+"en": "9 piezo FSM models and AMP drivers"
+},
+"s": "S64"
+},
+{
+"c": {
+"zh": "FSM-240 等压电型号参数",
+"en": "Piezo model specs (FSM-240 etc.)"
+},
+"s": "S59"
+}
+],
+"short": {
+"zh": "巅慧",
+"en": "DH Wisdom"
+}
+},
+{
+"id": "yinguan",
+"profile": "detailed",
+"name": {
+"zh": "上海隐冠半导体技术股份有限公司",
+"en": "Shanghai YiNGUAN Semiconductor Technology"
+},
+"cls": "direct",
+"threat": "med",
+"type": "private",
+"region": {
+"zh": "上海（另有苏州基地）",
+"en": "Shanghai (Suzhou site)"
+},
+"cats": [
+"act",
+"ctrl",
+"sys"
+],
+"cust": [
+"oem",
+"semi"
+],
+"fit": {
+"semi": 2,
+"laser": 1,
+"optics": 1,
+"sci": 0,
+"space": 0,
+"defense": 0,
+"med": 0,
+"research": 1
+},
+"score": {
+"tech": 7,
+"local": 8
+},
+"summary": {
+"zh": "半导体设备精密运动台厂商，自研压电陶瓷材料与多层工艺、压电电机与压电驱动器；2026 年 6 月科创板 IPO 获受理，拟募资 12 亿元。",
+"en": "Semiconductor-equipment motion stage maker with in-house piezo ceramics, multilayer process, piezo motors and drivers; STAR Market IPO accepted June 2026 (RMB 1.2 bn)."
+},
+"web": "https://www.ygbdt.com",
+"wechat": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"linkedin": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"contact": {
+"zh": "官网资料申请表",
+"en": "Website request form"
+},
+"hq": {
+"zh": "上海；苏州基地",
+"en": "Shanghai; Suzhou site"
+},
+"owner": {
+"zh": "民营；实控人吴立伟、杨晓峰（合计约 56.59% 表决权）；30 余家机构股东",
+"en": "Private; controllers Wu Liwei and Yang Xiaofeng (~56.59% votes); 30+ institutional investors"
+},
+"founded": "2019",
+"employees": {
+"zh": "截至 2025 年末研发人员 113 名，占 26.78%（推算总人数约 420，推算值）",
+"en": "113 R&D staff at end-2025 = 26.78% (implies ~420 total, derived)"
+},
+"rd": {
+"zh": "授权专利 283 项（发明 155 项）",
+"en": "283 granted patents (155 invention)"
+},
+"capacity": {
+"zh": "1200㎡研发办公与实验室、200㎡调试间（早期数据）",
+"en": "1,200 m² R&D/lab, 200 m² integration room (early data)"
+},
+"model": {
+"zh": "零部件与子系统制造商（OEM 供应半导体设备厂）",
+"en": "Component/subsystem OEM supplier to tool makers"
+},
+"industries": {
+"zh": "半导体前道量检测、先进封装、泛半导体、新能源、显示",
+"en": "Semiconductor metrology, advanced packaging, display, new energy"
+},
+"lines": {
+"zh": "精密运动台、特种电机、压电产品（压电封装致动器、微步/惯性/螺杆电机、多层叠堆、大推力叠堆）、静电吸盘、多轴控制器与压电驱动器",
+"en": "Motion stages, special motors, piezo products (packaged actuators, piezo motors, multilayer stacks), e-chucks, controllers and piezo drivers"
+},
+"depth": {
+"zh": "深（半导体方向）",
+"en": "Deep (semiconductor focus)"
+},
+"diff": {
+"zh": "压电材料—电机—运动台全链自研；客户含上海精测、北方华创、上海微电子等头部设备厂",
+"en": "Ceramic-to-stage vertical integration; customers include leading Chinese tool makers"
+},
+"certs": {
+"zh": "“小巨人”（媒体报道）；其余未核实",
+"en": "'Little Giant' (media); others not verified"
+},
+"export": {
+"zh": "未见明显海外业务",
+"en": "No visible overseas business"
+},
+"channels": {
+"zh": "直销设备厂",
+"en": "Direct to OEMs"
+},
+"support": {
+"zh": "本地强",
+"en": "Strong locally"
+},
+"pricing": {
+"zh": "未公开；招股书提示定价可能承压",
+"en": "Not public; prospectus flags price pressure risk"
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"news": [
+{
+"d": "2026-06-30",
+"zh": "科创板 IPO 获上交所受理",
+"en": "STAR Market IPO accepted",
+"s": "S27"
+},
+{
+"d": "2026-10-30",
+"zh": "回复首轮问询：上半年扭亏；前五大客户占比 75% 以上",
+"en": "First inquiry reply: H1 profitable; top-5 customers >75%",
+"s": "S27"
+},
+{
+"d": "2025-08",
+"zh": "获上海国盛投资",
+"en": "Investment from Shanghai Guosheng",
+"s": "S26"
+}
+],
+"swot": {
+"s": {
+"zh": "资本充足、材料自研、头部设备厂客户",
+"en": "Well funded, own ceramics, top OEM customers"
+},
+"w": {
+"zh": "客户集中；未见快反镜整机与航天业务",
+"en": "Customer concentration; no FSM units or space business seen"
+},
+"o": {
+"zh": "IPO 后扩产，向光通信快反镜驱控延伸",
+"en": "Post-IPO expansion into FSM drives for optical comms"
+},
+"t": {
+"zh": "在半导体设备的压电叠堆/驱动器国产替代上直接取代进口",
+"en": "Displaces imported stacks/drivers in tool makers"
+}
+},
+"threatWhy": {
+"zh": "在半导体设备的压电促动器与驱动器上直接竞争；快反镜方面只提供压电陶瓷与驱控组件，不是整机对手。",
+"en": "Direct rival for piezo actuators/drivers in chip tools; in FSM it supplies ceramics and drives, not complete mirrors."
+},
+"bench": {
+"fsm": "na",
+"act": "equal",
+"ctrl": "equal",
+"sys": "stronger"
+},
+"perception": {
+"zh": "资本市场与财经媒体高曝光",
+"en": "High visibility in financial media"
+},
+"evidence": [
+{
+"c": {
+"zh": "成立于 2019 年；IPO 拟募资 12 亿元",
+"en": "Founded 2019; IPO RMB 1.2 bn"
+},
+"s": "S51"
+},
+{
+"c": {
+"zh": "压电产品与研发人员、专利数据",
+"en": "Piezo products, R&D headcount, patents"
+},
+"s": "S28"
+},
+{
+"c": {
+"zh": "快反镜用叠堆：最大 180 μm、推力 4000 N、亚纳米分辨率（2026-12-08 复核当前页面）",
+"en": "FSM stacks: up to 180 µm, 4000 N, sub-nm (current page, re-checked 2026-12-08)"
+},
+"s": "S86"
+}
+],
+"short": {
+"zh": "隐冠",
+"en": "YiNGUAN"
+}
+},
+{
+"id": "ruikongxin",
+"profile": "detailed",
+"name": {
+"zh": "安徽瑞控信光电技术股份有限公司",
+"en": "Anhui Ruikongxin Optoelectronic Technology"
+},
+"cls": "indirect",
+"threat": "high",
+"type": "private",
+"region": {
+"zh": "安徽 合肥（据招聘信息）",
+"en": "Hefei, Anhui (per job listings)"
+},
+"cats": [
+"fsm",
+"sys"
+],
+"cust": [
+"defense",
+"space"
+],
+"fit": {
+"semi": 0,
+"laser": 1,
+"optics": 2,
+"sci": 0,
+"space": 2,
+"defense": 2,
+"med": 0,
+"research": 0
+},
+"score": {
+"tech": 7,
+"local": 8
+},
+"summary": {
+"zh": "以音圈快反镜、摆镜、电调镜与涡流传感器为核心的光机电企业，主攻激光制导、光电对抗、空间探测与激光通信。",
+"en": "Opto-mechatronics firm built on voice-coil FSMs, scan mirrors and eddy-current sensors, serving guidance, countermeasures, space and laser comms."
+},
+"web": "https://www.raycon-tech.cn",
+"wechat": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"linkedin": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"contact": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"hq": {
+"zh": "合肥（据招聘信息，待核实）",
+"en": "Hefei (per job listings, to verify)"
+},
+"owner": {
+"zh": "股份公司（是否上市未核实）",
+"en": "Joint-stock (listing status not verified)"
+},
+"founded": {
+"zh": "未公开",
+"en": "Not public"
+},
+"employees": {
+"zh": "未公开",
+"en": "Not public"
+},
+"rd": {
+"zh": "自研涡流传感器、音圈电机、柔性铰链；“专精特新小巨人”",
+"en": "In-house eddy-current sensors, voice-coil motors, flexures; 'Little Giant'"
+},
+"capacity": {
+"zh": "未公开",
+"en": "Not public"
+},
+"model": {
+"zh": "单元—组件—系统全链制造",
+"en": "Unit-to-system manufacturer"
+},
+"industries": {
+"zh": "激光制导、光电测控、光电侦察与对抗、精密制造、空间探测、激光通信",
+"en": "Laser guidance, EO measurement, reconnaissance/countermeasures, precision manufacturing, space, laser comms"
+},
+"lines": {
+"zh": "音圈快反镜 8 款（1/2/3 英寸、椭圆、中空、大角度、大尺寸、商用型）及新品 FSMEFC-16/24；摆镜、电调镜、调焦镜；电涡流传感器、电感编码器、音圈电机；光电雷达与激光反无人机系统",
+"en": "8 voice-coil FSMs (1/2/3-inch, elliptical, hollow, large-angle, large, commercial) plus new FSMEFC-16/24; scan, tuning and focus mirrors; eddy-current sensors, inductive encoders, VCMs; EO radar and laser counter-UAS systems"
+},
+"depth": {
+"zh": "深（国防光电）",
+"en": "Deep (defence EO)"
+},
+"diff": {
+"zh": "自称“国内领先”；音圈快反镜入选 2025 年江苏省航空航天学会优秀产品目录",
+"en": "Claims domestic leadership; voice-coil FSM in 2025 Jiangsu aerospace society list"
+},
+"certs": {
+"zh": "国家高新技术企业、专精特新“小巨人”",
+"en": "National high-tech, 'Little Giant'"
+},
+"export": {
+"zh": "未见",
+"en": "None seen"
+},
+"channels": {
+"zh": "直销（国防体系，推断）",
+"en": "Direct (defence, inference)"
+},
+"support": {
+"zh": "本地强（推断）",
+"en": "Strong locally (inference)"
+},
+"pricing": {
+"zh": "未公开",
+"en": "Not public"
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"news": [
+{
+"d": "2026-12-04",
+"zh": "发布 FSMEFC-16/24 小型音圈快反镜：±1°、1000 Hz@0.01°、≤36 g",
+"en": "Launched FSMEFC-16/24 small voice-coil FSM: ±1°, 1000 Hz @0.01°, ≤36 g",
+"s": "S68"
+},
+{
+"d": "2025-08",
+"zh": "音圈电机快反镜入选江苏省航空航天学会《优秀航空航天产品/应用目录》",
+"en": "Voice-coil FSM listed in Jiangsu Aerospace Society excellent products catalogue",
+"s": "S22"
+}
+],
+"swot": {
+"s": {
+"zh": "国防渠道、传感器自研、系统级交付",
+"en": "Defence access, own sensors, system delivery"
+},
+"w": {
+"zh": "音圈路线；多数型号官网未公开参数",
+"en": "Voice coil; most models have no public specs"
+},
+"o": {
+"zh": "低空与激光通信",
+"en": "Low-altitude and laser comms"
+},
+"t": {
+"zh": "国防类项目通常倾向国产（假设，需招标数据验证）",
+"en": "Defence projects likely favour domestic (assumption to verify with tender data)"
+}
+},
+"threatWhy": {
+"zh": "在国防光电与大行程快反镜领域，客户可能直接选择其音圈方案而不考虑压电。",
+"en": "In defence EO and large-stroke FSM, buyers may choose its voice-coil solution over piezo outright."
+},
+"bench": {
+"fsm": "equal",
+"act": "na",
+"ctrl": "na",
+"sys": "stronger"
+},
+"perception": {
+"zh": "展会资料自称核心技术“完全自主可控”",
+"en": "Trade-show profile stresses full indigenous control"
+},
+"evidence": [
+{
+"c": {
+"zh": "产品与应用领域、小巨人",
+"en": "Products, sectors, Little Giant"
+},
+"s": "S25"
+},
+{
+"c": {
+"zh": "音圈快反镜入选航空航天产品目录",
+"en": "Voice-coil FSM in aerospace catalogue"
+},
+"s": "S22"
+},
+{
+"c": {
+"zh": "被列为国内快反镜制造商",
+"en": "Listed as domestic FSM maker"
+},
+"s": "S21"
+},
+{
+"c": {
+"zh": "官网产品目录",
+"en": "Website catalogue"
+},
+"s": "S67"
+},
+{
+"c": {
+"zh": "FSMEFC-16/24 参数",
+"en": "FSMEFC-16/24 specs"
+},
+"s": "S68"
+},
+{
+"c": {
+"zh": "合肥招聘岗位",
+"en": "Hefei job listing"
+},
+"s": "S69"
+}
+],
+"short": {
+"zh": "瑞控信",
+"en": "Ruikongxin"
+}
+},
+{
+"id": "sanying",
+"profile": "basic",
+"name": {
+"zh": "三英精控（天津）仪器设备有限公司",
+"en": "Sanying MotionControl Instruments (Tianjin)"
+},
+"cls": "direct",
+"threat": "med",
+"type": "private",
+"region": {
+"zh": "天津",
+"en": "Tianjin"
+},
+"cats": [
+"sys",
+"act",
+"ctrl"
+],
+"cust": [
+"research",
+"oem"
+],
+"fit": {
+"semi": 1,
+"laser": 0,
+"optics": 1,
+"sci": 2,
+"space": 0,
+"defense": 0,
+"med": 0,
+"research": 2
+},
+"score": {
+"tech": 5.5,
+"local": 7.5
+},
+"summary": {
+"zh": "天津三英精密仪器体系内企业，做压电纳米定位台、压电电机长行程平台与配套控制器，全国 5 个办事处，服务科研与仪器厂。",
+"en": "Part of the Tianjin Sanying group: piezo nanopositioning stages, long-travel piezo-motor stages and controllers, five regional offices, serving labs and instrument makers."
+},
+"web": "https://www.symc-tec.com",
+"hq": {
+"zh": "天津武清开发区；深圳、上海、西安、成都、武汉设办事处",
+"en": "Wuqing Development Zone, Tianjin; offices in Shenzhen, Shanghai, Xi'an, Chengdu, Wuhan"
+},
+"owner": {
+"zh": "三英精密体系内公司（2023 年半年报释义）",
+"en": "Within Sanying Precision group (2023 interim report)"
+},
+"founded": {
+"zh": "未公开",
+"en": "Not public"
+},
+"model": {
+"zh": "制造商 + 系统集成",
+"en": "Manufacturer + integration"
+},
+"lines": {
+"zh": "NS 系列压电纳米定位台（Z、XYZ、大通孔）、PPS 系列压电电机位移平台、MMC-100/110 压电位移台控制器",
+"en": "NS piezo nanopositioning stages (Z, XYZ, large aperture), PPS piezo-motor stages, MMC-100/110 controllers"
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"threatWhy": {
+"zh": "在科研院所纳米定位与运动台采购中可能同场竞标；未见快反镜与放大型促动器。",
+"en": "Likely rival in research nanopositioning tenders; no FSM or amplified actuators seen."
+},
+"bench": {
+"fsm": "na",
+"act": "na",
+"ctrl": "na",
+"sys": "equal"
+},
+"evidence": [
+{
+"c": {
+"zh": "专注精密运动控制技术与系统集成",
+"en": "Focus on precision motion control and integration"
+},
+"s": "S30"
+},
+{
+"c": {
+"zh": "为三英精密体系内子公司",
+"en": "Subsidiary within Sanying group"
+},
+"s": "S31"
+},
+{
+"c": {
+"zh": "PPS-60 参数与公司地址、办事处",
+"en": "PPS-60 specs, address, offices"
+},
+"s": "S70"
+},
+{
+"c": {
+"zh": "MMC-100 控制器",
+"en": "MMC-100 controller"
+},
+"s": "S71"
+}
+],
+"short": {
+"zh": "三英精控",
+"en": "Sanying"
+},
+"contact": "022-29516025 · sales@symc-tec.com"
+},
+{
+"id": "maikai",
+"profile": "detailed",
+"name": {
+"zh": "上海麦锴科技有限公司",
+"en": "Shanghai MEXpert Technology"
+},
+"cls": "emerging",
+"threat": "high",
+"type": "spinoff",
+"region": {
+"zh": "上海 嘉定",
+"en": "Jiading, Shanghai"
+},
+"cats": [
+"fsm",
+"sys"
+],
+"fit": {
+"space": 2,
+"optics": 1,
+"laser": 1
+},
+"score": {
+"tech": 6.5,
+"local": 8
+},
+"summary": {
+"zh": "上海微系统所孵化的压电 MEMS 微镜公司，MMS223 快反镜 5 mm 镜、±7–12 mrad、封装约 35–41 mm 见方，官网明确定位为替代传统压电快反镜的卫星激光通信方案。",
+"en": "CAS SIMIT spin-off making piezo MEMS mirrors; MMS223 has a 5 mm mirror, ±7–12 mrad, 35–41 mm package, positioned explicitly as a replacement for classic piezo FSMs in satellite laser comms."
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"threatWhy": {
+"zh": "同城、直接以“替代压电快反镜”为卖点，瞄准赛得航最看重的商业航天激光通信；若星座终端走量，MEMS 的体积与成本优势明显。",
+"en": "Same city, sells itself as the replacement for piezo FSMs, and targets Saidehang's priority market of commercial-space laser comms; MEMS wins on size and cost if constellation terminals go to volume."
+},
+"bench": {
+"fsm": "weaker",
+"sys": "na"
+},
+"evidence": [
+{
+"c": {
+"zh": "MMS223 参数、地址、替代压电快反镜定位",
+"en": "MMS223 specs, address, replacement positioning"
+},
+"s": "S53"
+},
+{
+"c": {
+"zh": "微系统所孵化、高新技术企业、产品线",
+"en": "SIMIT incubation, high-tech status, product lines"
+},
+"s": "S54"
+},
+{
+"c": {
+"zh": "产品线与通用参数（1–15 mm 镜、≥2 kHz 开环带宽）",
+"en": "Product lines and general specs (1–15 mm mirrors, ≥2 kHz open-loop bandwidth)"
+},
+"s": "S55"
+},
+{
+"c": {
+"zh": "被行业报告列为快反镜企业",
+"en": "Listed as FSM maker in reports"
+},
+"s": "S20"
+}
+],
+"short": {
+"zh": "麦锴",
+"en": "MEXpert"
+},
+"web": "https://www.mexpert.cn",
+"contact": "021-59947176",
+"hq": {
+"zh": "上海市嘉定区皇庆路333号9号楼303",
+"en": "Rm 303, Bldg 9, 333 Huangqing Rd, Jiading, Shanghai"
+},
+"owner": {
+"zh": "中科院上海微系统所传感技术国家重点实验室孵化",
+"en": "Incubated by CAS SIMIT State Key Lab of Transducer Technology"
+},
+"founded": {
+"zh": "未公开",
+"en": "Not public"
+},
+"certs": {
+"zh": "国家高新技术企业（2025 年第二批）",
+"en": "National high-tech enterprise (2025, batch 2)"
+},
+"lines": {
+"zh": "MEMS 快速反射镜（MMS223/225/228）、MEMS 扫描振镜、MEMS 投影振镜、驱动板/主控板/跟瞄系统",
+"en": "MEMS FSMs (MMS223/225/228), MEMS scanning and projection mirrors, driver/controller boards, tracking system"
+},
+"diff": {
+"zh": "压电 MEMS 微镜，自有设计—制造—封测；官网称可替代传统压电快反镜，面向低轨卫星、飞机、舰船激光通信",
+"en": "Piezo MEMS micromirrors with in-house design, fab and test; markets them as a replacement for classic piezo FSMs in LEO, airborne and ship laser comms"
+},
+"swot": {
+"s": {
+"zh": "体积小、可批量、本地（上海）、院所技术背景",
+"en": "Small, batch-producible, local (Shanghai), institute pedigree"
+},
+"w": {
+"zh": "镜径 5 mm 级；MMS223 谐振 0.5–0.7 kHz、重复定位 ≤10 μrad（厂商值）",
+"en": "5 mm-class mirror; MMS223 resonance 0.5–0.7 kHz, repeatability ≤10 µrad (vendor values)"
+},
+"o": {
+"zh": "低轨星座终端批量化",
+"en": "Volume LEO constellation terminals"
+},
+"t": {
+"zh": "在小口径星间/星地终端直接替换压电快反镜",
+"en": "Directly replaces piezo FSMs in small-aperture satellite terminals"
+}
+},
+"perception": {
+"zh": "行业媒体（麦姆斯咨询）与卫星通信科普文章中出现",
+"en": "Appears in MEMS industry media and satellite-comms explainers"
+},
+"news": [
+{
+"d": "2025-12-27",
+"zh": "获评国家高新技术企业",
+"en": "Certified national high-tech enterprise",
+"s": "S54"
+}
+]
+},
+{
+"id": "dimi",
+"profile": "basic",
+"name": {
+"zh": "黑龙江迪米电陶科技有限公司",
+"en": "Heilongjiang Dimi Electroceramics Technology"
+},
+"cls": "direct",
+"threat": "med",
+"type": "private",
+"region": {
+"zh": "黑龙江 哈尔滨",
+"en": "Harbin, Heilongjiang"
+},
+"cats": [
+"fsm",
+"act",
+"ctrl",
+"sys"
+],
+"fit": {
+"research": 2,
+"sci": 1
+},
+"score": {
+"tech": 5.5,
+"local": 8
+},
+"summary": {
+"zh": "哈尔滨压电陶瓷企业，产品从叠堆、位移放大型促动器到驱动电源与 ±5 mrad 快反镜，覆盖赛得航全部三大品类，面向科研、教学与工业。",
+"en": "Harbin piezo maker covering stacks, amplified actuators, drivers and a ±5 mrad FSM — all three Saidehang categories — for research, teaching and industry."
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"threatWhy": {
+"zh": "产品线与赛得航三大品类全部重叠，并直接提供位移放大型促动器；规模与参数完整度尚低，暂评中。",
+"en": "Overlaps all three categories including amplified actuators; scale and spec completeness still low, rated medium."
+},
+"bench": {
+"fsm": "weaker",
+"act": "equal",
+"ctrl": "na"
+},
+"evidence": [
+{
+"c": {
+"zh": "列为快反镜制造商",
+"en": "Listed as FSM maker"
+},
+"s": "S21"
+},
+{
+"c": {
+"zh": "产品线、地址、联系方式、快反镜 ±5 mrad",
+"en": "Products, address, contact, ±5 mrad FSM"
+},
+"s": "S56"
+},
+{
+"c": {
+"zh": "DMDT150 叠堆参数",
+"en": "DMDT150 stack specs"
+},
+"s": "S57"
+}
+],
+"web": "https://www.dm-pzt.cn",
+"contact": "dimidiantao@163.com",
+"hq": {
+"zh": "哈尔滨松北区华美太古广场",
+"en": "Huamei Taigu Plaza, Songbei, Harbin"
+},
+"founded": {
+"zh": "未公开（网站备案 2025 年）",
+"en": "Not public (website ICP filing 2025)"
+},
+"lines": {
+"zh": "叠堆/封装压电陶瓷、位移放大型促动器（34–2000 μm）、1–100+ 通道驱动电源与控制器、快反镜 DMFSM.05S（±5 mrad）、压电偏转台、纳米位移台、压电电机、点胶阀、六自由度并联台",
+"en": "Stacks and packaged piezo, amplified actuators (34–2000 µm), 1–100+ channel drivers and controllers, FSM DMFSM.05S (±5 mrad), tilt stages, nanostages, piezo motors, dispensing valves, hexapod"
+},
+"short": {
+"zh": "迪米电陶",
+"en": "Dimi"
+}
+},
+{
+"id": "nadong",
+"profile": "basic",
+"name": {
+"zh": "上海纳动纳米位移技术有限公司",
+"en": "Shanghai NanoMotions"
+},
+"cls": "direct",
+"threat": "med",
+"type": "private",
+"region": {
+"zh": "上海",
+"en": "Shanghai"
+},
+"cats": [
+"fsm",
+"act",
+"sys"
+],
+"fit": {
+"research": 1,
+"optics": 1,
+"sci": 1
+},
+"score": {
+"tech": 5.5,
+"local": 7.5
+},
+"summary": {
+"zh": "上海压电纳米定位厂商，称有约 20 年行业经验，产品含偏摆台与光束偏转镜；公开参数很少。",
+"en": "Shanghai piezo nanopositioning maker claiming ~20 years' experience, incl. tip/tilt platforms and beam-deflection mirrors; few public specs."
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"threatWhy": {
+"zh": "同城、与快反镜和促动器重叠，但公开参数少，暂评中。",
+"en": "Same city, overlaps FSM and actuators, few public specs; medium."
+},
+"bench": {},
+"evidence": [
+{
+"c": {
+"zh": "列为中国压电快反镜生产商",
+"en": "Listed as Chinese piezo FSM producer"
+},
+"s": "S23"
+},
+{
+"c": {
+"zh": "产品线、ISO 9001、联系方式",
+"en": "Products, ISO 9001, contact"
+},
+"s": "S65"
+}
+],
+"short": {
+"zh": "纳动纳米",
+"en": "NanoMotions"
+},
+"contact": "sales@nanomotions.com",
+"certs": "ISO 9001:2015",
+"lines": {
+"zh": "压电偏摆台、压电光束偏转镜、压电纳米定位与扫描台、压电物镜聚焦台、压电促动器、定制/OEM",
+"en": "Piezo tip/tilt platforms, beam-deflection mirrors, nanopositioning/scanning stages, objective focusers, actuators, custom/OEM"
+}
+},
+{
+"id": "natsu",
+"profile": "basic",
+"name": {
+"zh": "北京纳兹精密科技有限公司",
+"en": "Beijing Natsu Precision Technology"
+},
+"cls": "indirect",
+"threat": "low",
+"type": "private",
+"region": {
+"zh": "北京",
+"en": "Beijing"
+},
+"cats": [
+"fsm",
+"sys"
+],
+"fit": {
+"optics": 1,
+"research": 1
+},
+"score": {
+"tech": 5,
+"local": 7
+},
+"summary": {
+"zh": "纳米位移台与音圈快反镜供应商，公开了快反镜关键参数（±1.5°、2 μrad 重复性）。",
+"en": "Nanostage and voice-coil FSM supplier; publishes key FSM specs (±1.5°, 2 µrad repeatability)."
+},
+"web": "http://www.nano-stage.com",
+"hq": {
+"zh": "北京",
+"en": "Beijing"
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"threatWhy": {
+"zh": "大角度低带宽场景的替代方案，与压电快反镜重叠有限。",
+"en": "Large-angle, low-bandwidth alternative; limited overlap with piezo FSM."
+},
+"bench": {
+"fsm": "weaker"
+},
+"evidence": [
+{
+"c": {
+"zh": "音圈快反镜参数",
+"en": "Voice-coil FSM specs"
+},
+"s": "S32"
+}
+],
+"short": {
+"zh": "纳兹",
+"en": "Natsu"
+}
+},
+{
+"id": "xunlai",
+"profile": "basic",
+"name": {
+"zh": "北京迅来光电技术有限公司",
+"en": "Beijing Xunlai Photoelectric Technology"
+},
+"cls": "indirect",
+"threat": "low",
+"type": "private",
+"region": {
+"zh": "北京",
+"en": "Beijing"
+},
+"cats": [
+"fsm"
+],
+"fit": {
+"defense": 2,
+"optics": 1,
+"semi": 1,
+"laser": 1
+},
+"score": {
+"tech": 5,
+"local": 7
+},
+"summary": {
+"zh": "2014 年成立的北京音圈快反镜厂商，主攻国防光电与激光通信，2026 年参加北京国防装备展；2026 年公开快反镜控制专利。",
+"en": "Beijing voice-coil FSM maker founded 2014, focused on defence EO and laser comms; exhibited at the 2026 Beijing defence expo; FSM control patent published 2026."
+},
+"priceTier": "unclear",
+"servicePos": "unclear",
+"threatWhy": {
+"zh": "控制算法投入是信号，但技术路线不同。",
+"en": "Investing in control algorithms, but different technology."
+},
+"bench": {
+"fsm": "na"
+},
+"news": [
+{
+"d": "2026-01-19",
+"zh": "参加第十五届北京国防信息化装备展",
+"en": "Exhibiting at 15th Beijing defence IT equipment expo",
+"s": "S72"
+},
+{
+"d": "2026-05-05",
+"zh": "专利 CN121978949A 公开：快反镜分区控制与状态预测",
+"en": "Patent CN121978949A published: partitioned FSM control",
+"s": "S33"
+}
+],
+"evidence": [
+{
+"c": {
+"zh": "列为音圈快反镜生产企业",
+"en": "Listed as voice-coil FSM maker"
+},
+"s": "S22"
+},
+{
+"c": {
+"zh": "快反镜控制专利",
+"en": "FSM control patent"
+},
+"s": "S33"
+},
+{
+"c": {
+"zh": "成立年份、地址、应用领域",
+"en": "Founded, address, sectors"
+},
+"s": "S72"
+}
+],
+"short": {
+"zh": "迅来",
+"en": "Xunlai"
+},
+"founded": "2014",
+"web": "https://fastscan.cn",
+"hq": {
+"zh": "北京顺义区顺西南路50号新科大厦",
+"en": "Xinke Bldg, 50 Shunxi South Rd, Shunyi, Beijing"
+},
+"lines": {
+"zh": "音圈快反镜及光学扫描跟踪系统",
+"en": "Voice-coil FSMs and optical scan/track systems"
+},
+"industries": {
+"zh": "激光通信、半导体、光电吊舱、光电对抗、激光测距、精密制造",
+"en": "Laser comms, semiconductor, EO pods, countermeasures, ranging, precision manufacturing"
+}
+},
+{
+"id": "xuankong",
+"profile": "basic",
+"name": {
+"zh": "炫控纬度光电科技",
+"en": "Xuankong Weidu Optoelectronics"
+},
+"cls": "indirect",
+"threat": "low",
+"type": "private",
+"region": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"cats": [
+"fsm"
+],
+"fit": {},
+"score": null,
+"summary": {
+"zh": "行业报告列为音圈快反镜生产企业；其余信息未核实。（2026-12-08 再次检索，未找到官网或产品资料。）",
+"en": "Listed as voice-coil FSM maker; nothing else verified. (Searched again 2026-12-08: no website or product data found.)"
+},
+"priceTier": "unclear",
+"servicePos": "unclear",
+"threatWhy": {
+"zh": "信息不足。",
+"en": "Insufficient information."
+},
+"bench": {},
+"evidence": [
+{
+"c": {
+"zh": "列为音圈快反镜生产企业",
+"en": "Listed as voice-coil FSM maker"
+},
+"s": "S22"
+}
+],
+"short": {
+"zh": "炫控纬度",
+"en": "Xuankong"
+}
+},
+{
+"id": "maiwei",
+"profile": "basic",
+"name": {
+"zh": "成都迈微信光电仪器",
+"en": "Chengdu Maiweixin Optoelectronic Instruments"
+},
+"cls": "indirect",
+"threat": "low",
+"type": "private",
+"region": {
+"zh": "四川 成都",
+"en": "Chengdu, Sichuan"
+},
+"cats": [
+"fsm"
+],
+"fit": {},
+"score": null,
+"summary": {
+"zh": "行业报告列为音圈快反镜生产企业；地处光电所所在的成都光电产业集群。（2026-12-08 再次检索，未找到官网或产品资料。）",
+"en": "Listed as voice-coil FSM maker; located in Chengdu's optoelectronics cluster. (Searched again 2026-12-08: no website or product data found.)"
+},
+"priceTier": "unclear",
+"servicePos": "unclear",
+"threatWhy": {
+"zh": "信息不足。",
+"en": "Insufficient information."
+},
+"bench": {},
+"evidence": [
+{
+"c": {
+"zh": "列为音圈快反镜生产企业",
+"en": "Listed as voice-coil FSM maker"
+},
+"s": "S22"
+}
+],
+"short": {
+"zh": "迈微信",
+"en": "Maiweixin"
+}
+},
+{
+"id": "aigtek",
+"profile": "basic",
+"name": {
+"zh": "西安安泰电子科技有限公司（Aigtek）",
+"en": "Xi'an Aigtek Electronic Technology"
+},
+"cls": "indirect",
+"threat": "med",
+"type": "private",
+"region": {
+"zh": "陕西 西安",
+"en": "Xi'an, Shaanxi"
+},
+"cats": [
+"ctrl"
+],
+"fit": {
+"sci": 1,
+"research": 2
+},
+"score": {
+"tech": 5,
+"local": 8.5
+},
+"summary": {
+"zh": "通用高压/功率放大器厂商，产品明确面向压电陶瓷驱动，在高校实验室知名度高。",
+"en": "General high-voltage/power amplifier maker explicitly targeting piezo drive; well known in university labs."
+},
+"web": "https://www.aigtek.com",
+"contact": "029-88865020",
+"hq": {
+"zh": "西安",
+"en": "Xi'an"
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"lines": {
+"zh": "高压放大器（如 ATA-67100 0–20kV）、功率放大器、压电驱动类放大器（ATA-2168 等）",
+"en": "HV amplifiers (e.g. ATA-67100 0–20 kV), power amplifiers, piezo-drive amplifiers (ATA-2168…)"
+},
+"threatWhy": {
+"zh": "科研客户买放大器时的默认国产选项；不提供闭环位置控制与促动器配套。",
+"en": "Default domestic amplifier for labs; no closed-loop position control or actuator pairing."
+},
+"bench": {
+"ctrl": "weaker"
+},
+"perception": {
+"zh": "CSDN、B站、电子发烧友大量应用文章",
+"en": "Heavy content on CSDN, Bilibili, EET-China"
+},
+"evidence": [
+{
+"c": {
+"zh": "ATA-67100 面向压电促动器，0–20kV、2mA、DC–1.2kHz",
+"en": "ATA-67100 for piezo actuators, 0–20 kV, 2 mA, DC–1.2 kHz"
+},
+"s": "S35"
+}
+],
+"short": {
+"zh": "安泰电子",
+"en": "Aigtek"
+}
+},
+{
+"id": "hans",
+"profile": "basic",
+"name": {
+"zh": "大族激光（振镜业务）",
+"en": "Han's Laser (galvo scanners)"
+},
+"cls": "indirect",
+"threat": "low",
+"type": "listed",
+"region": {
+"zh": "广东 深圳",
+"en": "Shenzhen, Guangdong"
+},
+"cats": [
+"fsm"
+],
+"fit": {
+"laser": 2
+},
+"score": {
+"tech": 6,
+"local": 9
+},
+"summary": {
+"zh": "上市公司（002008），自产 UltraScan 系列振镜，定位替代进口振镜，用于打标、切割与微加工。",
+"en": "Listed (002008); in-house UltraScan galvo scanners positioned as import substitutes for marking and micro-machining."
+},
+"web": "https://www.hanslaser.com",
+"priceTier": "low",
+"servicePos": "strong",
+"threatWhy": {
+"zh": "激光加工中大角度扫描用振镜而非快反镜；仅在“小角度精修”与振镜叠加场景交叉。",
+"en": "Laser processing uses galvos for large-angle scanning; overlaps only where FSM adds fine correction."
+},
+"bench": {
+"fsm": "na"
+},
+"evidence": [
+{
+"c": {
+"zh": "UltraScan 规格与“替代进口”定位",
+"en": "UltraScan specs and import-substitution positioning"
+},
+"s": "S34"
+}
+],
+"short": {
+"zh": "大族激光",
+"en": "Han's Laser"
+}
+},
+{
+"id": "tongmao",
+"profile": "basic",
+"name": {
+"zh": "昆山同茂电子有限公司",
+"en": "Kunshan Tongmao Electronics"
+},
+"cls": "indirect",
+"threat": "low",
+"type": "private",
+"region": {
+"zh": "江苏 昆山",
+"en": "Kunshan, Jiangsu"
+},
+"cats": [
+"sys"
+],
+"fit": {
+"defense": 1
+},
+"score": null,
+"summary": {
+"zh": "音圈马达供应商，宣传其音圈马达已在多个快反镜中应用；是音圈快反镜厂商的上游。",
+"en": "Voice-coil motor supplier citing several FSM applications; upstream of voice-coil FSM makers."
+},
+"web": "https://www.sztmmotor.com",
+"priceTier": "unclear",
+"servicePos": "strong",
+"threatWhy": {
+"zh": "降低音圈快反镜的进入门槛，间接扩大替代方案供给。",
+"en": "Lowers entry barrier for voice-coil FSM makers."
+},
+"bench": {},
+"evidence": [
+{
+"c": {
+"zh": "音圈马达用于快反镜；国防系统多用音圈快反镜（厂商观点）",
+"en": "VCMs used in FSMs; vendor view that defence favours voice coil"
+},
+"s": "S44"
+}
+],
+"short": {
+"zh": "同茂",
+"en": "Tongmao"
+}
+},
+{
+"id": "simit",
+"profile": "basic",
+"name": {
+"zh": "中国科学院上海微系统与信息技术研究所（MEMS 快反镜团队）",
+"en": "CAS SIMIT (MEMS FSM team)"
+},
+"cls": "emerging",
+"threat": "med",
+"type": "research",
+"region": {
+"zh": "上海",
+"en": "Shanghai"
+},
+"cats": [
+"fsm"
+],
+"fit": {
+"space": 2
+},
+"score": {
+"tech": 6,
+"local": 3
+},
+"summary": {
+"zh": "研制集成角度传感器的 10 mm 口径压电 MEMS 快反镜，面向卫星激光通信。其传感技术国家重点实验室孵化了麦锴科技（MEXpert）。",
+"en": "Developed a 10 mm piezo MEMS FSM with integrated angle sensor for satellite laser comms; its transducer state key lab incubated MEXpert."
+},
+"priceTier": "unclear",
+"servicePos": "unclear",
+"threatWhy": {
+"zh": "技术源头；产业化主体为麦锴科技，威胁评级见麦锴档案。",
+"en": "Technology source; commercialised via MEXpert — see that profile for threat."
+},
+"bench": {
+"fsm": "na"
+},
+"news": [
+{
+"d": "6-30（年份待核实）",
+"zh": "发布集成角度传感器的 MEMS 快反镜成果",
+"en": "Announced MEMS FSM with integrated angle sensor",
+"s": "S40"
+}
+],
+"evidence": [
+{
+"c": {
+"zh": "±2 mrad @500Hz，最小分辨 0.3 μrad",
+"en": "±2 mrad @ 500 Hz, 0.3 µrad resolution"
+},
+"s": "S40"
+}
+],
+"short": {
+"zh": "上海微系统所",
+"en": "CAS SIMIT"
+}
+},
+{
+"id": "ioe",
+"profile": "basic",
+"name": {
+"zh": "中国科学院光电技术研究所（成都）",
+"en": "CAS Institute of Optics and Electronics (Chengdu)"
+},
+"cls": "emerging",
+"threat": "med",
+"type": "research",
+"region": {
+"zh": "四川 成都",
+"en": "Chengdu, Sichuan"
+},
+"cats": [
+"fsm"
+],
+"fit": {
+"optics": 2,
+"space": 1,
+"research": 2
+},
+"score": {
+"tech": 7,
+"local": 3
+},
+"summary": {
+"zh": "自适应光学重点实验室自研压电快反镜（75 mm 口径、4.2 mrad、671 Hz）。既是潜在客户，也是自研替代者。",
+"en": "Adaptive-optics lab building its own piezo FSMs (75 mm, 4.2 mrad, 671 Hz). Potential customer and in-house substitute."
+},
+"priceTier": "na",
+"servicePos": "na",
+"threatWhy": {
+"zh": "大院所自研降低外购需求；同时也是高端部件的潜在买家。",
+"en": "In-house builds reduce purchases, but also a buyer of high-end parts."
+},
+"bench": {
+"fsm": "equal"
+},
+"evidence": [
+{
+"c": {
+"zh": "紧凑型压电快反镜实测参数",
+"en": "Measured compact piezo FSM"
+},
+"s": "S41"
+}
+],
+"short": {
+"zh": "光电所",
+"en": "CAS IOE"
+}
+},
+{
+"id": "ciomp",
+"profile": "basic",
+"name": {
+"zh": "中国科学院长春光学精密机械与物理研究所",
+"en": "CAS CIOMP (Changchun)"
+},
+"cls": "emerging",
+"threat": "low",
+"type": "research",
+"region": {
+"zh": "吉林 长春",
+"en": "Changchun, Jilin"
+},
+"cats": [
+"fsm"
+],
+"fit": {
+"space": 2,
+"research": 2
+},
+"score": null,
+"summary": {
+"zh": "在激光通信 ATP 系统研究中采用音圈电机快反镜（自研方向）。",
+"en": "Uses voice-coil FSMs in its laser-comm ATP research (in-house)."
+},
+"priceTier": "na",
+"servicePos": "na",
+"threatWhy": {
+"zh": "自研替代 + 潜在客户。",
+"en": "In-house substitute and potential customer."
+},
+"bench": {},
+"evidence": [
+{
+"c": {
+"zh": "长春光机所将音圈 FSM 用于 ATP 研究",
+"en": "CIOMP applied voice-coil FSM in ATP research"
+},
+"s": "S42"
+}
+],
+"short": {
+"zh": "长光所",
+"en": "CAS CIOMP"
+}
+},
+{
+"id": "caep",
+"profile": "basic",
+"name": {
+"zh": "中国工程物理研究院 应用电子学研究所",
+"en": "CAEP Institute of Applied Electronics"
+},
+"cls": "emerging",
+"threat": "low",
+"type": "research",
+"region": {
+"zh": "四川 绵阳",
+"en": "Mianyang, Sichuan"
+},
+"cats": [
+"fsm"
+],
+"fit": {
+"defense": 2,
+"research": 1
+},
+"score": null,
+"summary": {
+"zh": "高能激光重点实验室自研车载压电快反镜（分辨率约 0.4 μrad，闭环带宽 >100 Hz）。",
+"en": "High-energy-laser lab built its own vehicle-borne piezo FSM (~0.4 µrad resolution, >100 Hz closed-loop bandwidth)."
+},
+"priceTier": "na",
+"servicePos": "na",
+"threatWhy": {
+"zh": "国防领域自研，外资品牌准入受限（假设）。",
+"en": "Defence in-house; foreign access likely limited (assumption)."
+},
+"bench": {},
+"evidence": [
+{
+"c": {
+"zh": "车载压电快反镜实测",
+"en": "Vehicle piezo FSM tests"
+},
+"s": "S43"
+}
+],
+"short": {
+"zh": "中物院应电所",
+"en": "CAEP"
+}
+},
+{
+"id": "pant",
+"profile": "basic",
+"name": {
+"zh": "苏州攀特电陶科技股份有限公司（PANT）",
+"en": "Suzhou PANT Piezoelectric Tech"
+},
+"short": {
+"zh": "攀特",
+"en": "PANT"
+},
+"cls": "direct",
+"threat": "med",
+"type": "private",
+"region": {
+"zh": "江苏 苏州（工厂地址列为南京）",
+"en": "Suzhou, Jiangsu (factory listed in Nanjing)"
+},
+"cats": [
+"act"
+],
+"fit": {
+"sci": 1
+},
+"score": {
+"tech": 5,
+"local": 8
+},
+"founded": "2006",
+"certs": "CE, RoHS, SGS, ISO 9001, ISO 14001",
+"export": {
+"zh": "Made-in-China 金牌供应商（2021 起），面向出口",
+"en": "Made-in-China Gold Member since 2021, export-oriented"
+},
+"lines": {
+"zh": "PTJ 系列多层压电叠堆（方形、环形）、放大型压电促动器、压电陶瓷元件",
+"en": "PTJ multilayer stacks (square, ring), amplified piezo actuators, piezo elements"
+},
+"summary": {
+"zh": "2006 年成立的压电陶瓷与多层叠堆厂商，通过 B2B 平台大量出口，产品含放大型促动器。",
+"en": "Piezo ceramics and multilayer stack maker founded 2006, exporting heavily via B2B platforms; also lists amplified actuators."
+},
+"priceTier": "low",
+"servicePos": "export",
+"threatWhy": {
+"zh": "低价叠堆与放大型促动器，可能在价格敏感项目中替代 APA/PPA。",
+"en": "Low-cost stacks and amplified actuators that can undercut APA/PPA in price-led projects."
+},
+"bench": {
+"act": "weaker"
+},
+"evidence": [
+{
+"c": {
+"zh": "成立年份、认证、PTJ150 参数",
+"en": "Founded, certifications, PTJ150 specs"
+},
+"s": "S66"
+}
+]
+},
+{
+"id": "sinogalvo",
+"profile": "basic",
+"name": {
+"zh": "Sino-Galvo（江苏）科技（中文全称待核实）",
+"en": "Sino-Galvo (Jiangsu) Technology"
+},
+"short": {
+"zh": "Sino-Galvo",
+"en": "Sino-Galvo"
+},
+"cls": "indirect",
+"threat": "low",
+"type": "private",
+"region": {
+"zh": "江苏 镇江（研发中心：北京中关村）",
+"en": "Zhenjiang, Jiangsu (R&D: Zhongguancun, Beijing)"
+},
+"cats": [
+"fsm"
+],
+"fit": {
+"laser": 2,
+"med": 1,
+"research": 1,
+"defense": 1
+},
+"score": {
+"tech": 6,
+"local": 8.5
+},
+"founded": "2001",
+"employees": {
+"zh": "200 余人；生产基地 10,000 ㎡",
+"en": "200+; 10,000 m² plant"
+},
+"lines": {
+"zh": "振镜扫描器及控制系统、激光清洗头",
+"en": "Galvo scanners and controllers, laser cleaning heads"
+},
+"summary": {
+"zh": "2001 年成立的国产振镜厂商，服务打标、医美、3D 打印、清洗、焊接、科研与军工。",
+"en": "Domestic galvo maker founded 2001 serving marking, medical aesthetics, 3D printing, cleaning, welding, research and military."
+},
+"priceTier": "unclear",
+"servicePos": "strong",
+"threatWhy": {
+"zh": "大角度扫描场景的替代技术；与快反镜精修场景交叉有限。",
+"en": "Alternative for large-angle scanning; limited overlap with fine steering."
+},
+"bench": {
+"fsm": "na"
+},
+"evidence": [
+{
+"c": {
+"zh": "成立年份、规模、市场",
+"en": "Founded, scale, markets"
+},
+"s": "S74"
+}
+]
+},
+{
+"id": "optotune",
+"profile": "basic",
+"intl": true,
+"name": {
+"zh": "Optotune（瑞士，经 Edmund Optics 销售）",
+"en": "Optotune (Switzerland, via Edmund Optics)"
+},
+"short": {
+"zh": "Optotune",
+"en": "Optotune"
+},
+"cls": "indirect",
+"threat": "low",
+"type": "foreign",
+"region": {
+"zh": "瑞士；在华渠道待核实（台湾 Edmund 有售）",
+"en": "Switzerland; China channel to verify (sold by Edmund Taiwan)"
+},
+"cats": [
+"fsm"
+],
+"fit": {
+"optics": 1
+},
+"score": {
+"tech": 7,
+"local": 4
+},
+"lines": {
+"zh": "15 mm 音圈双轴快反镜（±25° 机械）、精细转向镜",
+"en": "15 mm dual-axis voice-coil FSM (±25° mechanical), fine steering mirrors"
+},
+"summary": {
+"zh": "音圈大角度快反镜，面向激光雷达、眼动追踪与视场扩展。",
+"en": "Large-angle voice-coil FSM for LiDAR, eye tracking and FOV expansion."
+},
+"priceTier": "unclear",
+"servicePos": "distributor",
+"threatWhy": {
+"zh": "消费/工业大角度场景的标准品，不与高带宽压电正面竞争。",
+"en": "Off-the-shelf large-angle option; not head-on with high-bandwidth piezo."
+},
+"bench": {
+"fsm": "na"
+},
+"evidence": [
+{
+"c": {
+"zh": "Optotune FSM 规格",
+"en": "Optotune FSM specs"
+},
+"s": "S75"
+}
+]
+},
+{
+"id": "aimate",
+"profile": "basic",
+"name": {
+"zh": "北京艾玛特科技有限公司",
+"en": "Beijing Aimate Technology"
+},
+"short": {
+"zh": "艾玛特",
+"en": "Aimate"
+},
+"cls": "channel",
+"threat": "low",
+"type": "distributor",
+"region": {
+"zh": "北京",
+"en": "Beijing"
+},
+"cats": [
+"sys"
+],
+"fit": {
+"research": 1
+},
+"score": null,
+"summary": {
+"zh": "在国内平台销售 Aerotech 纳米定位台（如 ANT95-3-V）的经销商。",
+"en": "Distributor listing Aerotech nanopositioning stages (e.g. ANT95-3-V) on Chinese platforms."
+},
+"priceTier": "unclear",
+"servicePos": "distributor",
+"threatWhy": {
+"zh": "影响高端运动台采购中的进口品牌选择。",
+"en": "Shapes import-brand choice for high-end stages."
+},
+"bench": {},
+"evidence": [
+{
+"c": {
+"zh": "Aerotech ANT95 在售",
+"en": "Lists Aerotech ANT95"
+},
+"s": "S76"
+}
+]
+},
+{
+"id": "pi",
+"profile": "detailed",
+"name": {
+"zh": "PI（Physik Instrumente）中国",
+"en": "PI (Physik Instrumente) China"
+},
+"cls": "aspirational",
+"intl": true,
+"threat": "high",
+"type": "foreign",
+"region": {
+"zh": "德国；中国有中文站点 pi-china.cn",
+"en": "Germany; Chinese site pi-china.cn"
+},
+"cats": [
+"fsm",
+"act",
+"ctrl",
+"sys"
+],
+"cust": [
+"oem",
+"research",
+"semi"
+],
+"fit": {
+"semi": 2,
+"laser": 2,
+"optics": 2,
+"sci": 2,
+"space": 1,
+"defense": 0,
+"med": 2,
+"research": 2
+},
+"score": {
+"tech": 9,
+"local": 6
+},
+"summary": {
+"zh": "全球压电定位标杆，中文样本覆盖半导体、激光加工、医疗、航空航天、显微镜；S-330/S-331/S-335/S-340 快反镜平台型谱完整。",
+"en": "Global piezo-positioning benchmark; Chinese brochures cover semiconductor, laser, medical, aerospace, microscopy; full S-330/331/335/340 FSM range."
+},
+"web": "https://www.pi-china.cn",
+"wechat": {
+"zh": "未核实",
+"en": "Not verified"
+},
+"linkedin": "Physik Instrumente (PI)",
+"hq": {
+"zh": "德国卡尔斯鲁厄；中国机构详情未核实",
+"en": "Karlsruhe, Germany; China entity details not verified"
+},
+"owner": {
+"zh": "外资",
+"en": "Foreign-owned"
+},
+"model": {
+"zh": "制造商（标准品 + 定制子系统）",
+"en": "Manufacturer (catalogue + custom subsystems)"
+},
+"lines": {
+"zh": "压电促动器（PICA 等）、纳米定位台、快反镜平台、六足台、压电电机、控制器（E-727 等）",
+"en": "Actuators (PICA…), nanostages, FSM platforms, hexapods, piezo motors, controllers (E-727…)"
+},
+"depth": {
+"zh": "最深",
+"en": "Deepest"
+},
+"diff": {
+"zh": "完整型谱、成熟数字控制器、半导体与光子学对准方案",
+"en": "Complete range, mature digital controllers, alignment solutions"
+},
+"priceTier": "premium",
+"servicePos": "strong",
+"swot": {
+"s": {
+"zh": "品牌、型谱、文档质量",
+"en": "Brand, range, documentation"
+},
+"w": {
+"zh": "同为进口，面临同样的国产化压力",
+"en": "Also an import, same localisation pressure"
+},
+"o": {
+"zh": "高端科研与半导体",
+"en": "High-end research and semiconductor"
+},
+"t": {
+"zh": "客户心中的“默认进口选择”，赛得航需说明与之差异",
+"en": "The default import choice; Saidehang must explain how it differs"
+}
+},
+"threatWhy": {
+"zh": "进口品牌中的默认首选；与赛得航争夺同一批“愿意买进口”的客户。",
+"en": "Default import choice; competes for the same import-open buyers."
+},
+"bench": {
+"fsm": "equal",
+"act": "weaker",
+"ctrl": "stronger",
+"sys": "stronger"
+},
+"news": [],
+"evidence": [
+{
+"c": {
+"zh": "中文样本与应用领域",
+"en": "Chinese brochure and sectors"
+},
+"s": "S36"
+},
+{
+"c": {
+"zh": "S-330 规格",
+"en": "S-330 specs"
+},
+"s": "S37"
+},
+{
+"c": {
+"zh": "快反镜平台型谱",
+"en": "FSM platform range"
+},
+"s": "S50"
+}
+],
+"short": {
+"zh": "PI",
+"en": "PI"
+}
+},
+{
+"id": "jena",
+"profile": "basic",
+"name": {
+"zh": "piezosystem jena",
+"en": "piezosystem jena"
+},
+"cls": "aspirational",
+"intl": true,
+"threat": "med",
+"type": "foreign",
+"region": {
+"zh": "德国耶拿；在华渠道待核实",
+"en": "Jena, Germany; China channel to verify"
+},
+"cats": [
+"fsm",
+"act",
+"ctrl"
+],
+"fit": {
+"optics": 2,
+"laser": 1,
+"space": 1
+},
+"score": {
+"tech": 8,
+"local": 4
+},
+"summary": {
+"zh": "2025 年推出 PSH 20/2、PSH 35/2 大角度倾斜台（闭环最大 36 mrad），瞄准光通信与光束稳定。",
+"en": "Launched PSH 20/2 and PSH 35/2 (2025): up to 36 mrad closed loop, for optical comms and beam stabilisation."
+},
+"priceTier": "premium",
+"servicePos": "distributor",
+"threatWhy": {
+"zh": "大行程压电倾斜台新品，抬高客户对行程的预期。",
+"en": "Large-stroke launch raises buyer expectations on stroke."
+},
+"bench": {
+"fsm": "stronger"
+},
+"news": [
+{
+"d": "2025-01-16",
+"zh": "发布 PSH 20/2 与 PSH 35/2",
+"en": "Launched PSH 20/2 and PSH 35/2",
+"s": "S38"
+}
+],
+"evidence": [
+{
+"c": {
+"zh": "PSH 35/2 参数",
+"en": "PSH 35/2 specs"
+},
+"s": "S38"
+}
+],
+"short": {
+"zh": "piezosystem jena",
+"en": "piezosystem jena"
+}
+},
+{
+"id": "oulan",
+"profile": "basic",
+"name": {
+"zh": "北京欧兰科技发展有限公司",
+"en": "Beijing Oulan Technology Development"
+},
+"cls": "channel",
+"threat": "low",
+"type": "distributor",
+"region": {
+"zh": "北京",
+"en": "Beijing"
+},
+"cats": [
+"act",
+"sys"
+],
+"fit": {
+"research": 1
+},
+"score": null,
+"summary": {
+"zh": "代理美国 MCL（Mad City Labs）压电纳米定位产品，在仪器信息网展示 PZT 促动器、Nano-P 等。",
+"en": "Distributes Mad City Labs piezo nanopositioners (PZT actuators, Nano-P) on instrument.com.cn."
+},
+"contact": "400-860-5168 转 1446",
+"priceTier": "unclear",
+"servicePos": "distributor",
+"threatWhy": {
+"zh": "影响科研客户的进口品牌选择与比价。",
+"en": "Shapes import-brand choice and price comparisons in research labs."
+},
+"bench": {},
+"evidence": [
+{
+"c": {
+"zh": "MCL 产品代理与联系方式",
+"en": "MCL distribution and contact"
+},
+"s": "S39"
+}
+],
+"short": {
+"zh": "欧兰",
+"en": "Oulan"
+}
+},
+{
+"id": "newport",
+"profile": "basic",
+"intl": true,
+"name": {
+"zh": "Newport（MKS）",
+"en": "Newport (MKS)"
+},
+"short": {
+"zh": "Newport",
+"en": "Newport"
+},
+"cls": "aspirational",
+"threat": "low",
+"type": "foreign",
+"region": {
+"zh": "美国；在华渠道待核实",
+"en": "USA; China channel to verify"
+},
+"cats": [
+"act",
+"sys"
+],
+"fit": {
+"research": 1,
+"optics": 1
+},
+"score": null,
+"summary": {
+"zh": "美国运动控制品牌，官网公开压电叠堆促动器目录价，可作进口价格锚点。",
+"en": "US motion brand that publishes piezo stack list prices — a useful import price anchor."
+},
+"priceTier": "premium",
+"servicePos": "unclear",
+"threatWhy": {
+"zh": "主要作为价格参照。",
+"en": "Mainly a price reference."
+},
+"bench": {},
+"evidence": [
+{
+"c": {
+"zh": "压电叠堆促动器目录价",
+"en": "Stack actuator list prices"
+},
+"s": "S83"
+}
+]
+}
+],
+"products": [
+{
+"id": "p-dtt35sgs",
+"mfr": "saidehang",
+"model": "DTT35XS-SGS",
+"name": {
+"zh": "动态双轴倾斜机构（应变片闭环）",
+"en": "Dynamic tip-tilt mechanism, strain-gauge closed loop"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "5.5 mrad",
+"n": 5.5,
+"s": "S1",
+"c": "high",
+"t": "mfr"
+},
+"resonance": {
+"v": "2450 Hz（空载）",
+"n": 2450,
+"s": "S1",
+"c": "high",
+"t": "mfr"
+},
+"size": {
+"v": "46×46×27 mm",
+"s": "S1",
+"c": "high",
+"t": "mfr"
+},
+"sensor": {
+"v": "应变片 SG",
+"s": "S1",
+"c": "high",
+"t": "mfr"
+}
+},
+"apps": {
+"zh": "快反镜、提前量指向、视轴稳定",
+"en": "FSM, point-ahead, line-of-sight stabilisation"
+},
+"docs": [
+{
+"t": "Datasheet",
+"u": "https://cedrat-technologies.com/wp-content/uploads/products/datasheets/dtt35xs-sgs.pdf",
+"k": "datasheet"
+},
+{
+"t": "STEP",
+"u": "https://cedrat-technologies.com/wp-content/uploads/products/step-files/dtt35xs-sgs.step",
+"k": "cad"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-dtt35sg",
+"mfr": "saidehang",
+"model": "DTT35XS-SG",
+"name": {
+"zh": "动态双轴倾斜机构",
+"en": "Dynamic tip-tilt mechanism"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "5 mrad",
+"n": 5,
+"s": "S4",
+"c": "high",
+"t": "mfr"
+},
+"mirror": {
+"v": "熔融石英镜",
+"s": "S4",
+"c": "high",
+"t": "mfr"
+},
+"sensor": {
+"v": "应变片 SG；LEMO 接口可选",
+"s": "S45",
+"c": "high",
+"t": "mfr"
+}
+},
+"apps": {
+"zh": "自由空间光通信提前量指向、大气扰动补偿",
+"en": "FSO point-ahead, atmospheric turbulence correction"
+},
+"docs": [
+{
+"t": "Datasheet",
+"u": "https://cedrat-technologies.com/wp-content/uploads/products/datasheets/DTT35XS-SG.pdf",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-pharao",
+"mfr": "saidehang",
+"model": "PHARAO DTT (heritage)",
+"name": {
+"zh": "PHARAO 空间双轴倾斜机构（航天传承）",
+"en": "PHARAO space tip-tilt (heritage)"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "custom",
+"specs": {
+"tilt": {
+"v": "3 mrad",
+"n": 3,
+"s": "S2",
+"c": "high",
+"t": "mfr"
+},
+"resonance": {
+"v": "3200 Hz（带载）",
+"n": 3200,
+"s": "S2",
+"c": "high",
+"t": "mfr"
+},
+"mass": {
+"v": "25 g",
+"n": 25,
+"s": "S2",
+"c": "high",
+"t": "mfr"
+},
+"size": {
+"v": "ø30×22 mm",
+"s": "S2",
+"c": "high",
+"t": "mfr"
+},
+"capacitance": {
+"v": "0.5 μF/轴",
+"s": "S2",
+"c": "high",
+"t": "mfr"
+},
+"repeatability": {
+"v": "位置稳定性 <1 μrad",
+"s": "S2",
+"c": "high",
+"t": "mfr"
+},
+"env": {
+"v": "随机振动 41 Grms；寿命 2×10⁸ 次满行程",
+"s": "S2",
+"c": "high",
+"t": "mfr"
+}
+},
+"apps": {
+"zh": "CNES PHARAO 空间项目",
+"en": "CNES PHARAO space mission"
+},
+"docs": [
+{
+"t": "FSM brochure",
+"u": "https://cedrat-technologies.com/wp-content/uploads/2023/03/Brochure-FSM.pdf",
+"k": "catalogue"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-dtt15",
+"mfr": "saidehang",
+"model": "DTT15XS-SG",
+"name": {
+"zh": "紧凑双轴倾斜机构",
+"en": "Compact double tip-tilt"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"temp": {
+"v": "-50 °C ~ +65 °C",
+"s": "S3",
+"c": "high",
+"t": "mfr"
+},
+"env": {
+"v": "抗振动与冲击；EEPROM 存储出厂性能数据",
+"s": "S3",
+"c": "high",
+"t": "mfr"
+},
+"controller": {
+"v": "CCBμ20 / CCBμ40",
+"s": "S3",
+"c": "high",
+"t": "mfr"
+},
+"custom": {
+"v": "开环版本；按环境规格定制",
+"s": "S3",
+"c": "high",
+"t": "mfr"
+}
+},
+"apps": {
+"zh": "快反镜、提前量指向、视轴稳定、微扫描",
+"en": "FSM, point-ahead, LOS stabilisation, microscanning"
+},
+"docs": [
+{
+"t": "Datasheet",
+"u": "https://cedrat-technologies.com/wp-content/uploads/products/datasheets/DTT15XS-SG.pdf",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-apa60s",
+"mfr": "saidehang",
+"model": "APA60S",
+"name": {
+"zh": "放大型压电促动器 S 系列",
+"en": "Amplified piezo actuator, S series"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "73 μm（58–86）",
+"n": 73,
+"s": "S7",
+"c": "medium",
+"t": "listing"
+},
+"load": {
+"v": "阻挡力 66 N",
+"n": 66,
+"s": "S7",
+"c": "medium",
+"t": "listing"
+},
+"custom": {
+"v": "应变片、无磁、真空、高温、温度补偿、特殊接口",
+"s": "S7",
+"c": "medium",
+"t": "listing"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://directindustry.com/prod/cedrat-technologies/product-54728-407645.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-apa60sm",
+"mfr": "saidehang",
+"model": "APA60SM",
+"name": {
+"zh": "放大型压电促动器 SM 系列",
+"en": "Amplified piezo actuator, SM series"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "82 μm（65–96）",
+"n": 82,
+"s": "S52",
+"c": "medium",
+"t": "listing"
+},
+"load": {
+"v": "阻挡力 105 N",
+"n": 105,
+"s": "S52",
+"c": "medium",
+"t": "listing"
+},
+"custom": {
+"v": "应变片、真空、无磁、特殊接口",
+"s": "S52",
+"c": "medium",
+"t": "listing"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://directindustry.com/prod/cedrat-technologies/product-54728-407658.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-apa400mml",
+"mfr": "saidehang",
+"model": "APA400MML",
+"name": {
+"zh": "放大型压电促动器 MML 系列",
+"en": "Amplified piezo actuator, MML series"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "368 μm（295–434）",
+"n": 368,
+"s": "S5",
+"c": "medium",
+"t": "listing"
+},
+"load": {
+"v": "阻挡力 201.4 N",
+"n": 201.4,
+"s": "S5",
+"c": "medium",
+"t": "listing"
+},
+"voltage": {
+"v": "-20 ~ +150 V（APA 系列）",
+"s": "S11",
+"c": "high",
+"t": "paper"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://www.directindustry.com/prod/cedrat-technologies/product-54728-1461951.html",
+"k": "page"
+},
+{
+"t": "APA 寿命论文 Paper",
+"u": "https://epaper.kek.jp/medsi2018/papers/thopma01.pdf",
+"k": "paper"
+}
+]
+},
+{
+"id": "p-apa600m",
+"mfr": "saidehang",
+"model": "APA600M",
+"name": {
+"zh": "放大型压电促动器 M 系列（静态）",
+"en": "Amplified piezo actuator, M series (static)"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "618 μm（494–729）",
+"n": 618,
+"s": "S6",
+"c": "medium",
+"t": "listing"
+},
+"load": {
+"v": "阻挡力 26.3 N",
+"n": 26.3,
+"s": "S6",
+"c": "medium",
+"t": "listing"
+},
+"size": {
+"v": "高 15 mm（约 0.55 mm 行程）",
+"s": "S11",
+"c": "high",
+"t": "paper"
+},
+"voltage": {
+"v": "-20 ~ +150 V",
+"s": "S11",
+"c": "high",
+"t": "paper"
+}
+},
+"apps": {
+"zh": "仅用于静态工况",
+"en": "Static use only"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://directindustry.com/prod/cedrat-technologies/product-54728-1461861.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-apa500l",
+"mfr": "saidehang",
+"model": "APA500L",
+"name": {
+"zh": "放大型压电促动器 L 系列",
+"en": "Amplified piezo actuator, L series"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "517 μm（414–610）",
+"n": 517,
+"s": "S8",
+"c": "medium",
+"t": "listing"
+},
+"load": {
+"v": "阻挡力 607 N",
+"n": 607,
+"s": "S8",
+"c": "medium",
+"t": "listing"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://directindustry.com/prod/cedrat-technologies/product-54728-1461991.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-apa120ml",
+"mfr": "saidehang",
+"model": "APA120ML",
+"name": {
+"zh": "放大型压电促动器 ML 系列",
+"en": "Amplified piezo actuator, ML series"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "129 μm（103–152）",
+"n": 129,
+"s": "S9",
+"c": "medium",
+"t": "listing"
+},
+"load": {
+"v": "阻挡力 1400 N",
+"n": 1400,
+"s": "S9",
+"c": "medium",
+"t": "listing"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://www.directindustry.com/prod/cedrat-technologies/product-54728-1461957.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-ppa80l",
+"mfr": "saidehang",
+"model": "PPA80L",
+"name": {
+"zh": "并联预紧压电促动器",
+"en": "Parallel pre-stressed actuator"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"load": {
+"v": "阻挡力 3500 N（2800–4200）",
+"n": 3500,
+"s": "S10",
+"c": "high",
+"t": "mfr"
+},
+"stiffness": {
+"v": "43.41 N/μm",
+"n": 43.41,
+"s": "S10",
+"c": "high",
+"t": "mfr"
+},
+"resonance": {
+"v": "8403 Hz",
+"n": 8403,
+"s": "S10",
+"c": "high",
+"t": "mfr"
+},
+"response": {
+"v": "59.5 μs",
+"s": "S10",
+"c": "high",
+"t": "mfr"
+},
+"capacitance": {
+"v": "26.6 μF",
+"s": "S10",
+"c": "high",
+"t": "mfr"
+},
+"resolution": {
+"v": "0.81 nm",
+"n": 0.81,
+"s": "S10",
+"c": "high",
+"t": "mfr"
+},
+"size": {
+"v": "高 97 mm",
+"s": "S10",
+"c": "high",
+"t": "mfr"
+},
+"mass": {
+"v": "142 g",
+"n": 142,
+"s": "S10",
+"c": "high",
+"t": "mfr"
+},
+"custom": {
+"v": "真空、定制版本",
+"s": "S10",
+"c": "high",
+"t": "mfr"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "Datasheet",
+"u": "https://pdf.directindustry.com/pdf/cedrat-technologies/ppa80l/54728-846227.html",
+"k": "datasheet"
+}
+]
+},
+{
+"id": "p-ca45",
+"mfr": "saidehang",
+"model": "CA45",
+"name": {
+"zh": "紧凑型单通道线性放大器",
+"en": "Compact single-channel linear amplifier"
+},
+"cat": "ctrl",
+"tech": "electronics",
+"status": "available",
+"specs": {
+"voltage": {
+"v": "-20 ~ +150 V 输出",
+"s": "S12",
+"c": "high",
+"t": "mfr"
+},
+"power": {
+"v": "36 mA 连续输出",
+"s": "S12",
+"c": "high",
+"t": "mfr"
+},
+"accuracy": {
+"v": "SNR 85 dB；THD 0.1%",
+"s": "S12",
+"c": "high",
+"t": "mfr"
+},
+"sensor": {
+"v": "可选应变片调理",
+"s": "S12",
+"c": "high",
+"t": "mfr"
+},
+"controller": {
+"v": "UC45/UC55/UC65 位置闭环",
+"s": "S12",
+"c": "high",
+"t": "mfr"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "Datasheet",
+"u": "https://pdf.directindustry.com/pdf/cedrat-technologies/ca45/54728-818393.html",
+"k": "datasheet"
+}
+]
+},
+{
+"id": "p-uc45",
+"mfr": "saidehang",
+"model": "UC45",
+"name": {
+"zh": "数字位置控制器",
+"en": "Digital position controller"
+},
+"cat": "ctrl",
+"tech": "electronics",
+"status": "available",
+"specs": {
+"controller": {
+"v": "1 通道；兼容 CA45、LA75、SA75、LA24、SA24",
+"s": "S13",
+"c": "high",
+"t": "mfr"
+},
+"temp": {
+"v": "0 ~ +40 °C",
+"s": "S13",
+"c": "high",
+"t": "mfr"
+},
+"mass": {
+"v": "0.09 kg",
+"s": "S13",
+"c": "high",
+"t": "mfr"
+},
+"custom": {
+"v": "USB；HDPM45 图形界面",
+"s": "S13",
+"c": "high",
+"t": "mfr"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "Datasheet",
+"u": "https://pdf.directindustry.com/pdf/cedrat-technologies/uc45/54728-818347.html",
+"k": "datasheet"
+}
+]
+},
+{
+"id": "p-cm-fsm",
+"mfr": "coremorrow",
+"model": {
+"zh": "压电偏转镜（官网 5 档行程）",
+"en": "Piezo tilt mirror (5 stroke options)"
+},
+"name": {
+"zh": "压电快反镜（官网页面，5 档行程）",
+"en": "Piezo FSM (website page, 5 stroke options)"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "2–8.2 mrad（0–100V）；最大 10 mrad（0–120V）",
+"n": 10,
+"s": "S17",
+"c": "high",
+"t": "mfr"
+},
+"resonance": {
+"v": "3.1–3.7 kHz（空载）",
+"n": 3700,
+"s": "S17",
+"c": "high",
+"t": "mfr"
+},
+"repeatability": {
+"v": "0.02 %F.S.",
+"s": "S17",
+"c": "high",
+"t": "mfr"
+},
+"accuracy": {
+"v": "线性度 0.1–0.25 %F.S.",
+"s": "S17",
+"c": "high",
+"t": "mfr"
+},
+"sensor": {
+"v": "SGS 应变片 / 开环",
+"s": "S17",
+"c": "high",
+"t": "mfr"
+},
+"voltage": {
+"v": "0–120 V",
+"s": "S17",
+"c": "high",
+"t": "mfr"
+}
+},
+"vs": [
+"p-dtt35sgs",
+"p-dtt35sg"
+],
+"adv": {
+"zh": "行程档位更多，最大行程约为 DTT35XS-SGS 的 1.8 倍（均为厂商值，测试条件不同）",
+"en": "More stroke options; max stroke ~1.8× DTT35XS-SGS (both vendor values, different conditions)"
+},
+"dis": {
+"zh": "该行为早期目录数据；官网工业级型号仍只公布空载谐振，环境与寿命数据见宇航级型号（P33H/S37H/S38H）",
+"en": "Older catalogue row; industrial models still publish only unloaded resonance — environment/lifetime data are on space-grade models (P33H/S37H/S38H)"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "Catalogue V22 (PDF)",
+"u": "https://omtools-russia.ru/upload/iblock/2df/8dlcwdd6o3zqlxgy8g9llu96lwn582v7/Piezo_Tip_Tilt_Z-Platform_CoreMorrow.pdf",
+"k": "catalogue"
+},
+{
+"t": "产品页 Product page",
+"u": "http://www.coremorrow.com/en/proshow-20-295-1.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-cm-sat",
+"mfr": "coremorrow",
+"model": {
+"zh": "卫星用压电倾斜台（新闻披露）",
+"en": "Satellite tilt platform (news)"
+},
+"name": {
+"zh": "宇航/卫星压电快反镜",
+"en": "Space/satellite piezo FSM"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "custom",
+"specs": {
+"tilt": {
+"v": "最大 2.4 mrad",
+"n": 2.4,
+"s": "S18",
+"c": "high",
+"t": "mfr"
+},
+"resonance": {
+"v": ">6.5 kHz（空载，最高型号）",
+"n": 6500,
+"s": "S18",
+"c": "high",
+"t": "mfr"
+},
+"repeatability": {
+"v": "≤1 μrad（最佳型号）",
+"s": "S18",
+"c": "high",
+"t": "mfr"
+},
+"accuracy": {
+"v": "闭环线性度 0.1 %F.S.",
+"s": "S18",
+"c": "high",
+"t": "mfr"
+},
+"sensor": {
+"v": "SGS；3 驱动 2 传感通道",
+"s": "S18",
+"c": "high",
+"t": "mfr"
+}
+},
+"vs": [
+"p-pharao",
+"p-dtt15"
+],
+"adv": {
+"zh": "空载谐振高；具国内在轨背书（第三方报告）",
+"en": "High unloaded resonance; domestic flight reference (third-party report)"
+},
+"dis": {
+"zh": "此条为新闻稿口径；完整鉴定数据（TID ≥100 krad、1000 g、20 g 随机、15–18 年）见官网宇航级型号 P33H.T2S38Y、S37H.T4S55F、S38H.T4S47Y",
+"en": "Press-release row; full qualification data (TID ≥100 krad, 1000 g, 20 g random, 15–18 yr) are on official space-grade pages P33H.T2S38Y, S37H.T4S55F, S38H.T4S47Y"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "新闻 News",
+"u": "http://www.coremorrow.com/en/newsshow-66-1232-1.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-cm-tt24",
+"mfr": "coremorrow",
+"model": "S38.T1 / T2（S 闭环 / K 开环）",
+"name": {
+"zh": "微型压电倾斜台",
+"en": "Miniature piezo tip/tilt platform"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "1.2 mrad（±0.6）/ 2.4 mrad（±1.2），0–120 V",
+"s": "S85",
+"c": "medium",
+"t": "listing",
+"n": 2.4,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "0.01–0.03 / 0.02–0.07 μrad",
+"s": "S85",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "7000 / 2000 Hz（空载）",
+"s": "S85",
+"c": "medium",
+"t": "listing",
+"n": 7000,
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "闭环线性度 0.3 / 0.4 %F.S.",
+"s": "S85",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "闭环 0.1 / 0.2 %F.S.",
+"s": "S85",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "1.6 / 3.6 μF/轴",
+"s": "S85",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "50 / 60 g",
+"s": "S85",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "Ø20 mm，高 20 / 29 mm",
+"s": "S85",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页（含价格）",
+"u": "https://xmtkj2012.en.made-in-china.com/product/VwXAPlJjhipU/China-Piezo-Tip-Tilt-Platform-for-Optical-Beam-Deflection-From-Coremorrow.html",
+"k": "page"
+},
+{
+"t": "Catalogue V22 (PDF)",
+"u": "https://omtools-russia.ru/upload/iblock/2df/8dlcwdd6o3zqlxgy8g9llu96lwn582v7/Piezo_Tip_Tilt_Z-Platform_CoreMorrow.pdf",
+"k": "catalogue"
+}
+],
+"price": {
+"v": "US$2,500 / 台（FOB，起订 1 台）",
+"s": "S85",
+"c": "low",
+"t": "list"
+},
+"vs": [
+"p-dtt15",
+"p-pharao"
+]
+},
+{
+"id": "p-cm-s33",
+"model": "S33.T1 / T2",
+"name": {
+"zh": "微型压电偏转台",
+"en": "Miniature piezo tilt platform"
+},
+"specs": {
+"tilt": {
+"v": "1.5 / 3 mrad/轴",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"n": 3,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "0.02 – 0.04 μrad",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "7 / 2 kHz（空载）",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"n": 7000,
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "50 – 60 g",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "外径 Ø20 mm（T1）",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt15",
+"p-pharao"
+],
+"mfr": "coremorrow",
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"docs": [
+{
+"t": "Catalogue V22 (PDF)",
+"u": "https://omtools-russia.ru/upload/iblock/2df/8dlcwdd6o3zqlxgy8g9llu96lwn582v7/Piezo_Tip_Tilt_Z-Platform_CoreMorrow.pdf",
+"k": "catalogue"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-cm-s30",
+"model": "S30.T1 / T2",
+"name": {
+"zh": "超小型开环压电偏转台",
+"en": "Ultra-compact open-loop tilt"
+},
+"specs": {
+"tilt": {
+"v": "1.5 / 3 mrad/轴（开环）",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"n": 3,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "0.02 – 0.03 μrad",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "15 kHz（空载）",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"n": 15000,
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "20 – 30 g",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "高 30 mm（S30.T2K）",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "无（仅开环）",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt15"
+],
+"mfr": "coremorrow",
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"docs": [
+{
+"t": "Catalogue V22 (PDF)",
+"u": "https://omtools-russia.ru/upload/iblock/2df/8dlcwdd6o3zqlxgy8g9llu96lwn582v7/Piezo_Tip_Tilt_Z-Platform_CoreMorrow.pdf",
+"k": "catalogue"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-cm-s34",
+"model": "S34.T2S/KF",
+"name": {
+"zh": "大口径压电偏转台",
+"en": "Large-aperture piezo tilt platform"
+},
+"specs": {
+"tilt": {
+"v": "2 – 2.5 mrad/轴",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"n": 2.5,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "< 1 μrad",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "1.7 kHz",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"n": 1700,
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "约 2 kg",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "负载 Ø110×10 mm（约 245 g）",
+"s": "S78",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dh-8110",
+"p-ioe-fsm"
+],
+"mfr": "coremorrow",
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"docs": [
+{
+"t": "Catalogue V22 (PDF)",
+"u": "https://omtools-russia.ru/upload/iblock/2df/8dlcwdd6o3zqlxgy8g9llu96lwn582v7/Piezo_Tip_Tilt_Z-Platform_CoreMorrow.pdf",
+"k": "catalogue"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-cm-p33",
+"mfr": "coremorrow",
+"model": "P33.T2SF / T5SF / T8SF",
+"name": {
+"zh": "压电偏转台（双轴，应变片闭环）",
+"en": "Two-axis piezo tilt platform, SGS"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "2 / 5.6 / 8.2 mrad（0–100 V）；最大 2.5 / 6.8 / 10 mrad（0–120 V）",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 10
+},
+"resolution": {
+"v": "0.05 / 0.2 / 0.3 μrad",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 0.1 / 0.25 / 0.25 %F.S.",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "0.02 %F.S.",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "3.7 / 3.3 / 3.1 kHz（空载）",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 3700
+},
+"response": {
+"v": "空载阶跃 1.5 / 5 / 8 ms",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "3.6 / 9 / 14.5 μF/轴",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "190 / 265 / 340 g",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "长 37 / 64 / 91 mm",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "SGS 应变片；3 驱动 2 传感",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"custom": {
+"v": "F/Y 两种结构；另有宇航级（P33H）与真空版",
+"s": "S87",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sgs",
+"p-dtt35sg"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=192",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08",
+"adv": {
+"zh": "行程档位多、公开参数完整",
+"en": "Many strokes, complete public specs"
+},
+"dis": {
+"zh": "仅公布空载谐振；未见带镜谐振",
+"en": "Only unloaded resonance published"
+}
+},
+{
+"id": "p-cm-s37",
+"mfr": "coremorrow",
+"model": "S37.T2SF / T8SF",
+"name": {
+"zh": "抗振型压电偏转台",
+"en": "Anti-vibration piezo tilt platform"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "2.5 / 10 mrad（0–120 V）；最大 3.0 / 12.5 mrad（0–150 V）",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 12.5
+},
+"resolution": {
+"v": "0.08 / 0.35 μrad",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 0.1 %F.S.",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "0.02 %F.S.",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "6.5 / 6 kHz（空载）",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 6500
+},
+"capacitance": {
+"v": "3.6 / 14.5 μF/轴",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "200 / 350 g",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "长 37 / 91 mm",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "SGS",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"custom": {
+"v": "钢 / 钛结构；工业级与宇航级（S37H）",
+"s": "S89",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sgs",
+"p-pharao"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=195",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08",
+"adv": {
+"zh": "空载谐振 6 kHz 以上且行程到 10 mrad",
+"en": "≥6 kHz unloaded with up to 10 mrad"
+}
+},
+{
+"id": "p-cm-p35",
+"mfr": "coremorrow",
+"model": "P35.T20S / T40S",
+"name": {
+"zh": "大行程压电偏转台",
+"en": "Large-stroke piezo tilt platform"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "22 / 35 mrad（0–120 V）；最大 27 / 43 mrad（0–150 V）",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 43
+},
+"resolution": {
+"v": "0.8 / 1.2 μrad",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 0.08 / 0.02 %F.S.",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "0.04 / 0.014 %F.S.",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "空载 1750 / 1500 Hz；带载 800 Hz（25.4×4 mm 石英镜）/ 480 Hz@10.6 g、215 Hz@30 g",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 1750
+},
+"bandwidth": {
+"v": "闭环 -3dB 25 Hz @30 g（T40S）",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"response": {
+"v": "带载阶跃 10 ms @10.6 g；25 ms @30 g",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "7.2 μF/轴",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "260 / 335 g",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"custom": {
+"v": "钛 / 铝结构",
+"s": "S92",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sgs",
+"p-jena-psh35"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=48&pid=254",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08",
+"adv": {
+"zh": "压电路线下行程最大（43 mrad），且公布带载谐振",
+"en": "Largest piezo stroke (43 mrad) with loaded resonance published"
+},
+"dis": {
+"zh": "闭环带宽仅约 25 Hz（30 g 负载）",
+"en": "Closed-loop bandwidth ~25 Hz at 30 g"
+}
+},
+{
+"id": "p-cm-p33h",
+"mfr": "coremorrow",
+"model": "P33H.T2S38Y",
+"name": {
+"zh": "宇航级压电偏转台",
+"en": "Space-grade piezo tilt platform"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "≥ 2.5 mrad/轴（0–100 V）",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 2.5
+},
+"resonance": {
+"v": "> 2.9 kHz（空载）",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 2900
+},
+"repeatability": {
+"v": "≤ 1.5 μrad（光学，RMS/轴）",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "开环 ≤ 0.05 μrad；闭环 ≤ 0.75 μrad",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 0.1 %F.S.",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "3.6 μF/轴（典型）",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"voltage": {
+"v": "0–100 V",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "工作 -25 ~ 60 °C；储存 -40 ~ 80 °C",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"radiation": {
+"v": "TID ≥ 100 krad(Si)（按 QJ10004）",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"env": {
+"v": "冲击 1000 g；正弦振动 10 g；随机振动 20 g；加速寿命 2736 h，等效 18 年；失效率 ≤ 240 FIT",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "≤ 120 g（含 1 m 电缆）",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "≤ Φ25 × 38 mm；钛",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "负载 OD25 × 5 mm（粘接）",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "SGS；3 驱动 2 传感",
+"s": "S88",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-pharao",
+"p-dtt15",
+"p-dtt35sgs"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=193",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08",
+"adv": {
+"zh": "宇航级：冲击 1000 g、随机振动 20 g、TID ≥100 krad(Si)",
+"en": "Space-grade: 1000 g shock, 20 g random, TID ≥100 krad(Si)"
+},
+"dis": {
+"zh": "工作温度 -25~60 °C，窄于 DTT15XS 的 -50~+65 °C",
+"en": "Operating −25…60 °C, narrower than DTT15XS −50…+65 °C"
+}
+},
+{
+"id": "p-cm-s37h",
+"mfr": "coremorrow",
+"model": "S37H.T4S55F",
+"name": {
+"zh": "宇航级抗振压电偏转台",
+"en": "Space-grade anti-vibration tilt platform"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "≥ 5 mrad/轴（0–100 V）",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 5
+},
+"resonance": {
+"v": "> 6.3 kHz（空载）",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 6300
+},
+"repeatability": {
+"v": "≤ 1.5 μrad（光学，RMS/轴）",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "开环 ≤ 0.15 μrad；闭环 ≤ 1.5 μrad",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 0.1 %F.S.",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "7.2 μF/轴（典型）",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"voltage": {
+"v": "0–100 V",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "工作 -25 ~ 60 °C；储存 -40 ~ 80 °C",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"radiation": {
+"v": "TID ≥ 100 krad(Si)（按 QJ10004）",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"env": {
+"v": "冲击 1000 g；正弦振动 10 g；随机振动 20 g；加速寿命 2328 h，等效 15 年；失效率 ≤ 240 FIT",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "≤ 250 g（含 1 m 电缆）",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "≤ 35 × 35 × 55 mm；钛",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "负载 OD25 × 5 mm（粘接）",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "SGS；3 驱动 2 传感",
+"s": "S90",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sgs",
+"p-pharao"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=198",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08",
+"adv": {
+"zh": "宇航级：冲击 1000 g、随机振动 20 g、TID ≥100 krad(Si)",
+"en": "Space-grade: 1000 g shock, 20 g random, TID ≥100 krad(Si)"
+}
+},
+{
+"id": "p-cm-s38h",
+"mfr": "coremorrow",
+"model": "S38H.T4S47Y",
+"name": {
+"zh": "宇航级微型压电偏转台",
+"en": "Space-grade miniature tilt platform"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "≥ 4.6 mrad/轴（0–100 V）",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 4.6
+},
+"resonance": {
+"v": "> 1.5 kHz（空载）",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 1500
+},
+"repeatability": {
+"v": "≤ 14 μrad（光学，RMS/轴）",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "开环 ≤ 0.15 μrad；闭环 ≤ 1.5 μrad",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 0.4 %F.S.",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "工作 -25 ~ 60 °C；储存 -40 ~ 80 °C",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"radiation": {
+"v": "TID ≥ 100 krad(Si)",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"env": {
+"v": "冲击 1000 g；正弦 20 g；随机 20 g；加速寿命 2328 h，等效 15 年",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "≤ 80 g（含 1 m 电缆）",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "≤ Φ20 × 47 mm；钛",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "SGS",
+"s": "S91",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt15"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=6&tid=46&pid=238",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08",
+"adv": {
+"zh": "宇航级：冲击 1000 g、随机振动 20 g、TID ≥100 krad(Si)",
+"en": "Space-grade: 1000 g shock, 20 g random, TID ≥100 krad(Si)"
+}
+},
+{
+"id": "p-cm-p06-60",
+"mfr": "coremorrow",
+"model": "P06.60SA5",
+"name": {
+"zh": "放大型压电促动器（P06.A 系列）",
+"en": "Amplified piezo actuator (P06.A)"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "60 μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 60
+},
+"load": {
+"v": "阻挡力 43.2 N",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 43.2
+},
+"stiffness": {
+"v": "0.72 N/μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 0.72
+},
+"capacitance": {
+"v": "1.8 μF",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "2500 Hz（空载）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 2500
+},
+"sensor": {
+"v": "SGS（另有 K 型开环）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-apa60s",
+"p-apa60sm"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=2&tid=27&pid=319",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-cm-p06-105",
+"mfr": "coremorrow",
+"model": "P06.80SA14",
+"name": {
+"zh": "放大型压电促动器（P06.A 系列）",
+"en": "Amplified piezo actuator (P06.A)"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "105 μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 105
+},
+"load": {
+"v": "阻挡力 1000 N",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 1000
+},
+"stiffness": {
+"v": "13 N/μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 13.0
+},
+"capacitance": {
+"v": "44 μF",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "1700 Hz（空载）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 1700
+},
+"sensor": {
+"v": "SGS（另有 K 型开环）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-apa120ml"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=2&tid=27&pid=319",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-cm-p06-120",
+"mfr": "coremorrow",
+"model": "P06.120SA14",
+"name": {
+"zh": "放大型压电促动器（P06.A 系列）",
+"en": "Amplified piezo actuator (P06.A)"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "120 μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 120
+},
+"load": {
+"v": "阻挡力 54 N",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 54
+},
+"stiffness": {
+"v": "0.45 N/μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 0.45
+},
+"capacitance": {
+"v": "29 μF",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "400 Hz（空载）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 400
+},
+"sensor": {
+"v": "SGS（另有 K 型开环）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-apa120ml"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=2&tid=27&pid=319",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-cm-p06-400",
+"mfr": "coremorrow",
+"model": "P06.400SA5",
+"name": {
+"zh": "放大型压电促动器（P06.A 系列）",
+"en": "Amplified piezo actuator (P06.A)"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "400 μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 400
+},
+"load": {
+"v": "阻挡力 16 N",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 16
+},
+"stiffness": {
+"v": "0.04 N/μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 0.04
+},
+"capacitance": {
+"v": "3.6 μF",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "470 Hz（空载）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 470
+},
+"sensor": {
+"v": "SGS（另有 K 型开环）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-apa400mml"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=2&tid=27&pid=319",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-cm-p06-550",
+"mfr": "coremorrow",
+"model": "P06.550SA14",
+"name": {
+"zh": "放大型压电促动器（P06.A 系列）",
+"en": "Amplified piezo actuator (P06.A)"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "550 μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 550
+},
+"load": {
+"v": "阻挡力 126.5 N",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 126.5
+},
+"stiffness": {
+"v": "0.23 N/μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 0.23
+},
+"capacitance": {
+"v": "130 μF",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "210 Hz（空载）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 210
+},
+"sensor": {
+"v": "SGS（另有 K 型开环）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-apa500l"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=2&tid=27&pid=319",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-cm-p06-2000",
+"mfr": "coremorrow",
+"model": "P06.2000SA10",
+"name": {
+"zh": "放大型压电促动器（P06.A 系列）",
+"en": "Amplified piezo actuator (P06.A)"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "1900 μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 1900
+},
+"load": {
+"v": "阻挡力 38 N",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 38
+},
+"stiffness": {
+"v": "0.02 N/μm",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 0.02
+},
+"capacitance": {
+"v": "47 μF",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "125 Hz（空载）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08",
+"n": 125
+},
+"sensor": {
+"v": "SGS（另有 K 型开环）",
+"s": "S93",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "0.15 %F.S.",
+"s": "S95",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"response": {
+"v": "满行程阶跃 80 ms",
+"s": "S95",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "170 g",
+"s": "S95",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"voltage": {
+"v": "0–150 V（行程标称条件）",
+"s": "S95",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"custom": {
+"v": "可选真空版",
+"s": "S95",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-apa600m"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=2&tid=27&pid=319",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-cm-e53",
+"mfr": "coremorrow",
+"model": "E53.D1S-H（E53 系列）",
+"name": {
+"zh": "紧凑型单通道压电控制器",
+"en": "Compact single-channel piezo controller"
+},
+"cat": "ctrl",
+"tech": "electronics",
+"status": "available",
+"specs": {
+"voltage": {
+"v": "-20 ~ 120 V（可选 -20 ~ 150 V）",
+"s": "S94",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"power": {
+"v": "峰值 1 A；平均 60 mA；静态 < 5 W",
+"s": "S94",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"bandwidth": {
+"v": "10 kHz",
+"s": "S94",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "输出纹波 10 mVpp（2.2 μF 负载）",
+"s": "S94",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"controller": {
+"v": "USB-C / RS-422 / RS-232；16 位 DA/AD；模拟 P-I + 陷波 + 低通",
+"s": "S94",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "SGS",
+"s": "S94",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "0 ~ 50 °C",
+"s": "S94",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "148 × 27.5 × 80 mm",
+"s": "S94",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "0.37 kg",
+"s": "S94",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-ca45",
+"p-uc45"
+],
+"docs": [
+{
+"t": "官网产品页（含 PDF 图纸 / STEP / 数据下载）",
+"u": "https://www.coremorrow.com/en/product/shopProduct?oid=9&tid=63&pid=355",
+"k": "datasheet"
+}
+],
+"verified": "2026-12-08",
+"adv": {
+"zh": "平均电流 60 mA，高于 CA45 的 36 mA（各自厂商值）",
+"en": "Average current 60 mA vs CA45 36 mA (vendor values)"
+}
+},
+{
+"id": "p-cm-e01",
+"mfr": "coremorrow",
+"model": "E00 / E01",
+"name": {
+"zh": "压电控制器系列",
+"en": "Piezo controller series"
+},
+"cat": "ctrl",
+"tech": "electronics",
+"status": "available",
+"specs": {
+"voltage": {
+"v": "-20 ~ 150 V（推荐 0–120 V 长期使用）",
+"s": "S48",
+"c": "medium",
+"t": "listing"
+}
+},
+"vs": [
+"p-ca45",
+"p-uc45"
+],
+"dis": {
+"zh": "公开渠道未找到电流、噪声、带宽参数",
+"en": "No public current, noise or bandwidth figures found"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "E00 文档 Document",
+"u": "https://issuu.com/coremorrow/docs/e00.a14_piezo_controller_driving_12_pieces_three-",
+"k": "catalogue"
+}
+]
+},
+{
+"id": "p-yg-pab",
+"mfr": "yinguan",
+"model": {
+"zh": "叠堆型压电陶瓷（快反镜用）",
+"en": "Piezo stacks for FSM"
+},
+"name": {
+"zh": "方形压电陶瓷叠堆致动器",
+"en": "Square multilayer piezo stack"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "最大 180 μm",
+"s": "S86",
+"c": "high",
+"t": "mfr",
+"n": 180,
+"chk": "2026-12-08"
+},
+"load": {
+"v": "推力最高 4000 N",
+"s": "S86",
+"c": "high",
+"t": "mfr",
+"n": 4000,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "亚纳米",
+"s": "S86",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"response": {
+"v": "亚毫秒",
+"s": "S86",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-ppa80l"
+],
+"adv": {
+"zh": "本地材料与产线；最大位移 180 μm、推力 4000 N（厂商值）",
+"en": "Local ceramics; up to 180 µm and 4000 N (vendor values)"
+},
+"dis": {
+"zh": "裸叠堆，无机械放大；预紧与抗拉需客户自行设计",
+"en": "Bare stack, no amplification; preload and tension handling left to customer"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://www.ygbdt.com/productshow-290-661-1.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-natsu-vc",
+"mfr": "natsu",
+"model": {
+"zh": "音圈快反镜 FSM",
+"en": "Voice-coil FSM"
+},
+"name": {
+"zh": "音圈快反镜",
+"en": "Voice-coil FSM"
+},
+"cat": "fsm",
+"tech": "voicecoil",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "±1.5°（约 ±26 mrad）",
+"n": 26.2,
+"s": "S32",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "2 μrad",
+"s": "S32",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "≤2 μrad",
+"s": "S32",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"bandwidth": {
+"v": "10 Hz @±1°；100 Hz @±0.25 mrad（2 英寸镜）；650 Hz (-3dB) @1 mrad（1 英寸镜）",
+"s": "S32",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "≤ø60 mm；石英 10 mm 厚",
+"s": "S32",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "非接触两维角度测量",
+"s": "S32",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sg"
+],
+"adv": {
+"zh": "角度范围大一个数量级",
+"en": "An order of magnitude more angle"
+},
+"dis": {
+"zh": "带宽低（≤100 Hz），分辨率 μrad 级",
+"en": "Low bandwidth (≤100 Hz), µrad-class resolution"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "http://www.nano-stage.com/cpzs/ydqt/198.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-hans-us10",
+"mfr": "hans",
+"model": "UltraScan10",
+"name": {
+"zh": "模拟振镜",
+"en": "Analog galvo scanner"
+},
+"cat": "fsm",
+"tech": "galvo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "±12.5°（典型扫描角）",
+"s": "S34",
+"c": "low",
+"t": "mfr"
+},
+"repeatability": {
+"v": "<2–3 μrad",
+"s": "S34",
+"c": "low",
+"t": "mfr"
+},
+"mirror": {
+"v": "振镜系列 7–50 mm 孔径可选（UltraScan10 为 10 mm 入口光斑，原页已失效）",
+"s": "S84",
+"c": "medium",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "25±10 °C",
+"s": "S34",
+"c": "low",
+"t": "mfr"
+},
+"mass": {
+"v": "1.9 kg",
+"s": "S34",
+"c": "low",
+"t": "mfr"
+},
+"controller": {
+"v": "XY2-100 数字接口",
+"s": "S34",
+"c": "low",
+"t": "mfr"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "品牌手册 Brand handbook (PDF)",
+"u": "https://www.hanslaser.com/public/uploads/files/20240315/3951dd6668edbbe9cf5f9d804e8f283c.pdf",
+"k": "page"
+}
+],
+"dis": {
+"zh": "原产品页 2026-12-08 复核时已 404，参数降为低可信度",
+"en": "Original page returned 404 on 2026-12-08; specs downgraded to low confidence"
+}
+},
+{
+"id": "p-aigtek-67100",
+"mfr": "aigtek",
+"model": "ATA-67100",
+"name": {
+"zh": "高压放大器",
+"en": "High-voltage amplifier"
+},
+"cat": "ctrl",
+"tech": "electronics",
+"status": "available",
+"specs": {
+"voltage": {
+"v": "±10 kV 输出（最大 20,000 V）",
+"s": "S35",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"power": {
+"v": "最大 20 W；最大输出电流 2 mAp",
+"s": "S35",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"bandwidth": {
+"v": "DC ~ 1.2 kHz",
+"s": "S35",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"controller": {
+"v": "单通道，可编程增益",
+"s": "S35",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-ca45"
+],
+"dis": {
+"zh": "面向高压压电，与 -20~150V 低压促动器不直接匹配",
+"en": "For HV piezo; not a match for −20…150 V low-voltage actuators"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://www.directindustry.com/prod/xi-an-aigtek-electronic-technology-co-ltd/product-244190-2832891.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-simit-mems",
+"mfr": "simit",
+"model": {
+"zh": "10 mm MEMS 快反镜（研究样机）",
+"en": "10 mm MEMS FSM (prototype)"
+},
+"name": {
+"zh": "集成角度传感器的压电 MEMS 快反镜",
+"en": "Piezo MEMS FSM with angle sensor"
+},
+"cat": "fsm",
+"tech": "mems",
+"status": "dev",
+"specs": {
+"tilt": {
+"v": "±2 mrad @500 Hz",
+"n": 4,
+"s": "S40",
+"c": "medium",
+"t": "paper"
+},
+"resolution": {
+"v": "0.3 μrad",
+"s": "S40",
+"c": "medium",
+"t": "paper"
+},
+"mirror": {
+"v": "ø10 mm",
+"s": "S40",
+"c": "medium",
+"t": "paper"
+},
+"size": {
+"v": "封装约一元硬币大小",
+"s": "S40",
+"c": "medium",
+"t": "paper"
+}
+},
+"vs": [
+"p-dtt15"
+],
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "新闻 News",
+"u": "https://www.ithome.com/0/864/791.htm",
+"k": "page"
+}
+]
+},
+{
+"id": "p-ioe-fsm",
+"mfr": "ioe",
+"model": {
+"zh": "紧凑型压电快反镜（论文样机）",
+"en": "Compact piezo FSM (paper prototype)"
+},
+"name": {
+"zh": "75 mm 口径紧凑型压电快反镜",
+"en": "75 mm compact piezo FSM"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "dev",
+"specs": {
+"tilt": {
+"v": "4.2 mrad",
+"n": 4.2,
+"s": "S41",
+"c": "high",
+"t": "paper"
+},
+"resonance": {
+"v": "671 Hz（机械谐振，75 mm 镜）",
+"n": 671,
+"s": "S41",
+"c": "high",
+"t": "paper"
+},
+"size": {
+"v": "90×90×33 mm",
+"s": "S41",
+"c": "high",
+"t": "paper"
+},
+"mirror": {
+"v": "通光口径 75 mm",
+"s": "S41",
+"c": "high",
+"t": "paper"
+}
+},
+"vs": [
+"p-dtt35sgs"
+],
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "论文 Paper (PDF)",
+"u": "https://www.researching.cn/ArticlePdf/m00001/2021/48/13/1305002.pdf",
+"k": "paper"
+}
+]
+},
+{
+"id": "p-pi-s330",
+"mfr": "pi",
+"model": "S-330.2SH / .4SH / .8SH",
+"name": {
+"zh": "快速压电倾斜台",
+"en": "Fast piezo tip/tilt platform"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "闭环 2 / 5 / 10 mrad",
+"n": 10,
+"s": "S37",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "空载 3.7 / 3.3 / 3.1 kHz；带 25×8 mm 镜 2.6 / 1.6 / 1.0 kHz",
+"n": 3700,
+"s": "S37",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "闭环 0.05 / 0.25 / 0.5 μrad",
+"s": "S37",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"voltage": {
+"v": "-20 ~ +120 V",
+"s": "S37",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "-20 ~ 80 °C",
+"s": "S37",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "最大 ø50 mm",
+"s": "S37",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "SGS 应变片",
+"s": "S37",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"controller": {
+"v": "E-727 数字控制器",
+"s": "S37",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sgs"
+],
+"adv": {
+"zh": "公布带镜谐振，文档完整",
+"en": "Publishes loaded resonance; complete documentation"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "Datasheet",
+"u": "https://www.pi-usa.us/fileadmin/user_upload/pi_us/files/product_datasheets/S330_Piezo_Tip_Tilt_Platform_Mirror.pdf",
+"k": "datasheet"
+}
+]
+},
+{
+"id": "p-jena-psh35",
+"mfr": "jena",
+"model": "PSH 20/2 & PSH 35/2",
+"name": {
+"zh": "双轴大角度倾斜台",
+"en": "Two-axis large-angle tilt stage"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "new",
+"specs": {
+"tilt": {
+"v": "开环最高 44 mrad（早先来源称闭环 36 mrad，本次未能复核）",
+"s": "S82",
+"c": "medium",
+"t": "mfr",
+"n": 44,
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "最高 2 kHz",
+"s": "S82",
+"c": "high",
+"t": "mfr",
+"n": 2000,
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "最大 Ø32 mm",
+"s": "S82",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sgs"
+],
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品新闻 Product news",
+"u": "https://photonics.com/Products/Tip-Tilt_Systems/pr70405",
+"k": "page"
+}
+]
+},
+{
+"id": "p-dh-240",
+"mfr": "dhwisdom",
+"model": "FSM-240.02.300.SGS",
+"name": {
+"zh": "压电快反镜（应变片闭环）",
+"en": "Piezo FSM, strain-gauge closed loop"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "≥ ±3 mrad（机械）",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"n": 3,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "≤ 0.4 μrad（16 位控制器）",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "≤ 3 μrad",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "≥ 1 kHz ±20%（空载）",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"n": 1000,
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 ≤ 0.1 %F.S.（标定后）",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "6 μF/轴 ±20%",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "推荐负载 Φ40×6 mm",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "60×42×55 mm",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "≤ 400 g（不含负载）",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "应变片 SGS",
+"s": "S59",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sgs"
+],
+"adv": {
+"zh": "公开闭环分辨率与重复性；镜径 40 mm",
+"en": "Publishes closed-loop resolution and repeatability; 40 mm mirror"
+},
+"dis": {
+"zh": "未公开温度、电压、带宽与环境/寿命数据",
+"en": "No temperature, voltage, bandwidth or environment/lifetime data"
+},
+"docs": [
+{
+"t": "参数 PDF Datasheet",
+"u": "https://www.dhwisdom.com/d/file/5b4e6b3e32b23220230b4cd28cd13877.pdf",
+"k": "datasheet"
+},
+{
+"t": "产品页 Product page",
+"u": "https://www.dhwisdom.com/product/ydw/kfj/428.html",
+"k": "page"
+}
+],
+"verified": "2026-12-08"
+},
+{
+"id": "p-dh-250",
+"mfr": "dhwisdom",
+"model": "FSM-250.02.150.CAP",
+"name": {
+"zh": "压电快反镜（电容闭环）",
+"en": "Piezo FSM, capacitive closed loop"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "±1.5 mrad（机械）",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"n": 1.5,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "0.2 μrad（16 位控制器）",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "2 μrad",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "800 Hz ±20%（空载）",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"n": 800,
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 0.2 %F.S.",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "3 μF/轴 ±20%",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "推荐负载 50 mm",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "78×60×75.4 mm",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "≤ 500 g",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "电容传感器",
+"s": "S60",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "参数 PDF Datasheet",
+"u": "https://www.dhwisdom.com/d/file/2ab522ecaff9e937e768306390182339.pdf",
+"k": "datasheet"
+},
+{
+"t": "产品页 Product page",
+"u": "https://www.dhwisdom.com/product/ydw/kfj/429.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-dh-2140",
+"mfr": "dhwisdom",
+"model": "FSM-2140.02.260.CAP",
+"name": {
+"zh": "大口径压电快反镜（电容闭环）",
+"en": "Large-aperture piezo FSM, capacitive"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "±2.6 mrad（机械）",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"n": 2.6,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "0.2 μrad",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "1.5 μrad",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "500 Hz ±20%（空载）",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"n": 500,
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 0.2 %F.S.",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "19 μF/轴 ±20%",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "推荐负载 Φ140 mm",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "132×132×79.25 mm",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "≤ 2 kg",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "电容传感器",
+"s": "S61",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-ioe-fsm"
+],
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "参数 PDF Datasheet",
+"u": "https://www.dhwisdom.com/d/file/86904b39a3ad56407782249f79a7317f.pdf",
+"k": "datasheet"
+},
+{
+"t": "产品页 Product page",
+"u": "https://www.dhwisdom.com/product/ydw/kfj/433.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-dh-740",
+"mfr": "dhwisdom",
+"model": "FSM-740.02（.015/.010/.005）",
+"name": {
+"zh": "音圈快反镜系列",
+"en": "Voice-coil FSM series"
+},
+"cat": "fsm",
+"tech": "voicecoil",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "≥ ±1.5° / ±1.0° / ±0.5°（机械）",
+"s": "S62",
+"c": "high",
+"t": "mfr",
+"n": 26.2,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "≤ 1 / 1 / 0.5 μrad（闭环）",
+"s": "S62",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "≤ 4 / 3 / 2 μrad",
+"s": "S62",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"bandwidth": {
+"v": "300 Hz @500 μrad（闭环）",
+"s": "S62",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 ≤ 0.05 %F.S.",
+"s": "S62",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "标准 Ф40×5 mm；可定制至 54×38×8 mm",
+"s": "S62",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "50×50×35 mm",
+"s": "S62",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "≤ 500 g（含标准负载）",
+"s": "S62",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "光学 / 电容",
+"s": "S62",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sg"
+],
+"adv": {
+"zh": "角度范围大一个数量级，公开闭环带宽",
+"en": "An order of magnitude more angle; publishes closed-loop bandwidth"
+},
+"dis": {
+"zh": "闭环带宽 300 Hz 量级",
+"en": "Closed-loop bandwidth ~300 Hz"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "参数 PDF Datasheet",
+"u": "https://www.dhwisdom.com/d/file/658a1c081863c5e40e547fa6a8c6514d.pdf",
+"k": "datasheet"
+},
+{
+"t": "产品页 Product page",
+"u": "https://www.dhwisdom.com/product/yqw/KFJ/456.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-dh-8110",
+"mfr": "dhwisdom",
+"model": "FSM-8110.02.001.CAP",
+"name": {
+"zh": "110 mm 大口径音圈快反镜",
+"en": "110 mm voice-coil FSM"
+},
+"cat": "fsm",
+"tech": "voicecoil",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "≥ ±1.5 mrad（机械）",
+"s": "S63",
+"c": "high",
+"t": "mfr",
+"n": 1.5,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "≤ 0.1 μrad",
+"s": "S63",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "≤ 1 μrad",
+"s": "S63",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"bandwidth": {
+"v": "≥ 250 Hz @100 μrad",
+"s": "S63",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "线性度 ≤ 0.1 %F.S.",
+"s": "S63",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "Φ110×14 mm",
+"s": "S63",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "180×180×60.9 mm",
+"s": "S63",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "4.5 kg",
+"s": "S63",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "电容传感器",
+"s": "S63",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "参数 PDF Datasheet",
+"u": "https://www.dhwisdom.com/d/file/07948958bc644bdc5a326d78e199eceb.pdf",
+"k": "datasheet"
+},
+{
+"t": "产品页 Product page",
+"u": "https://www.dhwisdom.com/product/yqw/KFJ/490.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-dh-amp",
+"mfr": "dhwisdom",
+"model": "AMP-5070.28 / AMP-5200.28",
+"name": {
+"zh": "压电快反镜驱动控制器",
+"en": "Piezo FSM driver/controllers"
+},
+"cat": "ctrl",
+"tech": "electronics",
+"status": "available",
+"specs": {},
+"vs": [
+"p-ca45"
+],
+"dis": {
+"zh": "列表页未公开参数",
+"en": "No specs on list page"
+},
+"src": [
+"S64"
+],
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品列表 List page",
+"u": "https://www.dhwisdom.com/product/ydw/kfj/",
+"k": "page"
+}
+]
+},
+{
+"id": "p-mx-mms223",
+"mfr": "maikai",
+"model": "MMS223（-AB / -DM-H / -DM-L）",
+"name": {
+"zh": "MEMS 快速反射镜",
+"en": "MEMS fast steering mirror"
+},
+"cat": "fsm",
+"tech": "mems",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "±10.7 / ±7 / ±12 mrad（机械，@55V）；实测 ±12.1 / ±11.9 mrad（AB 型）",
+"s": "S53",
+"c": "high",
+"t": "mfr",
+"n": 12,
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "0.5 / 0.7 / 0.55 kHz；测试报告实测 495 / 478 Hz（MMS223-AB）",
+"s": "S53",
+"c": "high",
+"t": "mfr",
+"n": 700,
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "厂商值 ≤ 10 μrad；测试报告实测 3.2 / 4.7 μrad（X/Y，32 次往返）",
+"s": "S79",
+"c": "high",
+"t": "test",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "角度线性度 99.9%；面形 RMS ≤ 30 nm",
+"s": "S53",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"voltage": {
+"v": "最大 ±110 V",
+"s": "S53",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"power": {
+"v": "120 mW",
+"s": "S53",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "Φ5 mm，镀金（1550 nm 反射率 97.5%）",
+"s": "S53",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "35×35×6 mm / 41×41×5.5 mm",
+"s": "S53",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"apps": {
+"zh": "低轨卫星、飞机、舰船激光通信",
+"en": "LEO, airborne and ship laser comms"
+},
+"vs": [
+"p-dtt15",
+"p-dtt35sgs"
+],
+"adv": {
+"zh": "封装薄、质量轻、可批量，角度范围大",
+"en": "Thin, light, batch-producible, larger angle"
+},
+"dis": {
+"zh": "镜径 5 mm；谐振约 0.5 kHz；重复性实测 3–5 μrad（厂商自测）",
+"en": "5 mm mirror; ~0.5 kHz resonance; measured repeatability 3–5 µrad (vendor's own test)"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "测试报告 Test report (PDF)",
+"u": "https://www.mexpert.cn/Public/Uploads/uploadfile/files/20240911/MMS223ceshibaogao.pdf",
+"k": "test"
+},
+{
+"t": "产品页 Product page",
+"u": "https://www.mexpert.cn/product-center/fsm/2",
+"k": "page"
+}
+]
+},
+{
+"id": "p-dimi-fsm",
+"mfr": "dimi",
+"model": "DMFSM.05S",
+"name": {
+"zh": "压电快反镜",
+"en": "Piezo FSM"
+},
+"cat": "fsm",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "最大 ±5 mrad",
+"s": "S56",
+"c": "high",
+"t": "mfr",
+"n": 5,
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt35sg"
+],
+"dis": {
+"zh": "仅公开偏转角",
+"en": "Only tilt published"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "官网 Website",
+"u": "https://www.dm-pzt.cn/",
+"k": "page"
+}
+]
+},
+{
+"id": "p-dimi-stack",
+"mfr": "dimi",
+"model": "DMDT150-070736",
+"name": {
+"zh": "叠堆压电陶瓷",
+"en": "Piezo stack"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "40 μm ±10%",
+"s": "S57",
+"c": "high",
+"t": "mfr",
+"n": 40,
+"chk": "2026-12-08"
+},
+"load": {
+"v": "输出力 2000 N",
+"s": "S57",
+"c": "high",
+"t": "mfr",
+"n": 2000,
+"chk": "2026-12-08"
+},
+"stiffness": {
+"v": "50 N/μm",
+"s": "S57",
+"c": "high",
+"t": "mfr",
+"n": 50,
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "110 kHz",
+"s": "S57",
+"c": "high",
+"t": "mfr",
+"n": 110000,
+"chk": "2026-12-08"
+},
+"voltage": {
+"v": "-20 ~ 150 V",
+"s": "S57",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "5.5 μF ±15%",
+"s": "S57",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "-60 ~ 130 °C；居里温度 230 °C",
+"s": "S57",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "7×7×36 mm",
+"s": "S57",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"accuracy": {
+"v": "迟滞 < 15%",
+"s": "S57",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-ppa80l"
+],
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://dm-pzt.cn/sys-pd/170.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-dimi-amp",
+"mfr": "dimi",
+"model": {
+"zh": "位移放大型促动器（系列）",
+"en": "Amplified actuator range"
+},
+"name": {
+"zh": "位移放大型压电促动器",
+"en": "Amplified piezo actuators"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "34 – 2000 μm（系列范围）",
+"s": "S56",
+"c": "high",
+"t": "mfr",
+"n": 2000,
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-apa400mml",
+"p-apa600m"
+],
+"adv": {
+"zh": "宣称最大行程 2 mm",
+"en": "Claims up to 2 mm stroke"
+},
+"dis": {
+"zh": "未公开各型号出力、刚度、谐振与寿命",
+"en": "No force, stiffness, resonance or lifetime per model"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "官网 Website",
+"u": "https://www.dm-pzt.cn/",
+"k": "page"
+}
+]
+},
+{
+"id": "p-dimi-drv",
+"mfr": "dimi",
+"model": {
+"zh": "压电驱动电源（1–100+ 通道）",
+"en": "Piezo drivers (1–100+ ch)"
+},
+"name": {
+"zh": "多通道压电驱动电源与控制器",
+"en": "Multichannel piezo drivers"
+},
+"cat": "ctrl",
+"tech": "electronics",
+"status": "available",
+"specs": {
+"controller": {
+"v": "1–100+ 通道驱动；1–1500+ 通道控制器",
+"s": "S56",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"power": {
+"v": "微型 70 通道数字电源，每通道峰值 500 mA",
+"s": "S56",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-ca45"
+],
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "官网 Website",
+"u": "https://www.dm-pzt.cn/",
+"k": "page"
+}
+]
+},
+{
+"id": "p-pant-ptj150",
+"mfr": "pant",
+"model": "PTJ150 系列（PTJ1501010401）",
+"name": {
+"zh": "多层压电叠堆",
+"en": "Multilayer piezo stack"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "40 μm @150 V（10×10×36 mm）",
+"s": "S66",
+"c": "medium",
+"t": "listing",
+"n": 40,
+"chk": "2026-12-08"
+},
+"load": {
+"v": "阻挡力 90 N @150 V（平台原值，偏低存疑，待厂家核实）",
+"s": "S66",
+"c": "low",
+"t": "listing",
+"n": 90,
+"chk": "2026-12-08"
+},
+"stiffness": {
+"v": "42 N/μm ±20%",
+"s": "S66",
+"c": "medium",
+"t": "listing",
+"n": 42,
+"chk": "2026-12-08"
+},
+"capacitance": {
+"v": "15 μF ±20%",
+"s": "S66",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"resonance": {
+"v": "42 kHz",
+"s": "S66",
+"c": "medium",
+"t": "listing",
+"n": 42000,
+"chk": "2026-12-08"
+},
+"voltage": {
+"v": "-20 ~ 150 V DC",
+"s": "S66",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "-20 ~ 120 °C",
+"s": "S66",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"custom": {
+"v": "推荐预紧 15 MPa（动态），最大 20 MPa",
+"s": "S66",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-ppa80l"
+],
+"dis": {
+"zh": "裸叠堆需客户自行预紧",
+"en": "Bare stack; customer must preload"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "B2B 列表 Listing",
+"u": "https://www.made-in-china.com/product/Amplified-Piezoelectric-Actuator-Piezoelectric-Stack-Actuator-Ptj1501010406-cxLrgDlPvBkT.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-rkx-efc",
+"mfr": "ruikongxin",
+"model": "FSMEFC-16 / FSMEFC-24",
+"name": {
+"zh": "小型音圈快反镜",
+"en": "Compact voice-coil FSM"
+},
+"cat": "fsm",
+"tech": "voicecoil",
+"status": "new",
+"specs": {
+"tilt": {
+"v": "≥ ±1.0°（机械）",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"n": 17.5,
+"chk": "2026-12-08"
+},
+"bandwidth": {
+"v": "1000 Hz @0.01°",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"response": {
+"v": "≤ 1 ms @0.01°",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "1 μrad",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "1 μrad (RMS)",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "Φ16 / Φ24 mm，厚 2.5 mm",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "39×25×24.1 mm",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"mass": {
+"v": "≤ 36 g / ≤ 55 g",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "内置电涡流传感器阵列",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"voltage": {
+"v": "供电 24–32 V",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"power": {
+"v": "< 10 W",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"controller": {
+"v": "RS422",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "-40 ~ 70 °C",
+"s": "S68",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"vs": [
+"p-dtt15",
+"p-dtt35sgs"
+],
+"adv": {
+"zh": "体积小、质量轻、角度大，且带宽达 kHz 级（小角度）",
+"en": "Small, light, large angle, kHz bandwidth at small angles"
+},
+"dis": {
+"zh": "带宽指标仅在 0.01° 小角度下给出",
+"en": "Bandwidth quoted only at 0.01°"
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "发布文章 Launch post",
+"u": "https://www.raycon-tech.cn/display/781799.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-sy-pps60",
+"mfr": "sanying",
+"model": "PPS-60",
+"name": {
+"zh": "压电电机位移平台",
+"en": "Piezo-motor positioning stage"
+},
+"cat": "sys",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "最大 300 mm（可更长）",
+"s": "S70",
+"c": "high",
+"t": "mfr",
+"n": 300000,
+"chk": "2026-12-08"
+},
+"resolution": {
+"v": "闭环 2 nm",
+"s": "S70",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"load": {
+"v": "最大 15 kg",
+"s": "S70",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"vacuum": {
+"v": "可选真空版",
+"s": "S70",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "可选光栅尺",
+"s": "S70",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://www.symc-tec.com/product/459.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-sy-mmc100",
+"mfr": "sanying",
+"model": "MMC-100",
+"name": {
+"zh": "压电位移平台运动控制器",
+"en": "Piezo stage motion controller"
+},
+"cat": "ctrl",
+"tech": "electronics",
+"status": "available",
+"specs": {
+"resolution": {
+"v": "开环 1 nm；闭环最高 1 nm（取决于光栅尺）",
+"s": "S71",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"controller": {
+"v": "USB 2.0 / RS-485；单接口最多 16 轴；LabVIEW VI",
+"s": "S71",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "AB 正交数字 / 1 Vpp 正余弦",
+"s": "S71",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-08"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://www.symc-tec.com/product/465.html",
+"k": "page"
+}
+]
+},
+{
+"id": "p-opt-fsm",
+"mfr": "optotune",
+"model": {
+"zh": "Optotune 快反镜 15 mm",
+"en": "Optotune FSM 15 mm"
+},
+"name": {
+"zh": "双轴音圈快反镜",
+"en": "Dual-axis voice-coil FSM"
+},
+"cat": "fsm",
+"tech": "voicecoil",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "±25° 机械（±50° 光学）",
+"s": "S75",
+"c": "medium",
+"t": "listing",
+"n": 436,
+"chk": "2026-12-08"
+},
+"mirror": {
+"v": "15 mm；银/金/介质膜",
+"s": "S75",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"size": {
+"v": "外壳 Φ45 mm",
+"s": "S75",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"controller": {
+"v": "USB / SPI / 模拟输入",
+"s": "S75",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"repeatability": {
+"v": "30 – 100 μrad RMS",
+"s": "S77",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"temp": {
+"v": "工作 0 ~ +40 °C；储存 -40 ~ +85 °C",
+"s": "S77",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+},
+"sensor": {
+"v": "带位置反馈（双轴）",
+"s": "S77",
+"c": "medium",
+"t": "listing",
+"chk": "2026-12-08"
+}
+},
+"verified": "2026-12-08",
+"docs": [
+{
+"t": "产品页 Product page",
+"u": "https://edmundoptics.ca/f/PdfExport/39643",
+"k": "page"
+}
+]
+}
+],
+"alerts": [
+{
+"d": "6-30（年份待核实）",
+"type": "launch",
+"who": "simit",
+"zh": "上海微系统所发布集成角度传感器的 10 mm MEMS 快反镜",
+"en": "SIMIT announces 10 mm MEMS FSM with angle sensor",
+"s": "S40"
+},
+{
+"d": "2026-12-04",
+"type": "launch",
+"who": "ruikongxin",
+"zh": "瑞控信发布 FSMEFC-16/24 小型音圈快反镜：±1°、1000 Hz@0.01°、≤36 g、-40~70 °C",
+"en": "Ruikongxin launches FSMEFC-16/24: ±1°, 1000 Hz @0.01°, ≤36 g, −40…70 °C",
+"s": "S68"
+},
+{
+"d": "2026-10-30",
+"type": "funding",
+"who": "yinguan",
+"zh": "隐冠半导体回复科创板首轮问询：上半年扭亏，前五大客户占比 >75%",
+"en": "YiNGUAN replies to STAR Market inquiry: H1 profitable, top-5 customers >75%",
+"s": "S27"
+},
+{
+"d": "2026-06-30",
+"type": "funding",
+"who": "yinguan",
+"zh": "隐冠半导体科创板 IPO 获受理，拟募资 12 亿元（含 3 亿元精密运动控制平台研发）",
+"en": "YiNGUAN STAR IPO accepted, RMB 1.2 bn (0.3 bn for motion-control R&D)",
+"s": "S51"
+},
+{
+"d": "2026-05-05",
+"type": "spec",
+"who": "xunlai",
+"zh": "迅来光电公开快反镜分区控制专利 CN121978949A",
+"en": "Xunlai publishes FSM control patent CN121978949A",
+"s": "S33"
+},
+{
+"d": "2026-02-02",
+"type": "market",
+"who": "ruikongxin",
+"zh": "行业报告：国内音圈快反镜企业增多（巅慧、迅来、炫控纬度、迈微信、瑞控信）",
+"en": "Report: more domestic voice-coil FSM makers",
+"s": "S22"
+},
+{
+"d": "2026-01-19",
+"type": "market",
+"who": "xunlai",
+"zh": "迅来光电参加第十五届北京国防信息化装备展，展出音圈快反镜",
+"en": "Xunlai shows voice-coil FSMs at Beijing defence IT expo",
+"s": "S72"
+},
+{
+"d": "2025-12-27",
+"type": "cert",
+"who": "maikai",
+"zh": "麦锴科技获国家高新技术企业认定；MEMS 快反镜定位替代压电快反镜",
+"en": "MEXpert certified high-tech; positions MEMS FSM as piezo replacement",
+"s": "S54"
+},
+{
+"d": "2025-08",
+"type": "cert",
+"who": "ruikongxin",
+"zh": "瑞控信音圈快反镜入选江苏省航空航天学会优秀产品目录",
+"en": "Ruikongxin voice-coil FSM listed by Jiangsu Aerospace Society",
+"s": "S22"
+},
+{
+"d": "2025-01-16",
+"type": "launch",
+"who": "jena",
+"zh": "piezosystem jena 发布 PSH 35/2：闭环 36 mrad",
+"en": "piezosystem jena launches PSH 35/2: 36 mrad closed loop",
+"s": "S38"
+},
+{
+"d": "2025",
+"type": "funding",
+"who": "dhwisdom",
+"zh": "巅慧获深创投投资；官网称快反镜与电容传感器 2025 年在轨应用",
+"en": "DH Wisdom backed by Shenzhen Capital Group; says FSM and sensors flew in 2025",
+"s": "S58"
+},
+{
+"d": "2025",
+"type": "hiring",
+"who": "coremorrow",
+"zh": "芯明天 2025 年招聘岗位 39 个，同比 +63%",
+"en": "CoreMorrow: 39 openings in 2025, +63%",
+"s": "S16"
+}
+],
+"threats": [
+{
+"zh": "芯明天：国产 + 全品类 + 已公开完整宇航级鉴定数据（TID ≥100 krad、1000 g 冲击、15–18 年寿命）",
+"en": "CoreMorrow: domestic, full range, and published space qualification (TID ≥100 krad, 1000 g, 15–18-yr life)",
+"s": [
+"S88",
+"S90",
+"S93"
+]
+},
+{
+"zh": "音圈快反镜厂商快速增加（巅慧、瑞控信、迅来等），在大角度与国防项目中绕开压电路线；瑞控信 12 月推出 36 g 小型快反镜",
+"en": "Voice-coil FSM makers multiply (DH Wisdom, Ruikongxin, Xunlai…), bypassing piezo in large-angle and defence work; Ruikongxin launched a 36 g compact FSM in December",
+"s": [
+"S22",
+"S44",
+"S68"
+]
+},
+{
+"zh": "隐冠半导体 IPO 后在半导体设备压电叠堆/驱动器上加速国产替代",
+"en": "YiNGUAN post-IPO accelerates domestic piezo stacks/drivers in chip tools",
+"s": [
+"S27",
+"S28"
+]
+},
+{
+"zh": "大型院所自研快反镜（光电所、长光所、中物院），外购需求被内部替代",
+"en": "Large institutes build FSMs in-house, replacing purchases",
+"s": [
+"S41",
+"S42",
+"S43"
+]
+},
+{
+"zh": "麦锴科技（上海微系统所孵化）以 MEMS 快反镜明确宣传“替代传统压电快反镜”，瞄准低轨卫星激光通信",
+"en": "MEXpert (CAS SIMIT spin-off) markets MEMS FSMs explicitly as replacing piezo FSMs in LEO laser comms",
+"s": [
+"S53",
+"S54",
+"S40"
+]
+}
+],
+"opps": [
+{
+"zh": "商业航天激光通信：用 PHARAO/ATLID 传承与 41 Grms、2×10⁸ 次寿命数据做差异化",
+"en": "Commercial-space laser comms: differentiate with PHARAO/ATLID heritage, 41 Grms and 2×10⁸-cycle data",
+"s": [
+"S2",
+"S15"
+]
+},
+{
+"zh": "放大型促动器出力：同行程下 APA® 阻挡力为芯明天 P06 的约 1.5–26 倍（因型号而异，厂商值对比），是可用数据证明的差异点；大行程（>1 mm）芯明天更强",
+"en": "Amplified actuator force: at similar stroke APA® gives ~1.5–26× CoreMorrow P06 force (varies by model; vendor values) — a data-backed edge; CoreMorrow leads above 1 mm stroke",
+"s": [
+"S5",
+"S9",
+"S93"
+]
+},
+{
+"zh": "巅慧、瑞控信、迪米等多数国内厂商仍未公开环境与寿命数据；芯明天已公开，需逐项正面对比",
+"en": "Most domestic makers (DH Wisdom, Raycon, Dimi) still publish no environment/lifetime data; CoreMorrow does, so compare head-on",
+"s": [
+"S59",
+"S67",
+"S56",
+"S90"
+]
+},
+{
+"zh": "院所既自研又外购：向光电所、长光所等提供促动器与驱动电子，而非整机竞争",
+"en": "Sell actuators and electronics to institutes that build their own FSMs",
+"s": [
+"S41",
+"S42"
+]
+},
+{
+"zh": "上海本地团队：在交期与技术响应上缩小与国产厂商差距（需以实际交期数据支撑）",
+"en": "Shanghai team narrows service gap vs domestic makers (needs real lead-time data)",
+"s": [
+"S14"
+]
+}
+],
+"battlecards": {
+"coremorrow": {
+"pos": {
+"zh": "需要大出力或宽温环境时，赛得航 APA® 在相近行程下多数型号阻挡力明显更高（120 μm 级约 26 倍），DTT 系列工作温度覆盖 -50~+65 °C；航天项目上两家都有鉴定数据，比的是镜径、带载谐振与在轨传承。",
+"en": "Where force or wide temperature matters, APA® gives clearly more blocking force at similar stroke for most models (~26× at 120 µm) and DTT covers −50…+65 °C; in space both publish qualification data, so compare mirror size, loaded resonance and flight heritage."
+},
+"claims": {
+"zh": "宇航级偏转台（TID ≥100 krad、1000 g 冲击、20 g 随机振动、15–18 年寿命）；偏转台行程至 43 mrad；放大型促动器行程至 1.9 mm；国产、本地交付",
+"en": "Space-grade tilt platforms (TID ≥100 krad, 1000 g, 20 g random, 15–18-yr life); tilt to 43 mrad; amplified actuators to 1.9 mm; domestic"
+},
+"weak": {
+"zh": "放大型促动器出力低：P06.400SA5 400 μm / 16 N（APA400MML 368 μm / 201 N）；P06.120SA14 120 μm / 54 N（APA120ML 129 μm / 1400 N）。宇航级工作温度 -25~60 °C；多数偏转台只公布空载谐振",
+"en": "Low force in amplified actuators: P06.400SA5 400 µm/16 N vs APA400MML 368 µm/201 N; P06.120SA14 120 µm/54 N vs APA120ML 129 µm/1400 N. Space grade −25…60 °C; mostly unloaded resonance"
+},
+"adv": {
+"zh": "同行程下 APA® 阻挡力多数更高：120 μm 级 1400 N vs 54 N（约 26 倍）、400 μm 级 201 N vs 16 N（约 13 倍）、500 μm 级 607 N vs 127 N（约 5 倍）、60 μm 级 66 N vs 43 N（约 1.5 倍）——均为各自厂商值；DTT15XS -50~+65 °C；PHARAO 与 ATLID 在轨传承",
+"en": "APA® force mostly higher at similar stroke: 120 µm 1400 vs 54 N (~26×), 400 µm 201 vs 16 N (~13×), 500 µm 607 vs 127 N (~5×), 60 µm 66 vs 43 N (~1.5×) — vendor values; DTT15XS −50…+65 °C; PHARAO and ATLID flight heritage"
+},
+"obj": [
+{
+"q": {
+"zh": "芯明天也有宇航级产品，鉴定数据齐全。",
+"en": "CoreMorrow also has space-grade, fully qualified products."
+},
+"a": {
+"zh": "是的，他们公开了完整数据。请按您的镜子、温度范围和寿命要求逐项对比；我们可提供 PHARAO/ATLID 在轨数据与 DTT15XS 宽温规格。",
+"en": "Yes, they publish full data. Compare item by item against your mirror, temperature range and lifetime; we can supply PHARAO/ATLID flight data and DTT15XS wide-temperature specs."
+}
+},
+{
+"q": {
+"zh": "芯明天放大型促动器行程更大（1.9 mm）。",
+"en": "CoreMorrow's amplified actuators go to 1.9 mm."
+},
+"a": {
+"zh": "如果只要行程，确实如此；如果需要推动负载或高刚度，请看出力与刚度：同为 400 μm 级，APA400MML 阻挡力 201 N，P06.400SA5 为 16 N。",
+"en": "If stroke is all you need, yes; if you push a load, look at force and stiffness: at ~400 µm, APA400MML gives 201 N vs 16 N for P06.400SA5."
+}
+}
+],
+"ask": {
+"zh": "您的镜子尺寸与质量是多少？需要的闭环带宽？工作温度与振动谱？是否需要寿命或辐照数据？对国产化有无硬性要求？",
+"en": "Mirror size and mass? Closed-loop bandwidth? Temperature and vibration spectrum? Lifetime or radiation data needed? Any hard localisation requirement?"
+},
+"proof": {
+"zh": "APA400MML/APA120ML 数据、芯明天 P06.A 官网型号表（对比用）、FSM 手册（PHARAO/ATLID）、DTT15XS 数据表",
+"en": "APA400MML/APA120ML data, CoreMorrow P06.A table (for comparison), FSM brochure, DTT15XS datasheet"
+},
+"dont": {
+"zh": "不说“芯明天没有鉴定数据”（他们已公开）；不引用未核实的价格；不说对方产品不可靠",
+"en": "Don't say CoreMorrow lacks qualification data (they publish it); no unverified prices; don't call them unreliable"
+},
+"compare": [
+"p-apa400mml",
+"p-cm-p06-400",
+"p-apa120ml",
+"p-cm-p06-120",
+"p-cm-s37h"
+]
+},
+"dhwisdom": {
+"pos": {
+"zh": "在需要高带宽、纳弧度级稳定的场合，压电方案仍是首选；赛得航同时提供压电（DTT）和磁驱（M-FSM）两条路线，可按需求选型。",
+"en": "Where high bandwidth and nanoradian stability matter, piezo still leads; Saidehang offers both piezo (DTT) and magnetic (M-FSM) lines."
+},
+"claims": {
+"zh": "压电 + 音圈双路线（9 + 23 个型号）、0.1–0.4 μrad 闭环分辨率、2025 年在轨应用",
+"en": "Piezo + voice coil (9 + 23 models), 0.1–0.4 µrad closed-loop resolution, flight use in 2025"
+},
+"weak": {
+"zh": "压电系列详情页未公开工作温度、驱动电压与带宽；空载谐振需换算为客户镜子下的带载谐振",
+"en": "Piezo detail pages omit temperature, drive voltage and bandwidth; unloaded resonance must be converted to the customer's mirror"
+},
+"adv": {
+"zh": "同样双路线（DTT 压电 + M-FSM 磁驱）；公开数据表与 STEP；航天传承",
+"en": "Also two technologies (DTT + M-FSM); public datasheets and STEP; space heritage"
+},
+"obj": [
+{
+"q": {
+"zh": "他们一家能做全套跟瞄系统。",
+"en": "They do the whole tracking system."
+},
+"a": {
+"zh": "赛得航提供机构 + 驱动电子 + 传感器，并支持与您的系统集成；关键是精跟踪单元的性能边界。",
+"en": "We supply mechanism, electronics and sensors and integrate with your system; the fine-tracking stage sets the performance limit."
+}
+}
+],
+"ask": {
+"zh": "所需角度范围与带宽各是多少？是否两者都要？是否需要电容或涡流传感器？",
+"en": "Required angle and bandwidth? Both? Capacitive or eddy-current sensing needed?"
+},
+"proof": {
+"zh": "FSM 手册（行程—谐振—镜径图）、M-FSM62 资料、DTT 数据表",
+"en": "FSM brochure (stroke vs resonance vs mirror chart), M-FSM62, DTT datasheets"
+},
+"dont": {
+"zh": "不说“音圈不行”；不猜测其参数",
+"en": "Don't say voice coil is inferior; don't guess their specs"
+},
+"compare": [
+"p-dtt35sgs",
+"p-dh-240",
+"p-dh-250",
+"p-dh-740"
+]
+},
+"yinguan": {
+"pos": {
+"zh": "需要大出力、长寿命且带预紧与机械放大的促动器时，APA®/PPA 是可直接集成的成熟部件，而非需要二次设计的裸叠堆。",
+"en": "When you need high force, long life, preload and amplification, APA®/PPA are integration-ready parts, not bare stacks to re-engineer."
+},
+"claims": {
+"zh": "材料到运动台全自研、头部晶圆厂与设备厂应用、即将上市",
+"en": "Ceramic-to-stage in-house, top fab/OEM use, IPO"
+},
+"weak": {
+"zh": "PAB 为裸叠堆；快反镜只提供组件；客户集中",
+"en": "PAB is bare stack; FSM only as components; customer concentration"
+},
+"adv": {
+"zh": "PPA80L 阻挡力 3500 N、刚度 43.41 N/μm、谐振 8403 Hz；APA® 系列行程至数百 μm",
+"en": "PPA80L 3500 N, 43.41 N/µm, 8403 Hz; APA® strokes to hundreds of µm"
+},
+"obj": [
+{
+"q": {
+"zh": "隐冠是国产，设备厂更愿意用。",
+"en": "Tool makers prefer domestic YiNGUAN."
+},
+"a": {
+"zh": "可从非关键轴或研发样机切入，提供对比测试数据。",
+"en": "Start with non-critical axes or R&D prototypes and supply comparison data."
+}
+}
+],
+"ask": {
+"zh": "需要的行程与出力？是否承受拉力或侧向载荷？真空等级？",
+"en": "Stroke and force needed? Tension or side loads? Vacuum level?"
+},
+"proof": {
+"zh": "PPA80L 数据表、APA 选型器、MEDSI 2018 论文",
+"en": "PPA80L datasheet, APA finder, MEDSI 2018"
+},
+"dont": {
+"zh": "不评论其财务与 IPO；不声称其产品性能差",
+"en": "No comment on its finances or IPO; don't claim inferior performance"
+},
+"compare": [
+"p-ppa80l",
+"p-apa120ml",
+"p-yg-pab"
+]
+},
+"ruikongxin": {
+"pos": {
+"zh": "当系统需要千赫兹级带宽的精跟踪时，压电倾斜机构与音圈粗/中跟踪互补，赛得航提供精跟踪级部件。",
+"en": "For kHz-class fine tracking, piezo tip-tilt complements voice-coil coarse/medium stages; Saidehang supplies the fine stage."
+},
+"claims": {
+"zh": "国内领先、自主可控、入选航空航天产品目录",
+"en": "Domestic leader, fully indigenous, aerospace catalogue listing"
+},
+"weak": {
+"zh": "技术为音圈；公开参数缺失",
+"en": "Voice coil; no public specs"
+},
+"adv": {
+"zh": "压电高带宽与 μrad 以下稳定性；航天鉴定数据",
+"en": "Piezo bandwidth and sub-µrad stability; space qualification data"
+},
+"obj": [
+{
+"q": {
+"zh": "项目要求国产。",
+"en": "Project requires domestic supply."
+},
+"a": {
+"zh": "如为硬性要求，转向非受限项目或部件级合作；不做无法兑现的承诺。",
+"en": "If mandatory, move to unrestricted projects or component-level work; promise nothing we can't deliver."
+}
+}
+],
+"ask": {
+"zh": "系统中精跟踪带宽要求？是否允许进口部件？",
+"en": "Fine-tracking bandwidth? Imported parts allowed?"
+},
+"proof": {
+"zh": "FSM 手册、ATLID 案例",
+"en": "FSM brochure, ATLID case"
+},
+"dont": {
+"zh": "不涉及其国防客户与项目",
+"en": "Don't discuss its defence customers or programmes"
+},
+"compare": [
+"p-dtt35sgs",
+"p-natsu-vc"
+]
+},
+"pi": {
+"pos": {
+"zh": "同为进口高端品牌，赛得航的差异在于机械放大促动器与航天级倾斜机构，以及上海本地团队。",
+"en": "Among premium imports, Saidehang differs on amplified actuators, space-grade tip-tilts and a Shanghai team."
+},
+"claims": {
+"zh": "完整型谱、成熟数字控制器、文档详尽",
+"en": "Complete range, mature controllers, detailed documentation"
+},
+"weak": {
+"zh": "同样面临国产化压力",
+"en": "Same localisation pressure"
+},
+"adv": {
+"zh": "APA® 专利放大结构；PHARAO/ATLID 传承；本地团队",
+"en": "Patented APA® amplification; PHARAO/ATLID heritage; local team"
+},
+"obj": [
+{
+"q": {
+"zh": "PI 的控制器更成熟。",
+"en": "PI controllers are more mature."
+},
+"a": {
+"zh": "说明 CCBμ、LA75/SA75 与 UC 系列组合，并按应用演示闭环性能。",
+"en": "Show CCBµ, LA75/SA75 and UC combinations and demo closed-loop performance for the application."
+}
+}
+],
+"ask": {
+"zh": "是否需要放大型大行程促动器？是否有航天或极端环境要求？",
+"en": "Need large-stroke amplified actuators? Space or harsh-environment needs?"
+},
+"proof": {
+"zh": "APA 数据表、FSM 手册、控制器型谱页",
+"en": "APA datasheets, FSM brochure, controller range page"
+},
+"dont": {
+"zh": "不比较未公开的价格；不贬低 PI",
+"en": "Don't compare unpublished prices; don't disparage PI"
+},
+"compare": [
+"p-dtt35sgs",
+"p-pi-s330",
+"p-jena-psh35"
+]
+},
+"maikai": {
+"pos": {
+"zh": "链路需要 10 mm 以上镜径、kHz 级谐振和亚微弧度指向稳定性时，机构式压电倾斜镜仍是成熟方案；MEMS 适合 5 mm 级小口径、可接受 10 μrad 级重复性的批量终端。",
+"en": "When a link needs >10 mm mirrors, kHz resonance and sub-µrad stability, a piezo tip-tilt is the proven choice; MEMS fits 5 mm-class, high-volume terminals that accept ~10 µrad repeatability."
+},
+"claims": {
+"zh": "可替代传统压电快反镜；低轨卫星激光通信；体积小；国际领先",
+"en": "Replaces classic piezo FSMs; LEO laser comms; small; 'world-leading'"
+},
+"weak": {
+"zh": "厂商公开值：MMS223 镜径 5 mm、谐振 0.5–0.7 kHz、重复定位 ≤ 10 μrad",
+"en": "Vendor figures: MMS223 5 mm mirror, 0.5–0.7 kHz resonance, ≤10 µrad repeatability"
+},
+"adv": {
+"zh": "DTT 系列更大镜径与更高谐振；PHARAO 位置稳定性 < 1 μrad；随机振动 41 Grms 与寿命数据；DTT15XS 工作温度 -50~+65 °C",
+"en": "Larger mirrors and higher resonance in DTT; PHARAO <1 µrad stability; 41 Grms and lifetime data; DTT15XS −50…+65 °C"
+},
+"obj": [
+{
+"q": {
+"zh": "MEMS 更小更便宜，星座终端适合批量。",
+"en": "MEMS is smaller and cheaper for constellations."
+},
+"a": {
+"zh": "在 5 mm 镜径、10 μrad 级精度够用的链路里确实如此。请先按链路预算核对口径、带宽与指向稳定性；需要小型化时可看 DTT15XS。",
+"en": "True where a 5 mm mirror and ~10 µrad suffice. Check aperture, bandwidth and pointing budget first; for compact needs see DTT15XS."
+}
+}
+],
+"ask": {
+"zh": "终端口径与镜径？指向精度预算？闭环带宽？热真空与辐照要求？年需求量？",
+"en": "Terminal and mirror aperture? Pointing budget? Closed-loop bandwidth? Thermal-vacuum and radiation needs? Annual volume?"
+},
+"proof": {
+"zh": "FSM 手册（PHARAO/ATLID）、DTT15XS 数据表、行程—谐振—镜径图",
+"en": "FSM brochure (PHARAO/ATLID), DTT15XS datasheet, stroke–resonance–mirror chart"
+},
+"dont": {
+"zh": "不说“MEMS 不可靠”；不评论其院所背景与融资",
+"en": "Don't call MEMS unreliable; no comment on its institute background or funding"
+},
+"compare": [
+"p-dtt15",
+"p-dtt35sgs",
+"p-mx-mms223",
+"p-simit-mems"
+]
+}
+},
+"changelog": [
+{
+"at": "2026-12-08T23:10",
+"by": "Claude",
+"action": "add",
+"target": "ai",
+"zh": "新增 AI 答案可见度：百度 AI 回答快照 6 条、12 个固定问题、粘贴分析与历史记录",
+"en": "Added AI answer visibility: 6 Baidu AI answer snapshots, 12-prompt library, paste-and-analyse tracker with history"
+},
+{
+"at": "2026-12-08T22:30",
+"by": "Claude",
+"action": "add",
+"target": "seo",
+"zh": "新增 SEO / 社媒分析：12 个官网技术体检、8 个品类词百度首页快照、B 站官方账号数据",
+"en": "Added SEO / social analysis: 12 site audits, Baidu first-page snapshot for 8 keywords, Bilibili official accounts"
+},
+{
+"at": "2026-12-08T21:00",
+"by": "Claude",
+"action": "correct",
+"target": "coremorrow",
+"zh": "用浏览器读取芯明天官网型号详表：新增 13 个型号（宇航级 P33H/S37H/S38H、P33、S37、P35、6 款 P06 放大型促动器、E53）；更正“芯明天无振动/寿命数据”的错误结论；作战卡改为以放大型促动器出力为主要差异点",
+"en": "Read CoreMorrow official model tables in a browser: +13 models; corrected the wrong 'no vibration/lifetime data' claim; battlecard now leads on amplified-actuator force"
+},
+{
+"at": "2026-12-08T20:00",
+"by": "Claude",
+"action": "add",
+"target": "prices",
+"zh": "新增价格情报 24 条：芯明天 B2B 挂牌价 16 条、Newport 美国目录价 6 条、PI 与国内平台“需询价/面议”2 条",
+"en": "Added 24 price points: 16 CoreMorrow B2B list prices, 6 Newport US catalogue prices, 2 quote-only notes"
+},
+{
+"at": "2026-12-08T20:00",
+"by": "Claude",
+"action": "correct",
+"target": "yinguan / aigtek / hans / jena",
+"zh": "复核更正：隐冠叠堆参数按当前页面改为 180 μm/4000 N，删除无法复核的旧值；Aigtek 电压改为 ±10 kV；大族原页失效、降为低可信度；jena 闭环 36 mrad 标注未复核",
+"en": "Corrections after re-check: YiNGUAN stack now 180 µm/4000 N, unverifiable old values removed; Aigtek voltage ±10 kV; Han's page dead, downgraded; jena 36 mrad CL marked unverified"
+},
+{
+"at": "2026-12-08T19:00",
+"by": "Claude",
+"action": "update",
+"target": "products",
+"zh": "为全部产品补充文档链接并标注类型；新增 5 份竞品 PDF 数据表（巅慧）、PI S-330 数据表、芯明天 V22 目录、麦锴 MMS223 测试报告；按芯明天目录新增 6 个型号",
+"en": "Docs for every product with type; added 5 DH Wisdom PDF datasheets, PI S-330 datasheet, CoreMorrow V22 catalogue, MEXpert MMS223 test report; 6 CoreMorrow catalogue models"
+},
+{
+"at": "2026-12-08T18:00",
+"by": "Claude",
+"action": "update",
+"target": "全部",
+"zh": "补充资料：新增 4 家（攀特、Sino-Galvo、Optotune、艾玛特），补全麦锴、迪米、纳动、迅来、三英精控、瑞控信、巅慧、芯明天档案；新增 16 个产品；新增 24 条来源。麦锴重分类为“新兴”、威胁升为高；迪米、纳动升为中。",
+"en": "Data fill: 4 new players (PANT, Sino-Galvo, Optotune, Aimate); completed MEXpert, Dimi, NanoMotions, Xunlai, Sanying, Ruikongxin, DH Wisdom, CoreMorrow profiles; +16 products; +24 sources. MEXpert reclassified emerging/high; Dimi and NanoMotions raised to medium."
+},
+{
+"at": "2026-12-08T18:00",
+"by": "Claude",
+"action": "note",
+"target": "pant",
+"zh": "PTJ150 阻挡力 90 N 为平台原值，与同尺寸叠堆常见值差异大，标为低可信度",
+"en": "PTJ150 90 N blocking force is the listing value and looks low for the size; marked low confidence"
+},
+{
+"at": "2026-12-08",
+"by": "Claude（初版）",
+"action": "add",
+"target": "全部",
+"zh": "建立初版数据库：22 家竞争者、26 个产品、52 条来源",
+"en": "Initial database: 22 competitors, 26 products, 52 sources"
+},
+{
+"at": "2026-12-08",
+"by": "Claude（初版）",
+"action": "note",
+"target": "saidehang",
+"zh": "员工人数口径冲突（约 40 vs 80+ 工程师），待核实",
+"en": "Headcount conflict (~40 vs 80+ engineers) flagged"
+},
+{
+"at": "2026-12-08",
+"by": "Claude（初版）",
+"action": "note",
+"target": "simit",
+"zh": "MEMS 快反镜报道年份未在来源摘录中注明，待核实",
+"en": "Year of MEMS FSM report not stated in source excerpt"
+}
+],
+"prices": [
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "压电倾斜台（光束偏转，S38 系列）",
+"en": "压电倾斜台（光束偏转，S38 系列）"
+},
+"model": "S38.T1/T2",
+"price": "US$2,500",
+"cur": "USD",
+"amt": 2500,
+"type": "list",
+"s": "S85",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": "p-cm-tt24"
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "压电倾斜台（nrad 分辨率）",
+"en": "压电倾斜台（nrad 分辨率）"
+},
+"model": "S51.ZT1S/K",
+"price": "US$4,500",
+"cur": "USD",
+"amt": 4500,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "单轴压电倾斜台（光学偏转）",
+"en": "单轴压电倾斜台（光学偏转）"
+},
+"model": "—",
+"price": "US$3,000",
+"cur": "USD",
+"amt": 3000,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "压电快速倾斜平台（激光偏转）",
+"en": "压电快速倾斜平台（激光偏转）"
+},
+"model": "—",
+"price": "US$3,500",
+"cur": "USD",
+"amt": 3500,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "放大型压电促动器 95 μm",
+"en": "放大型压电促动器 95 μm"
+},
+"model": "P06.95S/KA10",
+"price": "US$3,500",
+"cur": "USD",
+"amt": 3500,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "预紧压电促动器（大推力，光学相移）",
+"en": "预紧压电促动器（大推力，光学相移）"
+},
+"model": "—",
+"price": "US$800",
+"cur": "USD",
+"amt": 800,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "预紧环形压电促动器",
+"en": "预紧环形压电促动器"
+},
+"model": "—",
+"price": "US$2,500",
+"cur": "USD",
+"amt": 2500,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "多层压电叠堆（高频，相控阵天线）",
+"en": "多层压电叠堆（高频，相控阵天线）"
+},
+"model": "—",
+"price": "US$1,500",
+"cur": "USD",
+"amt": 1500,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "低压压电片与多层叠堆",
+"en": "低压压电片与多层叠堆"
+},
+"model": "—",
+"price": "US$100",
+"cur": "USD",
+"amt": 100,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "柔性铰链压电纳米定位台",
+"en": "柔性铰链压电纳米定位台"
+},
+"model": "P11",
+"price": "US$3,500",
+"cur": "USD",
+"amt": 3500,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "低温无磁真空纳米定位台",
+"en": "低温无磁真空纳米定位台"
+},
+"model": "XD106.XYZ200K",
+"price": "US$6,000",
+"cur": "USD",
+"amt": 6000,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "压电物镜扫描器",
+"en": "压电物镜扫描器"
+},
+"model": "—",
+"price": "US$1,500",
+"cur": "USD",
+"amt": 1500,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "快刀伺服（精密车削）",
+"en": "快刀伺服（精密车削）"
+},
+"model": "—",
+"price": "US$9,500",
+"cur": "USD",
+"amt": 9500,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "六轴压电并联台",
+"en": "六轴压电并联台"
+},
+"model": "H60.XYZTR5S/K",
+"price": "US$35,000",
+"cur": "USD",
+"amt": 35000,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "压电电机伺服控制器与驱动器",
+"en": "压电电机伺服控制器与驱动器"
+},
+"model": "—",
+"price": "US$3,500",
+"cur": "USD",
+"amt": 3500,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "集成压电镜架促动器",
+"en": "集成压电镜架促动器"
+},
+"model": "M14",
+"price": "US$1,000",
+"cur": "USD",
+"amt": 1000,
+"type": "list",
+"s": "S81",
+"c": "low",
+"note": {
+"zh": "B2B 平台 FOB 挂牌价，起订 1 台；非成交价，可能为参考价",
+"en": "B2B FOB list price, MOQ 1; not a transaction price, may be indicative"
+},
+"pid": ""
+},
+{
+"mfr": "newport",
+"item": {
+"zh": "纳米定位压电叠堆促动器 0.1 mm 开环",
+"en": "Nanopositioning piezo stack actuator 0.1 mm 开环"
+},
+"model": "—",
+"price": "US$1,727",
+"cur": "USD",
+"amt": 1727,
+"type": "catalogue",
+"s": "S83",
+"c": "high",
+"note": {
+"zh": "美国官网目录价（不含税运），可作进口品牌价格锚点",
+"en": "US list price (ex tax/shipping); import price anchor"
+},
+"pid": ""
+},
+{
+"mfr": "newport",
+"item": {
+"zh": "纳米定位压电叠堆促动器 0.1 mm 应变片闭环",
+"en": "Nanopositioning piezo stack actuator 0.1 mm 应变片闭环"
+},
+"model": "—",
+"price": "US$3,558",
+"cur": "USD",
+"amt": 3558,
+"type": "catalogue",
+"s": "S83",
+"c": "high",
+"note": {
+"zh": "美国官网目录价（不含税运），可作进口品牌价格锚点",
+"en": "US list price (ex tax/shipping); import price anchor"
+},
+"pid": ""
+},
+{
+"mfr": "newport",
+"item": {
+"zh": "纳米定位压电叠堆促动器 0.05 mm 开环",
+"en": "Nanopositioning piezo stack actuator 0.05 mm 开环"
+},
+"model": "—",
+"price": "US$940",
+"cur": "USD",
+"amt": 940,
+"type": "catalogue",
+"s": "S83",
+"c": "high",
+"note": {
+"zh": "美国官网目录价（不含税运），可作进口品牌价格锚点",
+"en": "US list price (ex tax/shipping); import price anchor"
+},
+"pid": ""
+},
+{
+"mfr": "newport",
+"item": {
+"zh": "纳米定位压电叠堆促动器 0.05 mm 应变片闭环",
+"en": "Nanopositioning piezo stack actuator 0.05 mm 应变片闭环"
+},
+"model": "—",
+"price": "US$2,987",
+"cur": "USD",
+"amt": 2987,
+"type": "catalogue",
+"s": "S83",
+"c": "high",
+"note": {
+"zh": "美国官网目录价（不含税运），可作进口品牌价格锚点",
+"en": "US list price (ex tax/shipping); import price anchor"
+},
+"pid": ""
+},
+{
+"mfr": "newport",
+"item": {
+"zh": "纳米定位压电叠堆促动器 0.025 mm 开环",
+"en": "Nanopositioning piezo stack actuator 0.025 mm 开环"
+},
+"model": "—",
+"price": "US$815",
+"cur": "USD",
+"amt": 815,
+"type": "catalogue",
+"s": "S83",
+"c": "high",
+"note": {
+"zh": "美国官网目录价（不含税运），可作进口品牌价格锚点",
+"en": "US list price (ex tax/shipping); import price anchor"
+},
+"pid": ""
+},
+{
+"mfr": "newport",
+"item": {
+"zh": "纳米定位压电叠堆促动器 0.025 mm 应变片闭环",
+"en": "Nanopositioning piezo stack actuator 0.025 mm 应变片闭环"
+},
+"model": "—",
+"price": "US$2,311",
+"cur": "USD",
+"amt": 2311,
+"type": "catalogue",
+"s": "S83",
+"c": "high",
+"note": {
+"zh": "美国官网目录价（不含税运），可作进口品牌价格锚点",
+"en": "US list price (ex tax/shipping); import price anchor"
+},
+"pid": ""
+},
+{
+"mfr": "pi",
+"item": {
+"zh": "S-330.2SL 快速压电倾斜台",
+"en": "S-330.2SL fast tip/tilt"
+},
+"model": "S-330.2SL",
+"price": "需询价",
+"cur": "",
+"amt": null,
+"type": "none",
+"s": "S37",
+"c": "high",
+"note": {
+"zh": "PI 美国页面仅提供询价按钮",
+"en": "PI US page shows request-for-quote only"
+},
+"pid": "p-pi-s330"
+},
+{
+"mfr": "coremorrow",
+"item": {
+"zh": "国内平台（仪表网）全部产品",
+"en": "All products on ybzhan"
+},
+"model": "—",
+"price": "面议",
+"cur": "",
+"amt": null,
+"type": "none",
+"s": "S16",
+"c": "high",
+"note": {
+"zh": "国内 B2B 平台均标“面议”，国内价格需从招标中标公告获取",
+"en": "Domestic platforms show 'negotiable'; get CNY prices from tender awards"
+},
+"pid": ""
+}
+],
+"verify": {
+"S53": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S54": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S55": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S56": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S57": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S58": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S59": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S60": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S61": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S62": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S63": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S64": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S65": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S66": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S68": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S70": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S71": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S72": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S73": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S74": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S75": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S77": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S78": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S79": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S80": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S81": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S83": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S85": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S86": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S82": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S84": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S37": {
+"st": "ok",
+"zh": "2026-12-08 抓取原页面并逐项提取",
+"en": "Fetched and extracted 2026-12-08"
+},
+"S32": {
+"st": "ok",
+"zh": "复核一致（另补充 650 Hz@1 mrad）",
+"en": "Re-checked, matches (added 650 Hz @1 mrad)"
+},
+"S19": {
+"st": "ok",
+"zh": "复核一致；型号确认为 S38，并获得挂牌价",
+"en": "Re-checked; model confirmed S38, list price found"
+},
+"S35": {
+"st": "changed",
+"zh": "复核：电压应为 ±10 kV（最大 20,000 V），已更正",
+"en": "Re-checked: voltage is ±10 kV (20,000 V max); corrected"
+},
+"S29": {
+"st": "changed",
+"zh": "复核：页面已迁移至 ygbdt.com，当前内容为最大 180 μm / 4000 N；首版录入的电压、真空、居里温度、寿命在当前页找不到，已删除",
+"en": "Re-checked: page moved to ygbdt.com and now states 180 µm / 4000 N; first-release voltage, vacuum, Curie and lifetime values not found on current page and removed"
+},
+"S34": {
+"st": "dead",
+"zh": "复核：原页面 404，相关参数降为低可信度",
+"en": "Re-checked: page 404; specs downgraded to low"
+},
+"S38": {
+"st": "blocked",
+"zh": "复核：网站拦截自动访问；改用 photonics.com 核对（开环 44 mrad 一致，闭环 36 mrad 未能复核）",
+"en": "Re-check blocked; cross-checked via photonics.com (44 mrad OL confirmed, 36 mrad CL not)"
+},
+"S17": {
+"st": "js",
+"zh": "页面需浏览器加载脚本，自动工具无法读取；请点击链接在浏览器中查看",
+"en": "Page needs a browser to render; open the link to check"
+},
+"S18": {
+"st": "js",
+"zh": "页面需浏览器加载脚本，自动工具无法读取；请点击链接在浏览器中查看",
+"en": "Page needs a browser to render; open the link to check"
+},
+"S87": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S88": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S89": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S90": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S91": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S92": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S93": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S94": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S95": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S96": {
+"st": "ok",
+"zh": "2026-12-08 用浏览器打开官网，逐项读取型号详表",
+"en": "Opened in a browser 2026-12-08; model tables read field by field"
+},
+"S97": {
+"st": "ok",
+"zh": "2026-12-08 实测快照",
+"en": "Measured snapshot 2026-12-08"
+},
+"S98": {
+"st": "ok",
+"zh": "2026-12-08 实测快照",
+"en": "Measured snapshot 2026-12-08"
+},
+"S99": {
+"st": "ok",
+"zh": "实测快照；之后百度弹出人机验证，未继续",
+"en": "Measured snapshot; Baidu then showed a human check, so capture stopped"
+}
+},
+"seo": {
+"checked": "2026-12-08",
+"kw": [
+"快反镜",
+"压电快反镜",
+"快速反射镜",
+"压电偏转台",
+"压电陶瓷促动器",
+"压电控制器",
+"放大型压电促动器",
+"纳米定位台"
+],
+"sites": [
+{
+"id": "saidehang",
+"url": "https://saidehang.com/",
+"title": "压电陶瓷与精密定位系统定制研发 - 赛得航科技",
+"tlen": 23,
+"dlen": 75,
+"kw": false,
+"h1": "ok",
+"raw": 6528,
+"robots": "ok",
+"sitemap": "index·3",
+"canonical": true,
+"hreflang": 2,
+"ld": 1,
+"alt": 59,
+"imgs": 61,
+"viewport": true,
+"icp": "沪ICP备2026028282号",
+"cms": "WordPress + Yoast",
+"checks": {
+"title": true,
+"desc": true,
+"h1": true,
+"raw": true,
+"robots": true,
+"sitemap": true,
+"canonical": true,
+"alt": true,
+"mobile": true,
+"schema": true
+},
+"score": 10,
+"issues": [
+{
+"zh": "百度仍收录旧域名 cedrat-technologies.cn（已 301 到 saidehang.com），品牌词结果指向旧域名",
+"en": "Baidu still lists the old domain cedrat-technologies.cn (301 to saidehang.com) for the brand query"
+},
+{
+"zh": "8 个品类词的百度首页均无官网自然排名",
+"en": "No organic first-page Baidu ranking for any of the 8 category keywords"
+},
+{
+"zh": "未开百度爱采购店铺、无 B 站账号（已检索）",
+"en": "No Baidu Aicaigou store, no Bilibili account found"
+}
+]
+},
+{
+"id": "coremorrow",
+"url": "https://www.coremorrow.com/",
+"title": "芯明天官网（渲染后：首页 - 芯明天-压电纳米运动控制与传感系统）",
+"tlen": 5,
+"dlen": 0,
+"kw": false,
+"h1": "missing",
+"raw": 22,
+"robots": "ok",
+"sitemap": 2125,
+"canonical": false,
+"hreflang": 0,
+"ld": 0,
+"alt": 100,
+"imgs": 129,
+"viewport": true,
+"icp": "ICP备16009173号-1",
+"cms": "Vue 单页应用",
+"checks": {
+"title": false,
+"desc": false,
+"h1": false,
+"raw": false,
+"robots": true,
+"sitemap": true,
+"canonical": false,
+"alt": true,
+"mobile": true,
+"schema": false
+},
+"score": 4,
+"issues": [
+{
+"zh": "主站为单页应用：原始 HTML 仅 22 个字符，无描述、无 H1",
+"en": "Main site is a single-page app: raw HTML has 22 characters of text, no description, no H1"
+},
+{
+"zh": "用 2125 条网址的站点地图 + 内容站 coremorrow.cn + 爱采购/行业 B2B 平台弥补，排名仍最强",
+"en": "Compensates with a 2,125-URL sitemap, a content site coremorrow.cn and Aicaigou/B2B listings — still the strongest ranker"
+}
+]
+},
+{
+"id": "dhwisdom",
+"url": "https://www.dhwisdom.com/",
+"title": "巅慧科技——超精密定位的引领者！",
+"tlen": 16,
+"dlen": 109,
+"kw": true,
+"h1": "generic",
+"raw": 3453,
+"robots": "ok",
+"sitemap": 129,
+"canonical": false,
+"hreflang": 0,
+"ld": 0,
+"alt": 9,
+"imgs": 24,
+"viewport": true,
+"icp": "渝ICP备2021012223号-1",
+"cms": "",
+"checks": {
+"title": true,
+"desc": true,
+"h1": false,
+"raw": true,
+"robots": true,
+"sitemap": true,
+"canonical": false,
+"alt": false,
+"mobile": true,
+"schema": false
+},
+"score": 6,
+"issues": [
+{
+"zh": "H1 为“推荐信息”“新闻与活动”等栏目名",
+"en": "H1 tags are section labels (“推荐信息”, “新闻与活动”)"
+},
+{
+"zh": "关键词标签覆盖 快反镜/压电快反镜/快速反射镜；在百度“精选笔记”中出现",
+"en": "Keyword tag targets 快反镜 / 压电快反镜 / 快速反射镜; appears in Baidu “精选笔记”"
+}
+]
+},
+{
+"id": "yinguan",
+"url": "https://www.ygbdt.com/",
+"title": "上海隐冠半导体—超高精度运动平台与压电致动器 | 半导体设备国产替代 - 上海隐冠半导体技术股份有限公司",
+"tlen": 52,
+"dlen": 133,
+"kw": true,
+"h1": "empty",
+"raw": 3330,
+"robots": "no",
+"sitemap": "no",
+"canonical": false,
+"hreflang": 0,
+"ld": 0,
+"alt": 8,
+"imgs": 84,
+"viewport": true,
+"icp": "沪ICP备19035819号",
+"cms": "BESN.NET",
+"checks": {
+"title": false,
+"desc": true,
+"h1": false,
+"raw": true,
+"robots": false,
+"sitemap": false,
+"canonical": false,
+"alt": false,
+"mobile": true,
+"schema": false
+},
+"score": 3,
+"issues": [
+{
+"zh": "无 robots.txt、无 sitemap.xml",
+"en": "No robots.txt, no sitemap.xml"
+},
+{
+"zh": "标题 55 字，超出百度显示长度；H1 为空",
+"en": "55-character title (truncated by Baidu); empty H1"
+},
+{
+"zh": "84 张图片中仅 8 张有 alt",
+"en": "Only 8 of 84 images have alt text"
+}
+]
+},
+{
+"id": "ruikongxin",
+"url": "https://www.raycon-tech.cn/",
+"title": "快反镜_摆镜_电调镜_光电雷达_激光反无设备-瑞控信",
+"tlen": 26,
+"dlen": 184,
+"kw": true,
+"h1": "missing",
+"raw": 17813,
+"robots": "ok",
+"sitemap": 230,
+"canonical": false,
+"hreflang": 0,
+"ld": 0,
+"alt": 5,
+"imgs": 146,
+"viewport": false,
+"icp": "皖ICP备2026034652号-1",
+"cms": "",
+"checks": {
+"title": true,
+"desc": false,
+"h1": false,
+"raw": true,
+"robots": true,
+"sitemap": true,
+"canonical": false,
+"alt": false,
+"mobile": false,
+"schema": false
+},
+"score": 4,
+"issues": [
+{
+"zh": "标题以“快反镜”开头，关键词意图最明确",
+"en": "Title starts with 快反镜 — the clearest keyword targeting"
+},
+{
+"zh": "无移动端 viewport 标签；146 张图片仅 5 张有 alt",
+"en": "No mobile viewport tag; only 5 of 146 images have alt text"
+}
+]
+},
+{
+"id": "sanying",
+"url": "https://www.symc-tec.com/",
+"title": "三英精控（天津）仪器设备有限公司_高精度运动控制平台,偏摆镜,快反镜,压电平台,…",
+"tlen": 41,
+"dlen": 157,
+"kw": true,
+"h1": "empty",
+"raw": 4107,
+"robots": "ok",
+"sitemap": 396,
+"canonical": false,
+"hreflang": 0,
+"ld": 0,
+"alt": 59,
+"imgs": 59,
+"viewport": true,
+"icp": "津ICP备19010059号",
+"cms": "",
+"checks": {
+"title": false,
+"desc": true,
+"h1": false,
+"raw": true,
+"robots": true,
+"sitemap": true,
+"canonical": false,
+"alt": true,
+"mobile": true,
+"schema": false
+},
+"score": 6,
+"issues": [
+{
+"zh": "标题 66 字堆砌关键词",
+"en": "66-character keyword-stuffed title"
+},
+{
+"zh": "B 站官方号 673 粉丝 / 26 个视频",
+"en": "Official Bilibili: 673 followers / 26 videos"
+}
+]
+},
+{
+"id": "maikai",
+"url": "https://www.mexpert.cn/",
+"title": "麦锴科技",
+"tlen": 4,
+"dlen": 17,
+"kw": true,
+"h1": "placeholder",
+"raw": 2449,
+"robots": "ok",
+"sitemap": 38,
+"canonical": false,
+"hreflang": 0,
+"ld": 0,
+"alt": 38,
+"imgs": 70,
+"viewport": true,
+"icp": "沪ICP备2023032201号-1",
+"cms": "",
+"checks": {
+"title": false,
+"desc": false,
+"h1": false,
+"raw": true,
+"robots": true,
+"sitemap": true,
+"canonical": false,
+"alt": false,
+"mobile": true,
+"schema": false
+},
+"score": 4,
+"issues": [
+{
+"zh": "H1 是模板占位文字“默认为title标签的值，后台可管理”",
+"en": "H1 is template placeholder text"
+},
+{
+"zh": "标题只有 4 个字的公司名，无品类词",
+"en": "Title is the 4-character company name only"
+}
+]
+},
+{
+"id": "dimi",
+"url": "https://www.dm-pzt.cn/",
+"title": "黑龙江迪米电陶科技有限公司",
+"tlen": 13,
+"dlen": 86,
+"kw": true,
+"h1": "placeholder",
+"raw": 2584,
+"robots": "no",
+"sitemap": "no",
+"canonical": true,
+"hreflang": 0,
+"ld": 0,
+"alt": 16,
+"imgs": 40,
+"viewport": true,
+"icp": "黑ICP备2025034663号-1",
+"cms": "",
+"checks": {
+"title": true,
+"desc": true,
+"h1": false,
+"raw": true,
+"robots": false,
+"sitemap": false,
+"canonical": true,
+"alt": false,
+"mobile": true,
+"schema": false
+},
+"score": 5,
+"issues": [
+{
+"zh": "H1 是模板占位文字“请输入网站标题”",
+"en": "H1 is template placeholder text “请输入网站标题”"
+},
+{
+"zh": "无 robots.txt、无 sitemap.xml",
+"en": "No robots.txt, no sitemap.xml"
+}
+]
+},
+{
+"id": "natsu",
+"url": "https://www.nano-stage.com/",
+"title": "北京纳兹精密科技有限公司",
+"tlen": 12,
+"dlen": 946,
+"kw": false,
+"h1": "ok",
+"raw": 2757,
+"robots": "no",
+"sitemap": "no",
+"canonical": false,
+"hreflang": 0,
+"ld": 0,
+"alt": 0,
+"imgs": 16,
+"viewport": true,
+"icp": "京ICP备18034248号-1",
+"cms": "",
+"checks": {
+"title": true,
+"desc": false,
+"h1": true,
+"raw": true,
+"robots": false,
+"sitemap": false,
+"canonical": false,
+"alt": false,
+"mobile": true,
+"schema": false
+},
+"score": 4,
+"issues": [
+{
+"zh": "页面描述被植入博彩/彩票垃圾词（946 字），疑似网站被入侵",
+"en": "Meta description contains injected lottery/gambling spam (946 characters) — site likely compromised"
+},
+{
+"zh": "无 robots.txt、sitemap；图片均无 alt",
+"en": "No robots.txt or sitemap; no image alt text"
+}
+]
+},
+{
+"id": "xunlai",
+"url": "https://fastscan.cn/",
+"title": "北京迅来光电技术有限公司",
+"tlen": 12,
+"dlen": 236,
+"kw": true,
+"h1": "missing",
+"raw": 38,
+"robots": "ok",
+"sitemap": 48,
+"canonical": false,
+"hreflang": 0,
+"ld": 0,
+"alt": 1,
+"imgs": 25,
+"viewport": true,
+"icp": "京ICP备16021730号-1",
+"cms": "",
+"checks": {
+"title": true,
+"desc": false,
+"h1": false,
+"raw": false,
+"robots": true,
+"sitemap": true,
+"canonical": false,
+"alt": false,
+"mobile": true,
+"schema": false
+},
+"score": 4,
+"issues": [
+{
+"zh": "原始 HTML 几乎无文本（依赖脚本渲染）",
+"en": "Raw HTML has almost no text (script-rendered)"
+},
+{
+"zh": "在“快反镜”“快速反射镜”上投放百度广告，并入驻爱采购",
+"en": "Runs Baidu ads on 快反镜 and 快速反射镜, and lists on Aicaigou"
+}
+]
+},
+{
+"id": "aigtek",
+"url": "https://www.aigtek.com/",
+"title": "西安安泰电子|高压放大器|功率放大器|电压放大器|高精度电流源|超声功率放大器",
+"tlen": 39,
+"dlen": 101,
+"kw": true,
+"h1": "empty",
+"raw": 5041,
+"robots": "ok",
+"sitemap": 1084,
+"canonical": false,
+"hreflang": 0,
+"ld": 0,
+"alt": 103,
+"imgs": 111,
+"viewport": true,
+"icp": "陕ICP备17001386号-2",
+"cms": "",
+"checks": {
+"title": true,
+"desc": true,
+"h1": false,
+"raw": true,
+"robots": true,
+"sitemap": true,
+"canonical": false,
+"alt": true,
+"mobile": true,
+"schema": false
+},
+"score": 7,
+"issues": [
+{
+"zh": "社媒最强：B 站 23,767 粉丝 / 587 个视频；天猫、京东旗舰店",
+"en": "Strongest social: Bilibili 23,767 followers / 587 videos; Tmall and JD stores"
+},
+{
+"zh": "1084 条网址的站点地图",
+"en": "1,084-URL sitemap"
+}
+]
+},
+{
+"id": "pi",
+"url": "https://www.pi-china.cn/zh_cn/",
+"title": "PI普爱纳米 - 精密运动和定位的解决方案",
+"tlen": 21,
+"dlen": 0,
+"kw": false,
+"h1": "ok",
+"raw": 3126,
+"robots": "ok",
+"sitemap": "robots",
+"canonical": true,
+"hreflang": 29,
+"ld": 1,
+"alt": 5,
+"imgs": 16,
+"viewport": true,
+"icp": "沪ICP备05020239号",
+"cms": "TYPO3",
+"checks": {
+"title": true,
+"desc": false,
+"h1": true,
+"raw": true,
+"robots": true,
+"sitemap": true,
+"canonical": true,
+"alt": false,
+"mobile": true,
+"schema": true
+},
+"score": 8,
+"issues": [
+{
+"zh": "无页面描述；多语言 hreflang 完整（29 个）",
+"en": "No meta description; full hreflang set (29)"
+},
+{
+"zh": "B 站官方号 665 粉丝 / 86 个视频",
+"en": "Official Bilibili: 665 followers / 86 videos"
+}
+]
+}
+],
+"serp": {
+"coremorrow": {
+"快反镜": "b",
+"压电快反镜": "obn",
+"压电偏转台": "obm",
+"压电陶瓷促动器": "obm",
+"压电控制器": "ob",
+"放大型压电促动器": "obn",
+"纳米定位台": "obn"
+},
+"dhwisdom": {
+"快反镜": "nb",
+"压电快反镜": "bn",
+"快速反射镜": "b"
+},
+"ruikongxin": {
+"快反镜": "b",
+"快速反射镜": "b"
+},
+"xunlai": {
+"快反镜": "ab",
+"快速反射镜": "a"
+},
+"sanying": {
+"快反镜": "b",
+"压电快反镜": "b"
+},
+"natsu": {
+"快反镜": "b"
+},
+"maikai": {
+"压电快反镜": "n"
+},
+"aigtek": {
+"压电陶瓷促动器": "b"
+},
+"pi": {
+"压电陶瓷促动器": "o"
+},
+"saidehang": {
+"压电快反镜": "m"
+}
+},
+"social": [
+{
+"id": "aigtek",
+"ch": "bilibili",
+"acct": "Aigtek西安安泰电子",
+"u": "https://space.bilibili.com/1316736225",
+"fans": 23767,
+"videos": 587
+},
+{
+"id": "coremorrow",
+"ch": "bilibili",
+"acct": "芯明天压电纳米运动",
+"u": "https://space.bilibili.com/1523289335",
+"fans": 1297,
+"videos": 198
+},
+{
+"id": "coremorrow",
+"ch": "bilibili",
+"acct": "芯明天COREMORROW（第二账号）",
+"u": "https://space.bilibili.com/544654784",
+"fans": 214,
+"videos": 25
+},
+{
+"id": "sanying",
+"ch": "bilibili",
+"acct": "三英精控",
+"u": "https://space.bilibili.com/3493128742897982",
+"fans": 673,
+"videos": 26
+},
+{
+"id": "pi",
+"ch": "bilibili",
+"acct": "PI普爱纳米位移技术",
+"u": "https://space.bilibili.com/3546379599219191",
+"fans": 665,
+"videos": 86
+},
+{
+"id": "dhwisdom",
+"ch": "bilibili",
+"acct": "巅慧科技",
+"u": "https://space.bilibili.com/3494354029120381",
+"fans": 56,
+"videos": 13
+},
+{
+"id": "maikai",
+"ch": "bilibili",
+"acct": "Mexpert-麦锴科技",
+"u": "https://space.bilibili.com/3546583157181283",
+"fans": 47,
+"videos": 2
+}
+],
+"noAcct": {
+"zh": "未找到官方 B 站账号：赛得航（仅见无视频、无法确认的“Cedrat”同名账号）、瑞控信、隐冠、迅来、迪米、纳兹",
+"en": "No official Bilibili account found: Saidehang (only unconfirmed “Cedrat” namesakes with 0 videos), Raycon, YiNGUAN, Xunlai, Dimi, Natsu"
+},
+"method": {
+"zh": "2026-12-08 在你电脑的浏览器中（未登录百度）逐站读取首页源代码与渲染结果；百度检索为单次快照，结果随地区、设备与个性化而变；品牌出现按结果文本中的公司名匹配；B 站数据来自公开用户搜索接口。未使用付费 SEO 工具，因此不含流量、外链数等估算。",
+"en": "Measured 2026-12-08 in a browser on your computer (not logged in to Baidu): each homepage's source and rendered page; Baidu results are a single snapshot (vary by location, device and personalisation); brand presence matched by company name in result text; Bilibili figures from the public user search. No paid SEO tool, so no traffic or backlink estimates."
+}
+},
+"ai": {
+"checked": "2026-12-08",
+"engines": [
+{
+"id": "baidu",
+"zh": "百度 AI 回答",
+"en": "Baidu AI answer",
+"u": "https://www.baidu.com/s?wd="
+},
+{
+"id": "doubao",
+"zh": "豆包",
+"en": "Doubao",
+"u": "https://www.doubao.com/chat/"
+},
+{
+"id": "deepseek",
+"zh": "DeepSeek",
+"en": "DeepSeek",
+"u": "https://chat.deepseek.com/"
+},
+{
+"id": "kimi",
+"zh": "Kimi",
+"en": "Kimi",
+"u": "https://www.kimi.com/"
+},
+{
+"id": "yuanbao",
+"zh": "腾讯元宝",
+"en": "Tencent Yuanbao",
+"u": "https://yuanbao.tencent.com/"
+},
+{
+"id": "other",
+"zh": "其他（通义、文小言…）",
+"en": "Other (Qwen, ERNIE…)",
+"u": ""
+}
+],
+"prompts": [
+{
+"id": "p1",
+"q": "压电快反镜哪家好",
+"k": "best"
+},
+{
+"id": "p2",
+"q": "国产快反镜厂家有哪些",
+"k": "best"
+},
+{
+"id": "p3",
+"q": "卫星激光通信快反镜供应商",
+"k": "app"
+},
+{
+"id": "p4",
+"q": "宇航级快反镜",
+"k": "app"
+},
+{
+"id": "p5",
+"q": "放大型压电促动器哪家好",
+"k": "best"
+},
+{
+"id": "p6",
+"q": "压电陶瓷驱动器品牌推荐",
+"k": "best"
+},
+{
+"id": "p7",
+"q": "压电控制器厂家推荐",
+"k": "best"
+},
+{
+"id": "p8",
+"q": "同步辐射用压电促动器 真空 无磁 怎么选",
+"k": "app"
+},
+{
+"id": "p9",
+"q": "芯明天和PI哪个好",
+"k": "cmp"
+},
+{
+"id": "p10",
+"q": "赛得航和芯明天对比",
+"k": "cmp"
+},
+{
+"id": "p11",
+"q": "赛得航科技怎么样",
+"k": "brand"
+},
+{
+"id": "p12",
+"q": "Cedrat Technologies 压电快反镜",
+"k": "brand"
+}
+],
+"results": [
+{
+"pid": "p1",
+"q": "压电快反镜哪家好",
+"eng": "baidu",
+"at": "2026-12-08",
+"order": [
+"coremorrow",
+"dhwisdom",
+"sanying",
+"pi",
+"*北京精科智创"
+],
+"self": false,
+"src": [
+"百度百科"
+],
+"sum": {
+"zh": "推荐“航天级找芯明天、激光通信看巅慧、小型化选三英、国外首选 PI”；芯明天的理由直接引用其公开的 1000 g 振动试验与加速寿命数据，并提到“夸父一号”“风云三号”“吉林一号”。未提赛得航 / Cedrat。",
+"en": "Recommends CoreMorrow for space, DH Wisdom for laser comms, Sanying for compact, PI for imports; CoreMorrow's case quotes its published 1000 g and accelerated-life data and named satellites. Saidehang / Cedrat not mentioned."
+}
+},
+{
+"pid": "p2",
+"q": "国产快反镜厂家有哪些",
+"eng": "baidu",
+"at": "2026-12-08",
+"order": [
+"ruikongxin",
+"*西安粼粼光电",
+"*长春萨米特光电",
+"coremorrow",
+"dhwisdom",
+"*上海铂米瑞光电"
+],
+"self": false,
+"src": [
+"百度百科",
+"百度百科"
+],
+"sum": {
+"zh": "列出 6 家：瑞控信（称宇航级快反镜用于天问二号）、西安粼粼、长春萨米特（称 2026 年 7 月被金橙子收购 55%）、芯明天、巅慧、铂米瑞。其中 3 家不在本库。",
+"en": "Lists 6 makers: Raycon (claims space FSM on Tianwen-2), Xi'an Linlin, Changchun Summit (claims 55% acquired by Jinchengzi, Jul 2026), CoreMorrow, DH Wisdom, Bomirui. Three are not in this database."
+}
+},
+{
+"pid": "",
+"q": "压电快反镜",
+"eng": "baidu",
+"at": "2026-12-08",
+"order": [
+"coremorrow",
+"dhwisdom",
+"maikai"
+],
+"self": false,
+"src": [],
+"sum": {
+"zh": "关键词页顶部的 AI 讲解（“怎么把电变成镜面转角”）提到芯明天、巅慧、麦锴。",
+"en": "AI explainer at the top of the keyword page mentions CoreMorrow, DH Wisdom, Maikai."
+}
+},
+{
+"pid": "",
+"q": "快反镜",
+"eng": "baidu",
+"at": "2026-12-08",
+"order": [],
+"self": false,
+"src": [],
+"sum": {
+"zh": "AI 讲解只讲原理，未提任何厂商。",
+"en": "AI explainer covers the principle only; no makers named."
+}
+},
+{
+"pid": "",
+"q": "快速反射镜",
+"eng": "baidu",
+"at": "2026-12-08",
+"order": [],
+"self": false,
+"src": [],
+"sum": {
+"zh": "AI 讲解只讲原理，未提任何厂商。",
+"en": "Principle only; no makers named."
+}
+},
+{
+"pid": "",
+"q": "压电偏转台",
+"eng": "baidu",
+"at": "2026-12-08",
+"order": [],
+"self": false,
+"src": [],
+"sum": {
+"zh": "AI 生成定义，未提厂商。",
+"en": "AI definition; no makers named."
+}
+}
+],
+"leads": [
+{
+"zh": "西安粼粼光电科技 — 快反镜，压电与音圈两种驱动（AI 回答所述，未核实）",
+"en": "Xi'an Linlin Photoelectric — FSMs, piezo and voice-coil (per AI answer, unverified)"
+},
+{
+"zh": "长春萨米特光电科技 — 快反镜；AI 称 2026 年 7 月被金橙子收购 55%（未核实）",
+"en": "Changchun Summit Photoelectric — FSMs; AI says 55% acquired by Jinchengzi in Jul 2026 (unverified)"
+},
+{
+"zh": "北京精科智创 — 大口径、真空快反镜（未核实）",
+"en": "Beijing Jingke Zhichuang — large-aperture, vacuum FSMs (unverified)"
+},
+{
+"zh": "上海铂米瑞光电 — 音圈快反镜专利（百度资讯 2026-12）",
+"en": "Shanghai Bomirui Photoelectric — voice-coil FSM patent (Baidu news, Dec 2026)"
+}
+],
+"self": {
+"zh": "赛得航（CEDRAT TECHNOLOGIES）：DTT 快反镜工作温度 -50~+65 °C（DTT15XS）；PHARAO（2003，CNES）与 ATLID（EarthCARE）在轨；APA® 放大型促动器（如 APA400MML 368 μm / 201 N，APA120ML 129 μm / 1400 N），寿命 >10¹⁰ 次；上海本地团队。",
+"en": "Saidehang (CEDRAT TECHNOLOGIES): DTT FSMs −50…+65 °C (DTT15XS); PHARAO (2003, CNES) and ATLID (EarthCARE) flight heritage; APA® amplified actuators (e.g. APA400MML 368 µm/201 N, APA120ML 129 µm/1400 N), >10¹⁰ cycles; Shanghai team."
+}
+}
+}
