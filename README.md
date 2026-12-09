@@ -1,6 +1,6 @@
 # 赛得航竞争情报 · Saidehang Competitive Intelligence
 
-Bilingual (中文 / English) competitor-intelligence site for 赛得航科技（上海）有限公司 / CEDRAT TECHNOLOGIES (Shanghai): piezo fast steering mirrors, amplified and pre-stressed actuators, controllers and precision motion systems.
+Trilingual (中文 / English / Français) competitor-intelligence site for 赛得航科技（上海）有限公司 / CEDRAT TECHNOLOGIES (Shanghai): piezo fast steering mirrors, amplified and pre-stressed actuators, controllers and precision motion systems.
 
 ## What's inside
 
@@ -8,6 +8,7 @@ Bilingual (中文 / English) competitor-intelligence site for 赛得航科技（
 |---|---|
 | `index.html` | The whole app (single page, no build step) |
 | `seed.json` | All data: competitors, products and specs, prices, sources, verification log, battlecards, SEO / social audit, AI-answer snapshots |
+| `fr.json` | French translations, keyed by the English text (interface and data). Text without an entry falls back to English. |
 
 Every spec carries a source id, a check date and a confidence level. Missing data is shown as “未公开 / Not publicly available”.
 
@@ -28,7 +29,7 @@ Outside the Claude artifact viewer the page is read-only: shared edits, flags, r
 
 ## Updating data
 
-Edit `seed.json`. Add a source to `sources`, reference it by id in each spec value (`{"v": "...", "s": "S12", "c": "high", "chk": "2026-12-08"}`), and add a line to `changelog`.
+Edit `seed.json`. When you add or change English text, add its French version to `fr.json` (key = exact English text). Add a source to `sources`, reference it by id in each spec value (`{"v": "...", "s": "S12", "c": "high", "chk": "2026-12-08"}`), and add a line to `changelog`.
 
 ## Data notes
 
