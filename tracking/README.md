@@ -4,18 +4,22 @@ The **Tracking** tab of the site (`#tracking`) reads `data/tracking/history.json
 Each ISO week has a folder `data/tracking/raw/<YYYY-Www>/`; `node tracking/build.mjs` turns it into
 `data/tracking/snapshots/<week>.json` and rebuilds `history.json`.
 
-| When (every Monday) | Who | What | Raw file |
+| When | Who | What | Raw file |
 |---|---|---|---|
-| 01:17 UTC | GitHub Actions (`.github/workflows/tracking.yml`, free) | database quality | `dbq.json` |
+| Every Monday 01:17 UTC | GitHub Actions (`.github/workflows/tracking.yml`, free) | database quality | `dbq.json` |
 | | | competitor-site watch (new model codes, new PDFs) and dead-link check | `watch.json` (+ `data/tracking/watch-state.json`) |
 | | | international AI models via GitHub Models (no web search) | `intl.json` |
-| 09:37 Paris | Claude scheduled task, built-in browser on Alex's computer | Baidu mobile results, 9 keywords + 3 brand queries | `serp-mobile.json` |
+| **5th of each month**, 09:37 Paris | Claude scheduled task, built-in browser on Alex's computer | Baidu mobile results, 9 keywords + 3 brand queries | `serp-mobile.json` |
 | | | Baidu desktop results, only if www.baidu.com shows no captcha | `serp-pc.json` |
 | | | Baidu AI search (文心助手) answers to the 12 questions in `seed.json` → `ai.prompts` | `ai-wenxin.json` |
-| First Monday of the month | same Claude task | Doubao, DeepSeek, Kimi, Yuanbao (only where already logged in) | `ai-<engine>.json` |
+| same monthly run | same Claude task | Doubao, DeepSeek, Kimi, Yuanbao (only where already logged in) | `ai-<engine>.json` |
 | | | monthly review + verified database updates | `data/tracking/reviews/<YYYY-MM>.json`, `seed.json` |
 
-## Weekly browser run (Claude)
+## Monthly browser run (Claude)
+
+The Claude run is **monthly** (5th of each month) to save usage; the GitHub part stays weekly and free.
+Every Claude run does steps 1–6 **and** the monthly steps 7–10, whatever the weekday.
+
 
 Rules: never solve a captcha, never sign in or type a password, never click anything that submits, buys or
 sends. If a page is blocked, record `blocked` and move on. Every number stays traceable to the page it came from.
@@ -39,7 +43,7 @@ sends. If a page is blocked, record `blocked` and move on. Every number stays tr
    as `ai-wenxin.json`.
 6. `node tracking/build.mjs`, then commit `data/` and push to `main` (pull --rebase first).
 
-## Monthly (first Monday of the month)
+## Monthly steps (every Claude run)
 
 7. Other AI engines: for each of `https://www.doubao.com/chat/`, `https://chat.deepseek.com/`, `https://www.kimi.com/`,
    `https://yuanbao.tencent.com/` — if the page shows a login wall, note it and skip. Otherwise ask the 12 questions
