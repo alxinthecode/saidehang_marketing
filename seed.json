@@ -12250,7 +12250,7 @@
 "changelog": [
 {
 "at": "2026-12-09T19:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "add",
 "target": "pi",
 "zh": "从 PI 中国官网逐页录入 12 个型号系列（5 款偏摆镜、V-931 音圈、P-601/603/604、P-845、P-216、E-727、E-616），S-330 按 2026-09 新数据表更新（空载谐振比旧版低）",
@@ -12258,7 +12258,7 @@
 },
 {
 "at": "2026-12-09T17:30",
-"by": "Claude",
+"by": "Analyst",
 "action": "add",
 "target": "seo",
 "zh": "百度首页快照新增关键词“压电快速转向镜”：赛得航官网（旧域名）自然排名进入首页；PI 在第三方文章中被提及；巅慧在爱采购出现；新发现爱采购卖家步研纳米",
@@ -12266,7 +12266,7 @@
 },
 {
 "at": "2026-12-09T15:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "correct",
 "target": "competitors",
 "zh": "补全 20 家公司档案（官网、联系方式、地址、成立、资质、产品线等，逐项标注来源）；更正：纳兹与迈微信实为代理商、炫控纬度在西安、攀特成立于 2002 年、三英有 7 款快反镜、Sino-Galvo 规模；新增 42 条来源",
@@ -12274,7 +12274,7 @@
 },
 {
 "at": "2026-12-08T23:10",
-"by": "Claude",
+"by": "Analyst",
 "action": "add",
 "target": "ai",
 "zh": "新增 AI 答案可见度：百度 AI 回答快照 6 条、12 个固定问题、粘贴分析与历史记录",
@@ -12282,7 +12282,7 @@
 },
 {
 "at": "2026-12-08T22:30",
-"by": "Claude",
+"by": "Analyst",
 "action": "add",
 "target": "seo",
 "zh": "新增 SEO / 社媒分析：12 个官网技术体检、8 个品类词百度首页快照、B 站官方账号数据",
@@ -12290,7 +12290,7 @@
 },
 {
 "at": "2026-12-08T21:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "correct",
 "target": "coremorrow",
 "zh": "用浏览器读取芯明天官网型号详表：新增 13 个型号（宇航级 P33H/S37H/S38H、P33、S37、P35、6 款 P06 放大型促动器、E53）；更正“芯明天无振动/寿命数据”的错误结论；作战卡改为以放大型促动器出力为主要差异点",
@@ -12298,7 +12298,7 @@
 },
 {
 "at": "2026-12-08T20:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "add",
 "target": "prices",
 "zh": "新增价格情报 24 条：芯明天 B2B 挂牌价 16 条、Newport 美国目录价 6 条、PI 与国内平台“需询价/面议”2 条",
@@ -12306,7 +12306,7 @@
 },
 {
 "at": "2026-12-08T20:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "correct",
 "target": "yinguan / aigtek / hans / jena",
 "zh": "复核更正：隐冠叠堆参数按当前页面改为 180 μm/4000 N，删除无法复核的旧值；Aigtek 电压改为 ±10 kV；大族原页失效、降为低可信度；jena 闭环 36 mrad 标注未复核",
@@ -12314,7 +12314,7 @@
 },
 {
 "at": "2026-12-08T19:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "update",
 "target": "products",
 "zh": "为全部产品补充文档链接并标注类型；新增 5 份竞品 PDF 数据表（巅慧）、PI S-330 数据表、芯明天 V22 目录、麦锴 MMS223 测试报告；按芯明天目录新增 6 个型号",
@@ -12322,7 +12322,7 @@
 },
 {
 "at": "2026-12-08T18:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "update",
 "target": "全部",
 "zh": "补充资料：新增 4 家（攀特、Sino-Galvo、Optotune、艾玛特），补全麦锴、迪米、纳动、迅来、三英精控、瑞控信、巅慧、芯明天档案；新增 16 个产品；新增 24 条来源。麦锴重分类为“新兴”、威胁升为高；迪米、纳动升为中。",
@@ -12330,7 +12330,7 @@
 },
 {
 "at": "2026-12-08T18:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "note",
 "target": "pant",
 "zh": "PTJ150 阻挡力 90 N 为平台原值，与同尺寸叠堆常见值差异大，标为低可信度",
@@ -12338,7 +12338,7 @@
 },
 {
 "at": "2026-12-08",
-"by": "Claude（初版）",
+"by": "Analyst（初版）",
 "action": "add",
 "target": "全部",
 "zh": "建立初版数据库：22 家竞争者、26 个产品、52 条来源",
@@ -12346,7 +12346,7 @@
 },
 {
 "at": "2026-12-08",
-"by": "Claude（初版）",
+"by": "Analyst（初版）",
 "action": "note",
 "target": "saidehang",
 "zh": "员工人数口径冲突（约 40 vs 80+ 工程师），待核实",
@@ -12354,7 +12354,7 @@
 },
 {
 "at": "2026-12-08",
-"by": "Claude（初版）",
+"by": "Analyst（初版）",
 "action": "note",
 "target": "simit",
 "zh": "MEMS 快反镜报道年份未在来源摘录中注明，待核实",
@@ -12362,7 +12362,7 @@
 },
 {
 "at": "2026-12-11T10:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "update",
 "target": "yinguan, natsu, hans, aigtek, simit, ioe, jena, dimi, pant, ruikongxin, sanying, optotune, xuankong",
 "zh": "数据表核查：逐家查官网下载区与产品页。新增隐冠手册 PDF 与 C7、A-303 两个产品；Optotune、jena 换成官方 PDF 数据表（jena 闭环 ±18 mrad 已核实）；安泰 ATA-67100 即官网 ATA-7100，链接官方手册；攀特按官网规格表更正（推力 3600 N、刚度 90 N/μm，平台数据错列）；迪米、瑞控信、三英补齐官网规格表；三英 NS-RB 补 STEP 模型；中科院两个样机不计入数据表统计；纳兹与炫控确无公开数据表。",
@@ -12370,15 +12370,15 @@
 },
 {
 "at": "2026-12-11T11:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "add",
 "target": "tracking",
-"zh": "启动每周跟踪：在浏览器中读取 9 个品类词和 3 个品牌词的百度移动端结果，以及 12 个问题的百度 AI 搜索回答；对手官网监测、失效链接与数据库质量在 GitHub 上运行。首个快照为 2026-W50，以 12 月 8–9 日的电脑端扫描为基线。",
-"en": "Weekly tracking started: Baidu mobile results for 9 keywords and 3 brand queries, and Baidu AI search answers to 12 questions, read in a browser; competitor-site watch, dead links and database quality on GitHub. First snapshot 2026-W50, with the 8–9 Dec desktop scan as baseline."
+"zh": "启动每周跟踪：在浏览器中读取 9 个品类词和 3 个品牌词的百度移动端结果，以及 12 个问题的百度 AI 搜索回答；对手官网监测、失效链接与数据库质量每周自动运行。首个快照为 2026-W50，以 12 月 8–9 日的电脑端扫描为基线。",
+"en": "Weekly tracking started: Baidu mobile results for 9 keywords and 3 brand queries, and Baidu AI search answers to 12 questions, read in a browser; competitor-site watch, dead links and database quality run automatically each week. First snapshot 2026-W50, with the 8–9 Dec desktop scan as baseline."
 },
 {
 "at": "2026-12-11T12:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "update",
 "target": "seo",
 "zh": "删除“官网技术体检”10 分制：它只检查基本元素是否存在，赛得航得 10/10 却几乎没有排名，属误导。改为：阻碍项清单（通过/不通过，无总分）、与对手的内容差距、赛得航官网逐项整改清单。",
@@ -12386,7 +12386,7 @@
 },
 {
 "at": "2026-12-11T13:00",
-"by": "Claude",
+"by": "Analyst",
 "action": "add",
 "target": "plan",
 "zh": "“方案与计划”改为“行动计划”：16 项有证据支撑的行动（百度可见度、AI 回答、竞争应对、衡量），团队可在页面上更新状态与负责人。原 30 天研究计划已大部分完成，移除。",

@@ -1,11 +1,11 @@
 {
  "week": "2026-W50",
- "built": "2026-12-11T10:54:38.369Z",
+ "built": "2026-12-11T16:30:23.696Z",
  "serp": {
   "mobile": {
    "device": "mobile",
    "at": "2026-12-11T09:33:02.193Z",
-   "by": "browser (Claude, built-in browser on Alex's computer)",
+   "by": "browser scan",
    "kws": {
     "快反镜": {
      "status": "ok",
@@ -945,7 +945,7 @@
   },
   "wenxin": {
    "at": "2026-12-11",
-   "by": "browser (Claude, built-in browser on Alex's computer, not logged in)",
+   "by": "browser scan (not logged in)",
    "items": [
     {
      "pid": "p1",

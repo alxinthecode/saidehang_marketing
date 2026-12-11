@@ -94,7 +94,7 @@ if (want('intl')) {
       } catch (e) { items.push({ model, pid: p.id, q: p.q, err: String(e).slice(0, 80) }); }
       await new Promise(r => setTimeout(r, Number(process.env.INTL_DELAY ?? 4000)));
     }
-    fs.writeFileSync(path.join(OUT, 'intl.json'), JSON.stringify({ at: date, note: 'GitHub Models, no web search', items }, null, 1));
+    fs.writeFileSync(path.join(OUT, 'intl.json'), JSON.stringify({ at: date, note: 'free model service, no web search', items }, null, 1));
     console.log(`intl: ${items.filter(i => !i.err).length}/${items.length} answers`);
   }
 }

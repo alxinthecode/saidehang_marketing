@@ -31,7 +31,7 @@ sends. If a page is blocked, record `blocked` and move on. Every number stays tr
 3. **Baidu mobile:** open `https://m.baidu.com/`. Run the output of `node tracking/browser-js.mjs serp` with the
    JavaScript tool (it starts the scan and returns at once). Every 30 s evaluate `window.__serp`
    until it is not null (a hidden browser pane is slow: allow up to 8 minutes). Save the JSON as
-   `serp-mobile.json`, adding `"by":"browser (Claude scheduled run)"`.
+   `serp-mobile.json`, adding `"by":"browser scan"`.
 4. **Baidu desktop:** open `https://www.baidu.com/s?wd=%E5%BF%AB%E5%8F%8D%E9%95%9C`. If the title or URL shows a
    captcha (安全验证), skip desktop this week. Otherwise open `https://www.baidu.com/`, run the same script and save
    `serp-pc.json`.
@@ -39,7 +39,7 @@ sends. If a page is blocked, record `blocked` and move on. Every number stays tr
    script once: `localStorage.setItem('__ans', <output of node tracking/browser-js.mjs answer>)`.
    Then for each prompt in `seed.json` → `ai.prompts`: navigate to `https://chat.baidu.com/search?word=<q>`,
    wait 20 s, run `new Function('return '+localStorage.getItem('__ans'))()`. If `chars` is 0, wait 10 s and run it
-   once more. Save `{eng:"wenxin", at:<date>, by:"browser (Claude scheduled run)", items:[{pid,q,...result}]}`
+   once more. Save `{eng:"wenxin", at:<date>, by:"browser scan", items:[{pid,q,...result}]}`
    as `ai-wenxin.json`.
 6. `node tracking/build.mjs`, then commit `data/` and push to `main` (pull --rebase first).
 
@@ -54,6 +54,6 @@ sends. If a page is blocked, record `blocked` and move on. Every number stays tr
    competitors, and 3 concrete actions. Facts only from the snapshots and official pages.
 9. Competitor watch alerts of the month: open each official page, and only when a new model, spec or PDF is confirmed
    on the maker's own site, update `seed.json` with a new source (`S###`, official URL, access date) and a
-   `changelog` entry (zh + en). Add French for any new English text to `fr.json`.
+   `changelog` entry (zh + en) with `"by": "Analyst"`. Keep tool names out of anything shown on the site. Add French for any new English text to `fr.json`.
 10. Rebuild, commit, push. Then republish the Claude artifact https://claude.ai/artifact/U9ny9eTLNafR7QdNmun5bt
     (read it first) with `index.html`, `seed.json`, `fr.json` and `data/tracking/history.json`.
