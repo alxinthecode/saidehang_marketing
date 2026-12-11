@@ -1,0 +1,103 @@
+{
+ "eng": "baidu",
+ "at": "2026-12-08",
+ "by": "manual",
+ "items": [
+  {
+   "pid": "p1",
+   "q": "压电快反镜哪家好",
+   "order": [
+    "coremorrow",
+    "dhwisdom",
+    "sanying",
+    "pi"
+   ],
+   "others": [
+    "北京精科智创"
+   ],
+   "self": false,
+   "srcSelf": null,
+   "srcWho": [],
+   "nSrc": 1,
+   "x": "推荐“航天级找芯明天、激光通信看巅慧、小型化选三英、国外首选 PI”；芯明天的理由直接引用其公开的 1000 g 振动试验与加速寿命数据，并提到“夸父一号”“风云三号”“吉林一号”。未提赛得航 / Cedrat。"
+  },
+  {
+   "pid": "p2",
+   "q": "国产快反镜厂家有哪些",
+   "order": [
+    "ruikongxin",
+    "coremorrow",
+    "dhwisdom"
+   ],
+   "others": [
+    "西安粼粼光电",
+    "长春萨米特光电",
+    "上海铂米瑞光电"
+   ],
+   "self": false,
+   "srcSelf": null,
+   "srcWho": [],
+   "nSrc": 2,
+   "x": "列出 6 家：瑞控信（称宇航级快反镜用于天问二号）、西安粼粼、长春萨米特（称 2026 年 7 月被金橙子收购 55%）、芯明天、巅慧、铂米瑞。其中 3 家不在本库。"
+  },
+  {
+   "pid": "",
+   "q": "压电快反镜",
+   "order": [
+    "coremorrow",
+    "dhwisdom",
+    "maikai"
+   ],
+   "others": [],
+   "self": false,
+   "srcSelf": null,
+   "srcWho": [],
+   "nSrc": 0,
+   "x": "关键词页顶部的 AI 讲解（“怎么把电变成镜面转角”）提到芯明天、巅慧、麦锴。"
+  },
+  {
+   "pid": "",
+   "q": "快反镜",
+   "order": [],
+   "others": [],
+   "self": false,
+   "srcSelf": null,
+   "srcWho": [],
+   "nSrc": 0,
+   "x": "AI 讲解只讲原理，未提任何厂商。"
+  },
+  {
+   "pid": "",
+   "q": "快速反射镜",
+   "order": [],
+   "others": [],
+   "self": false,
+   "srcSelf": null,
+   "srcWho": [],
+   "nSrc": 0,
+   "x": "AI 讲解只讲原理，未提任何厂商。"
+  },
+  {
+   "pid": "",
+   "q": "压电偏转台",
+   "order": [],
+   "others": [],
+   "self": false,
+   "srcSelf": null,
+   "srcWho": [],
+   "nSrc": 0,
+   "x": "AI 生成定义，未提厂商。"
+  },
+  {
+   "pid": "",
+   "q": "压电快速转向镜",
+   "order": [],
+   "others": [],
+   "self": false,
+   "srcSelf": null,
+   "srcWho": [],
+   "nSrc": 0,
+   "x": "AI 讲解（“总结全网 8 篇结果”）只讲结构、性能与应用，未点名厂商。"
+  }
+ ]
+}

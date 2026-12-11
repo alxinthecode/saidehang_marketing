@@ -12367,6 +12367,14 @@
 "target": "yinguan, natsu, hans, aigtek, simit, ioe, jena, dimi, pant, ruikongxin, sanying, optotune, xuankong",
 "zh": "数据表核查：逐家查官网下载区与产品页。新增隐冠手册 PDF 与 C7、A-303 两个产品；Optotune、jena 换成官方 PDF 数据表（jena 闭环 ±18 mrad 已核实）；安泰 ATA-67100 即官网 ATA-7100，链接官方手册；攀特按官网规格表更正（推力 3600 N、刚度 90 N/μm，平台数据错列）；迪米、瑞控信、三英补齐官网规格表；三英 NS-RB 补 STEP 模型；中科院两个样机不计入数据表统计；纳兹与炫控确无公开数据表。",
 "en": "Datasheet audit: checked each maker's download area and product pages. Added YiNGUAN handbook PDFs plus C7 and A-303 products; Optotune and jena now link official PDF datasheets (jena ±18 mrad closed loop verified); Aigtek ATA-67100 is ATA-7100 on the official site, manual linked; PANT corrected from its official table (3600 N blocking force, 90 N/µm — the listing had shifted columns); Dimi, Ruikongxin and Sanying now link official spec tables; Sanying NS-RB STEP models added; the two CAS prototypes are excluded from the count; Natsu and Xuankong genuinely publish no datasheet."
+},
+{
+"at": "2026-12-11T11:00",
+"by": "Claude",
+"action": "add",
+"target": "tracking",
+"zh": "启动每周跟踪：在浏览器中读取 9 个品类词和 3 个品牌词的百度移动端结果，以及 12 个问题的百度 AI 搜索回答；对手官网监测、失效链接与数据库质量在 GitHub 上运行。首个快照为 2026-W50，以 12 月 8–9 日的电脑端扫描为基线。",
+"en": "Weekly tracking started: Baidu mobile results for 9 keywords and 3 brand queries, and Baidu AI search answers to 12 questions, read in a browser; competitor-site watch, dead links and database quality on GitHub. First snapshot 2026-W50, with the 8–9 Dec desktop scan as baseline."
 }
 ],
 "prices": [
@@ -14144,6 +14152,12 @@
 "zh": "百度 AI 回答",
 "en": "Baidu AI answer",
 "u": "https://www.baidu.com/s?wd="
+},
+{
+"id": "wenxin",
+"zh": "百度文心助手（AI 搜索）",
+"en": "Baidu Wenxin assistant (AI search)",
+"u": "https://chat.baidu.com/search?word="
 },
 {
 "id": "doubao",

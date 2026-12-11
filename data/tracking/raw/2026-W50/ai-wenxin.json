@@ -1,0 +1,236 @@
+{
+ "eng": "wenxin",
+ "at": "2026-12-11",
+ "by": "browser (Claude, built-in browser on Alex's computer, not logged in)",
+ "url": "https://chat.baidu.com/search?word=",
+ "items": [
+  {
+   "pid": "p1",
+   "q": "压电快反镜哪家好",
+   "order": [
+    "pi",
+    "coremorrow",
+    "dhwisdom",
+    "maikai",
+    "jena",
+    "saidehang",
+    "nadong"
+   ],
+   "self": true,
+   "srcSelf": true,
+   "srcWho": [
+    "maikai",
+    "coremorrow",
+    "dhwisdom",
+    "jena",
+    "saidehang",
+    "yinguan"
+   ],
+   "nSrc": 24,
+   "x": "没有绝对“最好”的一家，选型取决于精度、口径和预算：高端超高精度选德国 PI，国产替代与星载应用选芯明天，大口径强激光选巅慧。按需求选型结论 超高精度、预算充足：选 Physik Instrumente（PI），高端市场份额超 50%。国产化、星载/宇航级：选芯明天……"
+  },
+  {
+   "pid": "p2",
+   "q": "国产快反镜厂家有哪些",
+   "order": [
+    "ruikongxin",
+    "dhwisdom",
+    "coremorrow",
+    "xunlai",
+    "sanying",
+    "natsu",
+    "xuankong",
+    "maikai",
+    "dimi",
+    "maiwei",
+    "pi"
+   ],
+   "self": false,
+   "srcSelf": false,
+   "srcWho": [
+    "xunlai",
+    "maikai",
+    "ruikongxin",
+    "coremorrow"
+   ],
+   "nSrc": 24,
+   "x": "国内快反镜（快速反射镜/FSM）已形成较完整的国产供应链，主要厂家集中在安徽瑞控信、重庆巅慧、哈尔滨芯明天、北京迅来光电、上海铂米瑞、三英精控等，覆盖压电驱动与音圈电机两大技术路线……"
+  },
+  {
+   "pid": "p3",
+   "q": "卫星激光通信快反镜供应商",
+   "order": [
+    "maikai",
+    "coremorrow",
+    "ruikongxin",
+    "sanying",
+    "dhwisdom"
+   ],
+   "self": false,
+   "srcSelf": false,
+   "srcWho": [
+    "maikai",
+    "ruikongxin",
+    "coremorrow",
+    "simit",
+    "xunlai"
+   ],
+   "nSrc": 27,
+   "x": "国内卫星激光通信快反镜（FSM）供应商已形成国产替代梯队，主流可查的有 5 家，其中麦锴科技、芯明天已有在轨飞行实绩。麦锴科技：MEMS 快反镜，32 颗已随星在轨运行近两月……"
+  },
+  {
+   "pid": "p4",
+   "q": "宇航级快反镜",
+   "order": [
+    "coremorrow",
+    "ruikongxin",
+    "simit"
+   ],
+   "self": false,
+   "srcSelf": false,
+   "srcWho": [
+    "maikai",
+    "simit",
+    "coremorrow"
+   ],
+   "nSrc": 33,
+   "x": "宇航级快反镜是能承受发射振动、空间辐照、真空温差并长期在轨工作的快速反射镜（FSM）……核心指标门槛：指向精度 μrad 量级……抗力学：通过 1000g 冲击、正弦与随机振动试验……"
+  },
+  {
+   "pid": "p5",
+   "q": "放大型压电促动器哪家好",
+   "order": [
+    "pi",
+    "coremorrow"
+   ],
+   "self": false,
+   "srcSelf": false,
+   "srcWho": [
+    "coremorrow",
+    "pi"
+   ],
+   "nSrc": 29,
+   "x": "放大型压电促动器没有“唯一最好”的厂家，选型主要看精度、行程、负载和预算：追求极致精度选德国 PI，科研光学通用选 Thorlabs，国产替代与定制选芯明天、步研纳米……"
+  },
+  {
+   "pid": "p6",
+   "q": "压电陶瓷驱动器品牌推荐",
+   "order": [
+    "pi",
+    "aigtek",
+    "jena",
+    "coremorrow",
+    "sanying",
+    "pant"
+   ],
+   "self": false,
+   "srcSelf": false,
+   "srcWho": [
+    "coremorrow",
+    "yinguan",
+    "pi"
+   ],
+   "nSrc": 30,
+   "x": "压电陶瓷驱动器没有“唯一最优品牌”，按精度、批量、国产替代三条路线选：极致精度选德国 PI，批量器件选 TDK/村田，国产替代与专用驱动首选西安安泰电子……"
+  },
+  {
+   "pid": "p7",
+   "q": "压电控制器厂家推荐",
+   "order": [
+    "coremorrow",
+    "pi",
+    "aigtek",
+    "sanying",
+    "jena",
+    "newport"
+   ],
+   "self": false,
+   "srcSelf": false,
+   "srcWho": [
+    "coremorrow"
+   ],
+   "nSrc": 28,
+   "x": "压电控制器选型先看应用场景再定厂家：纳米定位/光学精密场景优先国产芯明天、步研，进口高端选 PI、Thorlabs；工业点胶、超声振动类可选德瓷、安泰……"
+  },
+  {
+   "pid": "p8",
+   "q": "同步辐射用压电促动器 真空 无磁 怎么选",
+   "order": [
+    "pi",
+    "jena",
+    "coremorrow"
+   ],
+   "self": false,
+   "srcSelf": false,
+   "srcWho": [
+    "pi",
+    "coremorrow",
+    "nadong",
+    "jena"
+   ],
+   "nSrc": 65,
+   "x": "同步辐射光束线选压电促动器，核心是“真空出气、无磁残余、辐射耐受、行程与刚度”四项同时达标……"
+  },
+  {
+   "pid": "p9",
+   "q": "芯明天和PI哪个好",
+   "order": [
+    "coremorrow",
+    "pi"
+   ],
+   "self": false,
+   "srcSelf": false,
+   "srcWho": [
+    "coremorrow",
+    "pi",
+    "newport"
+   ],
+   "nSrc": 34,
+   "x": "选芯明天还是PI，取决于你的应用精度等级和预算：常规科研、激光通信、航空航天等场景，芯明天性价比高、交付快；1nm级半导体量产检测等极限场景，PI仍是首选……"
+  },
+  {
+   "pid": "p10",
+   "q": "赛得航和芯明天对比",
+   "order": [
+    "saidehang",
+    "coremorrow"
+   ],
+   "self": true,
+   "srcSelf": true,
+   "srcWho": [
+    "saidehang",
+    "coremorrow"
+   ],
+   "nSrc": 29,
+   "x": "赛得航与芯明天不是同一量级的对手：赛得航是2025年11月才成立的法国Cedrat Technologies在华子公司，注册资本350万元；芯明天是2007年成立、国家级专精特新重点“小巨人”……"
+  },
+  {
+   "pid": "p11",
+   "q": "赛得航科技怎么样",
+   "order": [
+    "saidehang"
+   ],
+   "self": true,
+   "srcSelf": true,
+   "srcWho": [
+    "saidehang"
+   ],
+   "nSrc": 27,
+   "x": "赛得航科技（上海）有限公司是法国 Cedrat Technologies 2025 年 11 月在上海设立的子公司，成立时间短、规模小，公开评价几乎为零，目前只能从背景和业务定位判断，谈不上成熟口碑……"
+  },
+  {
+   "pid": "p12",
+   "q": "Cedrat Technologies 压电快反镜",
+   "order": [
+    "saidehang"
+   ],
+   "self": true,
+   "srcSelf": true,
+   "srcWho": [
+    "saidehang"
+   ],
+   "nSrc": 34,
+   "x": "Cedrat Technologies（CTEC）的压电快反镜（P-FSM）是法国厂商面向航天、光电市场的高带宽光束指向器件，核心卖点是微弧度级分辨率＋千赫兹级带宽，代表型号 P-FSM150S 通光孔径约 15 mm、角行程 ±18 mrad……"
+  }
+ ]
+}

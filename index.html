@@ -181,7 +181,7 @@ const CO=()=>lang==='zh'?'：':(lang==='fr'?' : ':': ');
 const LE=a=>lang==='zh'?a[0]:E(a[1]);
 const FRW=w=>lang==='fr'?w.map(([h,it])=>[E(h),it.map(E)]):w;
 const T={
- dash:['首页概览','Dashboard'],comp:['竞争对手数据库','Competitors'],prod:['产品与参数对比','Products & specs'],map:['市场定位地图','Market map'],gap:['机会与差距分析','Gaps & opportunities'],seo:['SEO 与社媒','SEO & social'],bc:['销售作战卡','Battlecards'],src:['资料来源与证据库','Sources & evidence'],admin:['数据更新后台','Admin'],plan:['方案与计划','Plan & template'],
+ dash:['首页概览','Dashboard'],comp:['竞争对手数据库','Competitors'],prod:['产品与参数对比','Products & specs'],map:['市场定位地图','Market map'],gap:['机会与差距分析','Gaps & opportunities'],seo:['SEO 与社媒','SEO & social'],trk:['趋势跟踪','Tracking'],bc:['销售作战卡','Battlecards'],src:['资料来源与证据库','Sources & evidence'],admin:['数据更新后台','Admin'],plan:['方案与计划','Plan & template'],
  na:['未公开','Not publicly available'],role:['角色','Role'],
  r_admin:['管理员','Admin'],r_analyst:['分析师','Analyst'],r_sales:['销售','Sales'],r_viewer:['只读','Viewer'],
  c_self:['赛得航','Saidehang'],c_direct:['直接竞争','Direct'],c_indirect:['间接竞争','Indirect'],c_aspirational:['标杆型','Aspirational'],c_emerging:['新兴/自研','Emerging / in-house'],c_channel:['渠道型','Channel'],
@@ -208,7 +208,7 @@ const CLASSCOL={self:'var(--green)',direct:'var(--coral)',indirect:'var(--blue)'
 const SECT=['semi','laser','optics','sci','space','defense','med','research'];
 const CATS=['fsm','act','ctrl','sys'];
 const RANK={viewer:0,sales:1,analyst:2,admin:3};
-const VIEWS=[['dashboard','dash',0],['competitors','comp',0],['products','prod',0],['map','map',0],['gaps','gap',0],['seo','seo',0],['battlecards','bc',1],['sources','src',0],['admin','admin',2],['plan','plan',0]];
+const VIEWS=[['dashboard','dash',0],['competitors','comp',0],['products','prod',0],['map','map',0],['gaps','gap',0],['seo','seo',0],['tracking','trk',0],['battlecards','bc',1],['sources','src',0],['admin','admin',2],['plan','plan',0]];
 
 let SEED=null,overlay={},flags=[],dbLog=[],roles={},members=[],me={id:null,owner:false,edit:false},realRole='viewer',preview='',db=null,user=null,downloads=null,dbState='idle',names={};
 const role=()=>preview||realRole;
@@ -244,7 +244,7 @@ function route(){
   $('#tabs').innerHTML=VIEWS.map(([id,k,min])=>`<a href="#${id}" ${id===view?'aria-current="page"':''} class="${RANK[role()]<min?'locked':''}">${esc(t(k))}</a>`).join('');
   const m=$('#main');const min=VIEWS.find(x=>x[0]===view)[2];
   if(RANK[role()]<min){m.innerHTML=lockView(min);return}
-  const f={dashboard:vDash,competitors:vComp,products:vProd,map:vMap,gaps:vGap,seo:vSeo,battlecards:vBC,sources:vSrc,admin:vAdmin,plan:vPlan}[view];
+  const f={dashboard:vDash,competitors:vComp,products:vProd,map:vMap,gaps:vGap,seo:vSeo,tracking:vTrack,battlecards:vBC,sources:vSrc,admin:vAdmin,plan:vPlan}[view];
   m.innerHTML=v==='c'&&arg?vProfile(arg):f(arg);
   afterRender(view,arg);
 }
@@ -575,6 +575,70 @@ function vSeo(){
   <section><h2>${en?E('Method and limits'):'方法与局限'}</h2><p class="note">${esc(L(S.method))}</p></section>`;
 }
 
+/* ---------- tracking (weekly snapshots, see tracking/README.md) ---------- */
+let TRK=null,trkState='idle',trkWeek='';
+function loadTrk(){if(trkState!=='idle')return;trkState='loading';
+  fetch('data/tracking/history.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{TRK=j;trkState='ok';if(/^#tracking/.test(location.hash))soft()}).catch(()=>{trkState='err';if(/^#tracking/.test(location.hash))soft()})}
+const GENERIC=p=>!/赛得航|Cedrat/i.test(p.q);
+function trkKpi(w,dev){const s=w&&w.serp&&w.serp[dev];if(!s)return null;const kws=TRK.kw;const c=id=>kws.filter(k=>s.kws[k]&&s.kws[k].status==='ok');
+  const ok=c();const code=(id,k)=>((s.kws[k]||{}).codes||{})[id]||'';
+  return {n:ok.length,own:ok.filter(k=>code('saidehang',k).includes('o')).length,any:ok.filter(k=>code('saidehang',k)).length,cm:ok.filter(k=>code('coremorrow',k)).length,blocked:kws.filter(k=>s.kws[k]&&s.kws[k].status!=='ok').length}}
+function trkAi(w,eng){const a=w&&w.ai&&w.ai[eng];if(!a)return null;const gen=a.items.filter(i=>GENERIC(i));return {n:gen.length,self:gen.filter(i=>i.self).length,src:gen.filter(i=>i.srcSelf).length,all:a.items.length}}
+function lineChart(series,weeks,max){const W=640,H=200,L=34,R=10,T=12,B=26,n=weeks.length;
+  const x=i=>n<2?L+(W-L-R)/2:L+i*(W-L-R)/(n-1),y=v=>T+(H-T-B)*(1-v/max);
+  const grid=[0,max/2,max].map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="var(--mute)">${+v.toFixed(1)}</text>`).join('');
+  const xl=weeks.map((w,i)=>(n<=8||i%Math.ceil(n/8)===0||i===n-1)?`<text x="${x(i)}" y="${H-8}" text-anchor="middle" font-size="11" fill="var(--mute)">${esc(w.slice(5))}</text>`:'').join('');
+  const lines=series.map(s=>{const pts=s.v.map((v,i)=>v==null?null:[x(i),y(v)]);const segs=[];let cur=[];pts.forEach(p=>{if(p)cur.push(p);else if(cur.length){segs.push(cur);cur=[]}});if(cur.length)segs.push(cur);
+    return segs.map(sg=>`<polyline fill="none" stroke="${s.c}" stroke-width="2.2" ${s.dash?'stroke-dasharray="5 4"':''} points="${sg.map(p=>p.join(',')).join(' ')}"/>`).join('')+pts.map(p=>p?`<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="${s.c}"/>`:'').join('')}).join('');
+  return `<div class="scroll"><svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:${W}px;height:auto" role="img" aria-label="${esc(series.map(s=>s.n).join(', '))}">${grid}${xl}${lines}</svg></div><div class="note" style="display:flex;flex-wrap:wrap;gap:4px 14px">${series.map(s=>`<span><svg width="22" height="8"><line x1="0" x2="22" y1="4" y2="4" stroke="${s.c}" stroke-width="2.2" ${s.dash?'stroke-dasharray="5 4"':''}/></svg> ${esc(s.n)}</span>`).join('')}</div>`}
+function vTrack(arg){
+  const en=lang!=='zh';
+  if(!TRK){loadTrk();return `<h1>${esc(t('trk'))}</h1><p class="lede">${trkState==='err'?(en?E('The tracking history could not be loaded here. It is published with the GitHub Pages version of this site.'):'此处无法读取跟踪历史；GitHub Pages 版本的网站会随数据一起发布。'):(en?E('Loading tracking history…'):'正在读取跟踪历史…')}</p>`}
+  const weeks=TRK.weeks.map(w=>w.week);const W=TRK.weeks.find(w=>w.week===(trkWeek||arg))||TRK.weeks[TRK.weeks.length-1];
+  const kpM=trkKpi(W,'mobile'),kpP=trkKpi(W,'pc'),ai=trkAi(W,'wenxin'),dq=W.dbq||[...TRK.weeks].reverse().find(w=>w.dbq)?.dbq;
+  const nk=TRK.kw.length;
+  const k=(v,lab)=>`<div class="kpi"><b>${v}</b><span>${esc(lab)}</span></div>`;
+  const ser=[
+   {n:en?E('Saidehang — keywords with any presence (mobile)'):'赛得航——出现的品类词（移动端）',c:'var(--ok)',v:TRK.weeks.map(w=>trkKpi(w,'mobile')?.any??null)},
+   {n:en?E('Saidehang — own site on page 1 (mobile)'):'赛得航——官网进入首页（移动端）',c:'var(--ok)',dash:1,v:TRK.weeks.map(w=>trkKpi(w,'mobile')?.own??null)},
+   {n:en?E('Saidehang — keywords with any presence (desktop)'):'赛得航——出现的品类词（电脑端）',c:'var(--amber)',v:TRK.weeks.map(w=>trkKpi(w,'pc')?.any??null)},
+   {n:en?E('CoreMorrow — keywords with any presence (mobile)'):'芯明天——出现的品类词（移动端）',c:'var(--coral)',v:TRK.weeks.map(w=>trkKpi(w,'mobile')?.cm??null)}];
+  const aiSer=[{n:en?E('Baidu AI search: generic questions naming Saidehang'):'百度 AI 搜索：提到赛得航的通用问题',c:'var(--ok)',v:TRK.weeks.map(w=>trkAi(w,'wenxin')?.self??null)},
+   {n:en?E('…citing a source that names Saidehang'):'……引用的资料中提到赛得航',c:'var(--blue)',dash:1,v:TRK.weeks.map(w=>trkAi(w,'wenxin')?.src??null)}];
+  const s=W.serp.mobile||W.serp.pc;const sp=W.serp.pc;
+  const cell=v=>v?[...v].map(ch=>`<span class="tag" style="background:color-mix(in srgb,${SURF[ch][2]} 22%,transparent);margin:1px">${esc(en?E(SURF[ch][1]):SURF[ch][0])}</span>`).join(''):'<span class="na">—</span>';
+  const kwRows=[...TRK.kw,...TRK.brandKw].map(kw=>{const r=s&&s.kws[kw];if(!r)return '';
+    const rivals=r.status==='ok'?Object.entries(r.codes||{}).filter(([id])=>id!=='saidehang').sort((a,b)=>b[1].length-a[1].length).slice(0,5).map(([id,c])=>`${esc(sn(compById(id))||id)} <span class="note">${esc(c)}</span>`).join(' · '):'';
+    const aiw=r.ai&&r.ai.w&&r.ai.w.length?r.ai.w.map(aiChip).join(''):(r.status==='ok'?'<span class="na">—</span>':'');
+    return `<tr><td data-l="${en?E('Keyword'):'关键词'}"><span>${esc(kw)}${TRK.brandKw.includes(kw)?` <span class="note">${en?E('brand'):'品牌词'}</span>`:''}</span></td><td data-l="${en?E('Saidehang (mobile)'):'赛得航（移动端）'}"><span>${r.status==='ok'?cell((r.codes||{}).saidehang)+(r.ownRank?` <span class="note">#${r.ownRank}</span>`:''):`<span class="na">${esc(r.status)}</span>`}</span></td>${sp?`<td data-l="${en?E('Saidehang (desktop)'):'赛得航（电脑端）'}"><span>${sp.kws[kw]?cell((sp.kws[kw].codes||{}).saidehang):'<span class="na">·</span>'}</span></td>`:''}<td data-l="${en?E('Baidu AI summary names'):'百度 AI 摘要提到'}"><span>${aiw}</span></td><td data-l="${en?E('Rivals present'):'在场的对手'}"><span>${rivals||'<span class="na">—</span>'}</span></td></tr>`}).join('');
+  const aw=W.ai.wenxin||W.ai.baidu;const engId=W.ai.wenxin?'wenxin':'baidu';
+  const aiRows=aw?aw.items.map(i=>`<tr><td data-l="${en?E('Question'):'问题'}"><span>${esc(i.q)}</span></td><td data-l="${en?E('Names Saidehang'):'提到赛得航'}"><span>${i.self?`<b style="color:var(--ok)">✓</b> <span class="note">#${(i.order||[]).indexOf('saidehang')+1}</span>`:'<span class="na">✗</span>'}</span></td><td data-l="${en?E('Companies named, in order'):'按顺序提到的公司'}"><span>${(i.order||[]).map(aiChip).join('')||'<span class="na">—</span>'}</span></td><td data-l="${en?E('Sources name Saidehang'):'来源提到赛得航'}"><span>${i.srcSelf==null?'<span class="na">·</span>':i.srcSelf?'✓':'<span class="na">✗</span>'} <span class="note">${i.nSrc?esc(String(i.nSrc)):''}</span></span></td></tr>`).join(''):'';
+  const wt=W.watch||[...TRK.weeks].reverse().find(w=>w.watch)?.watch;
+  const intl=W.intl;const intlBy={};if(intl)for(const i of intl.items||[]){if(i.err)continue;const m=intlBy[i.model]=intlBy[i.model]||{n:0,self:0};m.n++;if(i.self)m.self++}
+  const rv=[...(TRK.reviews||[])].reverse();
+  return `<h1>${esc(t('trk'))}</h1>
+  <p class="lede">${en?E('Weekly snapshots of where Saidehang shows up on Baidu and in AI answers, compared with rivals, plus the state of this database. Each week is saved, so changes after new content or channel work show up as a trend.'):'每周快照：赛得航在百度搜索和 AI 回答中出现在哪里、与对手相比如何，以及本数据库的完整度。每周都会保存，因此新内容或渠道动作带来的变化会以趋势呈现。'}</p>
+  <div class="filters"><label>${en?E('Week'):'周次'} <select id="trkWeek">${weeks.map(w=>`<option ${w===W.week?'selected':''}>${esc(w)}</option>`).join('')}</select></label> <span class="note">${en?E`Latest data: ${esc(W.date||'—')}`:`最新数据：${esc(W.date||'—')}`}</span> ${can('sales')?`<button class="btn" id="trkXlsx">${esc(t('xlsx'))}</button>`:''}</div>
+  <div class="kpis">${kpM?k(`${kpM.any}/${nk}`,en?E('Saidehang present (mobile Baidu)'):'赛得航出现（百度移动端）'):''}${kpM?k(`${kpM.own}/${nk}`,en?E('Own site on page 1 (mobile)'):'官网进首页（移动端）'):''}${kpP?k(`${kpP.any}/${nk}`,en?E('Saidehang present (desktop)'):'赛得航出现（电脑端）'):''}${kpM?k(`${kpM.cm}/${nk}`,en?E('CoreMorrow present (mobile)'):'芯明天出现（移动端）'):''}${ai?k(`${ai.self}/${ai.n}`,en?E('Generic AI questions naming Saidehang'):'提到赛得航的通用 AI 问题'):''}${dq?k(`${dq.datasheet.pdf+dq.datasheet.specOnly}/${dq.datasheet.of}`,en?E('Products with datasheet or spec table'):'有数据表或参数表的产品'):''}</div>
+  <section class="grid2 even" style="margin-top:12px"><div><h2>${en?E('Baidu page 1: category keywords'):'百度首页：品类词'}</h2>${lineChart(ser,weeks,nk)}</div><div><h2>${en?E('Baidu AI search answers'):'百度 AI 搜索回答'}</h2>${lineChart(aiSer,weeks,Math.max(ai?ai.n:9,1))}<p class="note">${en?E('Generic questions only (the ones that do not name Saidehang or Cedrat). AI answers vary from run to run, so read the trend, not one week.'):'仅统计通用问题（问题本身不含赛得航或 Cedrat）。AI 回答每次都会变化，应看趋势而非单周。'}</p></div></section>
+  <section><h2>${en?E`Keywords — week ${esc(W.week)}`:`关键词——${esc(W.week)}`}</h2><div class="scroll"><table class="stack"><thead><tr><th>${en?E('Keyword'):'关键词'}</th><th>${en?E('Saidehang (mobile)'):'赛得航（移动端）'}</th>${sp?`<th>${en?E('Saidehang (desktop)'):'赛得航（电脑端）'}</th>`:''}<th>${en?E('Baidu AI summary names'):'百度 AI 摘要提到'}</th><th>${en?E('Rivals present'):'在场的对手'}</th></tr></thead><tbody>${kwRows}</tbody></table></div>
+   <p class="note">${Object.keys(SURF).map(c=>`${cell(c)} ${esc(en?E(SURF[c][1]):SURF[c][0])}`).join(' ')} · ${en?E('Mobile = m.baidu.com, read in a browser that is not logged in. Desktop rows exist only for weeks where www.baidu.com did not show a captcha.'):'移动端 = m.baidu.com，在未登录的浏览器中读取。只有 www.baidu.com 未出现验证码的周次才有电脑端数据。'}</p></section>
+  ${aw?`<section><h2>${esc(aiEng(engId))} — ${esc(W.week)}</h2><div class="scroll"><table class="stack"><thead><tr><th>${en?E('Question'):'问题'}</th><th>${en?E('Names Saidehang'):'提到赛得航'}</th><th>${en?E('Companies named, in order'):'按顺序提到的公司'}</th><th>${en?E('Sources name Saidehang'):'来源提到赛得航'}</th></tr></thead><tbody>${aiRows}</tbody></table></div></section>`:''}
+  ${intl?`<section><h2>${en?E('International AI models (no web search)'):'国际 AI 模型（不联网）'}</h2><p class="note">${en?E('What the model itself has learned, asked through the free GitHub Models service.'):'模型自身掌握的知识，通过免费的 GitHub Models 提问。'}</p><ul>${Object.entries(intlBy).map(([m,v])=>`<li>${esc(m)}: ${v.self}/${v.n}</li>`).join('')}</ul></section>`:''}
+  <section><h2>${en?E('Competitor watch'):'对手动态监测'}</h2>${wt?`<p class="note">${en?E`${wt.pagesRead} of ${wt.pagesWatched} official pages read · ${wt.links.checked} document links checked · ${wt.links.dead.length} dead · ${wt.links.unreachable} unreachable from GitHub`:`读取官方页面 ${wt.pagesRead}/${wt.pagesWatched} · 检查文档链接 ${wt.links.checked} · 失效 ${wt.links.dead.length} · 从 GitHub 无法访问 ${wt.links.unreachable}`}</p>${wt.first?`<p class="note">${en?E('First run: this week only records the pages; changes are reported from next week.'):'首次运行：本周只记录页面，下周起报告变化。'}</p>`:''}${(wt.alerts||[]).length?`<div class="scroll"><table class="stack"><thead><tr><th>${en?E('Company'):'公司'}</th><th>${en?E('Change'):'变化'}</th><th>${en?E('Details'):'详情'}</th></tr></thead><tbody>${wt.alerts.map(a=>`<tr><td><span>${esc(sn(compById(a.id))||a.id)}</span></td><td><span>${esc({'codes+':en?E('New model codes on page'):'页面出现新型号','codes-':en?E('Model codes removed'):'页面型号消失','pdf+':en?E('New PDF linked'):'新增 PDF'}[a.kind]||a.kind)}</span></td><td><span><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.items.slice(0,8).join(', '))}</a></span></td></tr>`).join('')}</tbody></table></div>`:`<p class="note">${en?E('No changes detected.'):'未发现变化。'}</p>`}${wt.links.dead.length?`<p class="note">${en?E('Dead links:'):'失效链接：'} ${wt.links.dead.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\//,'').slice(0,60))}</a>`).join(' · ')}</p>`:''}`:`<p class="note">${en?E('Starts with the first automatic run on GitHub (Mondays).'):'将从 GitHub 上的第一次自动运行（每周一）开始。'}</p>`}</section>
+  ${dq?`<section><h2>${en?E('Database quality'):'数据库质量'}</h2><div class="kpis">${k(dq.competitors,en?E('Competitors'):'竞争对手')}${k(dq.products,en?E('Products'):'产品')}${k(dq.specFields,en?E('Spec values'):'参数值')}${k(Math.round(dq.sourcedShare*100)+'%',en?E('Spec values with a source'):'有来源的参数')}${k(dq.sources,en?E('Sources'):'来源')}${k(Math.round(dq.profileFill*100)+'%',en?E('Profile fields filled'):'档案字段完整度')}</div></section>`:''}
+  <section><h2>${en?E('Monthly reviews'):'月度回顾'}</h2>${rv.length?rv.map(r=>`<div class="panel tint" style="margin-bottom:10px"><h3>${esc(r.month)}</h3><p style="white-space:pre-line">${esc(L(r.text||{}))}</p></div>`).join(''):`<p class="note">${en?E('The first review is written on the first Monday of January 2027.'):'第一份回顾将于 2027 年 1 月的第一个星期一撰写。'}</p>`}</section>
+  <section><h2>${en?E('How it runs'):'运行方式'}</h2><ul><li>${en?E('Every Monday at 01:17 UTC, GitHub (free): database quality, competitor-site watch, dead links, international AI models.'):'每周一 UTC 01:17，GitHub（免费）：数据库质量、对手官网监测、失效链接、国际 AI 模型。'}</li><li>${en?E('Every Monday at 09:37 Paris time, Claude in the browser on Alex\'s computer: Baidu mobile results for 9 keywords and 3 brand queries, and Baidu AI search answers to 12 questions. Needs the computer on with the Claude desktop app open; otherwise that week is marked as missing.'):'每周一巴黎时间 09:37，Claude 在 Alex 电脑的浏览器中：9 个品类词和 3 个品牌词的百度移动端结果，以及 12 个问题的百度 AI 搜索回答。需要电脑开机并打开 Claude 桌面应用，否则该周标记为缺失。'}</li><li>${en?E('First Monday of each month: Claude also writes the monthly review and applies verified database updates.'):'每月第一个星期一：Claude 同时撰写月度回顾，并更新已核实的数据库变化。'}</li></ul></section>`;
+}
+async function exportTrk(){try{const X=await loadXlsx();const wb=X.utils.book_new();
+  const kp=[['week','date','mobile_any','mobile_own_site','desktop_any','coremorrow_mobile_any','ai_generic_naming_saidehang','ai_generic_questions','products_with_sheet','products']];
+  for(const w of TRK.weeks){const m=trkKpi(w,'mobile'),p=trkKpi(w,'pc'),a=trkAi(w,'wenxin'),d=w.dbq;kp.push([w.week,w.date,m?.any??'',m?.own??'',p?.any??'',m?.cm??'',a?.self??'',a?.n??'',d?d.datasheet.pdf+d.datasheet.specOnly:'',d?d.datasheet.of:''])}
+  X.utils.book_append_sheet(wb,X.utils.aoa_to_sheet(kp),'Weekly KPIs');
+  const kw=[['week','device','keyword','status','company','codes']];for(const w of TRK.weeks)for(const dev in w.serp)for(const [k,r] of Object.entries(w.serp[dev].kws))for(const [id,c] of Object.entries(r.codes||{'':''}))kw.push([w.week,dev,k,r.status,id,c]);
+  X.utils.book_append_sheet(wb,X.utils.aoa_to_sheet(kw),'Baidu keywords');
+  const ai=[['week','engine','question','names_saidehang','order','sources_name_saidehang','n_sources','excerpt']];for(const w of TRK.weeks)for(const [e,a] of Object.entries(w.ai||{}))for(const i of a.items)ai.push([w.week,e,i.q,i.self?'yes':'no',(i.order||[]).join(' > '),i.srcSelf==null?'':i.srcSelf?'yes':'no',i.nSrc||'',i.x||'']);
+  X.utils.book_append_sheet(wb,X.utils.aoa_to_sheet(ai),'AI answers');
+  const buf=X.write(wb,{type:'array',bookType:'xlsx'});await save('saidehang-tracking.xlsx',new Blob([buf]))}catch(e){toast(String(e))}}
 /* ---------- battlecards ---------- */
 function vBC(arg){
   const keys=Object.keys(SEED.battlecards);const id=keys.includes(arg)?arg:keys[0];const b=SEED.battlecards[id];const c=compById(id);
@@ -667,7 +731,7 @@ function compRows(){const head=['id','name','class','threat','type','region','ca
   return [head,...data().comps.filter(c=>!c.self).map(c=>[c.id,nm(c),t('c_'+c.cls),t('t_'+c.threat),t('o_'+c.type),L(c.region),(c.cats||[]).map(k=>t('k_'+k)).join('; '),L(c.web),L(c.founded),t('p_'+(c.priceTier||'unclear')),t('v_'+(c.servicePos||'unclear')),L(c.summary),L(c.threatWhy)])]}
 function priceRows(){return [['maker','item','model','price','currency','amount','price type','confidence','source id','source url','note'],...(SEED.prices||[]).map(r=>{const s=srcById(r.s);return [sn(compById(r.mfr))||r.mfr,L(r.item),r.model,r.price,r.cur,r.amt??'',t('pt_'+r.type),r.c,r.s,s?s.u:'',L(r.note)]})]}
 async function save(filename,dataOut){
-  if(!downloads){toast(lang!=='zh'?E('Downloads are not available in this view.'):'当前视图不支持下载。');return}
+  if(!downloads){try{const u=URL.createObjectURL(dataOut instanceof Blob?dataOut:new Blob([dataOut]));const a=document.createElement('a');a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}catch(e){toast(lang!=='zh'?E('Downloads are not available in this view.'):'当前视图不支持下载。')}return}
   try{await downloads.save({filename,data:dataOut})}catch(e){if(e&&e.code!=='declined')toast((lang!=='zh'?E('Could not save: '):'无法保存：')+(e&&e.code||'error'))}
 }
 function loadXlsx(){return new Promise((res,rej)=>{if(window.XLSX)return res(window.XLSX);const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';s.onload=()=>res(window.XLSX);s.onerror=rej;document.head.appendChild(s)})}
@@ -684,6 +748,7 @@ function toast(m){let el=$('#toast');if(!el){el=document.createElement('div');el
 
 /* ---------- events ---------- */
 function afterRender(view){
+  const tw=$('#trkWeek');if(tw)tw.addEventListener('change',e=>{trkWeek=e.target.value;route()});const tx=$('#trkXlsx');if(tx)tx.addEventListener('click',exportTrk);
   if(view==='dashboard'||view==='map')drawPos();
   const rebindComp=()=>{const box=$('#compList');if(box)box.innerHTML=compTable()};
   ['q','cat','sector','cls','type','threat','region'].forEach(k=>{const el=$('#f_'+k);if(el)el.addEventListener(k==='q'?'input':'change',e=>{filt[k]=e.target.value;rebindComp()})});

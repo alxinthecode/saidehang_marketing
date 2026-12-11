@@ -1,0 +1,46 @@
+name: Weekly tracking (free part)
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Monday 01:17 UTC = 09:17 Beijing = 02:17 Paris. The Claude browser scan runs later the same Monday.
+    - cron: "17 1 * * 1"
+    # Backup in case GitHub skips the first run.
+    - cron: "43 4 * * 1"
+
+permissions:
+  contents: write
+  models: read   # free GitHub Models, used for the international AI check
+
+concurrency:
+  group: tracking
+  cancel-in-progress: false
+
+jobs:
+  free:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Skip if this week already ran
+        id: done
+        run: |
+          WEEK=$(node -e "import('./tracking/brands.mjs').then(m=>console.log(m.isoWeek(m.today())))")
+          if [ -f "data/tracking/raw/$WEEK/watch.json" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "skip=1" >> $GITHUB_OUTPUT; fi
+      - name: Database quality, competitor watch, international AI
+        if: steps.done.outputs.skip != '1'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tracking/free.mjs
+      - name: Commit
+        if: steps.done.outputs.skip != '1'
+        run: |
+          if git diff --quiet -- data && [ -z "$(git ls-files --others --exclude-standard data)" ]; then echo "Nothing new."; exit 0; fi
+          git config user.name "tracking-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Weekly tracking data ($(TZ=Asia/Shanghai date '+%Y-%m-%d'))"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
