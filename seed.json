@@ -12375,6 +12375,14 @@
 "target": "tracking",
 "zh": "启动每周跟踪：在浏览器中读取 9 个品类词和 3 个品牌词的百度移动端结果，以及 12 个问题的百度 AI 搜索回答；对手官网监测、失效链接与数据库质量在 GitHub 上运行。首个快照为 2026-W50，以 12 月 8–9 日的电脑端扫描为基线。",
 "en": "Weekly tracking started: Baidu mobile results for 9 keywords and 3 brand queries, and Baidu AI search answers to 12 questions, read in a browser; competitor-site watch, dead links and database quality on GitHub. First snapshot 2026-W50, with the 8–9 Dec desktop scan as baseline."
+},
+{
+"at": "2026-12-11T12:00",
+"by": "Claude",
+"action": "update",
+"target": "seo",
+"zh": "删除“官网技术体检”10 分制：它只检查基本元素是否存在，赛得航得 10/10 却几乎没有排名，属误导。改为：阻碍项清单（通过/不通过，无总分）、与对手的内容差距、赛得航官网逐项整改清单。",
+"en": "Dropped the 10-point website check: it only tested whether basic elements exist, so Saidehang scored 10/10 while ranking for almost nothing — misleading. Replaced with a blockers list (pass/fail, no total), the content gap against rivals, and a page-level fix list for saidehang.com."
 }
 ],
 "prices": [
@@ -13537,7 +13545,6 @@
 "mobile": true,
 "schema": true
 },
-"score": 10,
 "issues": [
 {
 "zh": "百度仍收录旧域名 cedrat-technologies.cn（已 301 到 saidehang.com），品牌词结果指向旧域名",
@@ -13584,7 +13591,6 @@
 "mobile": true,
 "schema": false
 },
-"score": 4,
 "issues": [
 {
 "zh": "主站为单页应用：原始 HTML 仅 22 个字符，无描述、无 H1",
@@ -13627,7 +13633,6 @@
 "mobile": true,
 "schema": false
 },
-"score": 6,
 "issues": [
 {
 "zh": "H1 为“推荐信息”“新闻与活动”等栏目名",
@@ -13670,7 +13675,6 @@
 "mobile": true,
 "schema": false
 },
-"score": 3,
 "issues": [
 {
 "zh": "无 robots.txt、无 sitemap.xml",
@@ -13717,7 +13721,6 @@
 "mobile": false,
 "schema": false
 },
-"score": 4,
 "issues": [
 {
 "zh": "标题以“快反镜”开头，关键词意图最明确",
@@ -13760,7 +13763,6 @@
 "mobile": true,
 "schema": false
 },
-"score": 6,
 "issues": [
 {
 "zh": "标题 66 字堆砌关键词",
@@ -13803,7 +13805,6 @@
 "mobile": true,
 "schema": false
 },
-"score": 4,
 "issues": [
 {
 "zh": "H1 是模板占位文字“默认为title标签的值，后台可管理”",
@@ -13846,7 +13847,6 @@
 "mobile": true,
 "schema": false
 },
-"score": 5,
 "issues": [
 {
 "zh": "H1 是模板占位文字“请输入网站标题”",
@@ -13889,7 +13889,6 @@
 "mobile": true,
 "schema": false
 },
-"score": 4,
 "issues": [
 {
 "zh": "页面描述被植入博彩/彩票垃圾词（946 字），疑似网站被入侵",
@@ -13932,7 +13931,6 @@
 "mobile": true,
 "schema": false
 },
-"score": 4,
 "issues": [
 {
 "zh": "原始 HTML 几乎无文本（依赖脚本渲染）",
@@ -13975,7 +13973,6 @@
 "mobile": true,
 "schema": false
 },
-"score": 7,
 "issues": [
 {
 "zh": "社媒最强：B 站 23,767 粉丝 / 587 个视频；天猫、京东旗舰店",
@@ -14018,7 +14015,6 @@
 "mobile": true,
 "schema": true
 },
-"score": 8,
 "issues": [
 {
 "zh": "无页面描述；多语言 hreflang 完整（29 个）",
@@ -14142,6 +14138,204 @@
 "method": {
 "zh": "2026-12-08 在你电脑的浏览器中（未登录百度）逐站读取首页源代码与渲染结果；百度检索为单次快照，结果随地区、设备与个性化而变；品牌出现按结果文本中的公司名匹配；B 站数据来自公开用户搜索接口。未使用付费 SEO 工具，因此不含流量、外链数等估算。",
 "en": "Measured 2026-12-08 in a browser on your computer (not logged in to Baidu): each homepage's source and rendered page; Baidu results are a single snapshot (vary by location, device and personalisation); brand presence matched by company name in result text; Bilibili figures from the public user search. No paid SEO tool, so no traffic or backlink estimates."
+},
+"audit": {
+"checked": "2026-12-11",
+"sites": {
+"saidehang": {
+"raw": 1502,
+"sm": 223,
+"robots": true,
+"mobile": true,
+"google": [
+"googletagmanager.com"
+],
+"tongji": false,
+"icp": true,
+"tkw": [
+"压电"
+],
+"fsm": false
+},
+"coremorrow": {
+"raw": 18,
+"sm": 2125,
+"robots": true,
+"mobile": true,
+"google": [
+"googletagmanager.com",
+"analytics.google.com",
+"google.com"
+],
+"tongji": true,
+"icp": true,
+"tkw": [
+"压电"
+],
+"fsm": true
+},
+"dhwisdom": {
+"raw": 2139,
+"sm": 129,
+"robots": true,
+"mobile": true,
+"google": [],
+"tongji": true,
+"icp": true,
+"tkw": [],
+"fsm": true
+},
+"yinguan": {
+"raw": 2236,
+"sm": 0,
+"robots": false,
+"mobile": true,
+"google": [],
+"tongji": true,
+"icp": true,
+"tkw": [
+"压电",
+"致动器"
+],
+"fsm": false
+},
+"ruikongxin": {
+"raw": 12271,
+"sm": 230,
+"robots": true,
+"mobile": false,
+"google": [],
+"tongji": false,
+"icp": true,
+"tkw": [
+"快反镜"
+],
+"fsm": true
+},
+"sanying": {
+"raw": 2598,
+"sm": 396,
+"robots": true,
+"mobile": true,
+"google": [],
+"tongji": true,
+"icp": true,
+"tkw": [
+"快反镜",
+"偏摆镜",
+"压电",
+"纳米定位",
+"位移台"
+],
+"fsm": true
+},
+"maikai": {
+"raw": 1516,
+"sm": 38,
+"robots": false,
+"mobile": true,
+"google": [],
+"tongji": true,
+"icp": true,
+"tkw": [],
+"fsm": true
+},
+"dimi": {
+"raw": 1812,
+"sm": 0,
+"robots": false,
+"mobile": true,
+"google": [],
+"tongji": false,
+"icp": true,
+"tkw": [],
+"fsm": true
+},
+"natsu": {
+"raw": 1447,
+"sm": 0,
+"robots": false,
+"mobile": true,
+"google": [],
+"tongji": true,
+"icp": true,
+"tkw": [],
+"fsm": false
+},
+"xunlai": {
+"raw": 28,
+"sm": 48,
+"robots": true,
+"mobile": true,
+"google": [],
+"tongji": false,
+"icp": true,
+"tkw": [],
+"fsm": true
+},
+"aigtek": {
+"raw": 3323,
+"sm": 1084,
+"robots": true,
+"mobile": true,
+"google": [],
+"tongji": true,
+"icp": true,
+"tkw": [
+"放大器"
+],
+"fsm": false
+},
+"pi": {
+"raw": 2195,
+"sm": 856,
+"robots": true,
+"mobile": true,
+"google": [],
+"tongji": true,
+"icp": true,
+"tkw": [],
+"fsm": false
+}
+},
+"method": {
+"zh": "2026-12-11 在浏览器中打开各官网首页读取：源代码中的中文字数（不执行脚本时百度能读到的内容）、robots.txt 与站点地图网址数、移动端 viewport、加载的 Google 服务（在中国被屏蔽）、百度统计、ICP 备案、首页标题与正文是否含品类词。赛得航官网对非中文浏览器自动跳转到 /en/，表中数据为中文版。加载速度未计入：测量地点在法国，不代表中国用户。",
+"en": "Read on 11 Dec 2026 by opening each homepage in a browser: Chinese characters in the page source (what Baidu can read without running scripts), robots.txt and sitemap URL count, mobile viewport, Google services loaded (blocked in China), Baidu analytics, ICP licence, and category words in the homepage title and text. saidehang.com redirects non-Chinese browsers to /en/; figures are for the Chinese version. Load speed is not counted: it was measured from France and says nothing about users in China."
+},
+"fixes": [
+{
+"zh": "在快反镜产品页的标题、H1 和描述中加入买家用词“快反镜 / 压电快反镜”：抽查的 4 个产品页中“快反镜”出现 0 次，全站用的是“快速转向镜”，而百度上买家搜的是前者。",
+"en": "Add the buyer term 快反镜 / 压电快反镜 to FSM product titles, H1s and descriptions: it appears 0 times on the 4 product pages checked; the site says 快速转向镜, which buyers rarely search."
+},
+{
+"zh": "在每个产品页放中文数据表 PDF：抽查的产品页没有任何 PDF 链接，而安泰、隐冠、Optotune 等都提供下载。",
+"en": "Put a Chinese datasheet PDF on every product page: the product pages checked have no PDF link, while Aigtek, YiNGUAN and Optotune offer downloads."
+},
+{
+"zh": "中文站去掉 Google Tag Manager（在中国被屏蔽，会拖慢或卡住加载），改装百度统计，否则无法衡量中国流量。",
+"en": "Remove Google Tag Manager from the Chinese site (blocked in China, it slows or stalls loading) and install Baidu Tongji; without it Chinese traffic cannot be measured."
+},
+{
+"zh": "在百度搜索资源平台用“抓取诊断”确认百度蜘蛛拿到的是中文页：非中文浏览器会被自动跳转到 /en/。同时提交 cedrat-technologies.cn → saidehang.com 的改版（站点迁移）。",
+"en": "In Baidu Webmaster, run a crawl test to confirm Baiduspider gets the Chinese page: non-Chinese browsers are redirected to /en/. File the cedrat-technologies.cn → saidehang.com site move at the same time."
+},
+{
+"zh": "首页 H1 只有公司名，应加入品类词（如“压电快反镜 · 放大型压电促动器 · 压电控制器”）。",
+"en": "The homepage H1 is only the company name; add category words (e.g. 压电快反镜 · 放大型压电促动器 · 压电控制器)."
+},
+{
+"zh": "修正 PPA80L 页面描述中的错误“刚度 2 N/µm, 41”。",
+"en": "Fix the error in the PPA80L page description: “刚度 2 N/µm, 41”."
+},
+{
+"zh": "入驻百度爱采购：对手在 9 个品类词中的 8 个占据了爱采购版块。",
+"en": "List products on Baidu Aicaigou: rivals hold that block on 8 of 9 category keywords."
+},
+{
+"zh": "扩充中文内容：约 113 个中文网址，对比芯明天约 2,100、安泰约 1,100、PI 中国约 850。按关键词写应用文章和选型问答。",
+"en": "Grow Chinese content: about 113 Chinese URLs versus CoreMorrow ~2,100, Aigtek ~1,100 and PI China ~850. Write application notes and selection Q&As per keyword."
+}
+]
 }
 },
 "ai": {
