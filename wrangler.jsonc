@@ -1,8 +1,12 @@
-// Cloudflare: publish only public/ (built by `npm run build`) as a static site.
+// Cloudflare: a small Worker (worker/index.js) asks for the passcode, then serves public/ (built by `npm run build`).
+// The passcode is the secret PASSCODE, set in the Cloudflare dashboard, never in this repository.
 {
   "name": "saidehang-marketing",
+  "main": "worker/index.js",
   "compatibility_date": "2025-09-01",
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
   }
 }
