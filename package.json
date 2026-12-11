@@ -1,0 +1,8 @@
+{
+  "name": "saidehang-marketing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-public.mjs"
+  }
+}
