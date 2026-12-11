@@ -1255,6 +1255,174 @@
 "pub": "PI（普爱纳米）",
 "d": "2026-12-09 (accessed)",
 "k": "official"
+},
+{
+"id": "S158",
+"t": "隐冠压电事业部官网 — 手册下载页",
+"u": "https://www.ygpiezo.com/shoucexiazai",
+"pub": "隐冠半导体",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S159",
+"t": "隐冠 压电产品手册（PDF，2026-06）",
+"u": "https://cloud-1251007531.bcdn8.com/yueji0213/uploads/20260612/3d3c8ba48817888af31c8c4f341261f3.pdf",
+"pub": "隐冠半导体",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S160",
+"t": "隐冠 压电选型手册（PDF，2026-03）",
+"u": "https://cloud-1251007531.bcdn8.com//yueji0213/uploads/20260305/3716fff726b8fb3803e336615e9562b2.pdf",
+"pub": "隐冠半导体",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S161",
+"t": "隐冠 C7 系列预紧型压电致动器（规格表）",
+"u": "https://www.ygpiezo.com/Piezoelectric_Pre-stressed_Actuator/144",
+"pub": "隐冠半导体",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S162",
+"t": "隐冠 A-303.1A 三通道压电控制器（规格表）",
+"u": "https://www.ygpiezo.com/Linear_Drive_and_Control/124",
+"pub": "隐冠半导体",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S163",
+"t": "纳兹 nano-stage.com 压电位移台资料（PDF，仅位移台，不含快反镜）",
+"u": "https://www.nano-stage.com/images/yadian_wendang.pdf",
+"pub": "北京纳兹",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S164",
+"t": "迪米电陶 — 高速快反镜 DMFSM.05S（官网规格表与 3D 模型）",
+"u": "https://www.dm-pzt.cn/h-col-329.html",
+"pub": "黑龙江迪米电陶科技",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S165",
+"t": "迪米电陶 — 位移放大压电陶瓷促动器 DMPA 系列（官网规格表）",
+"u": "https://www.dm-pzt.cn/h-col-333.html",
+"pub": "黑龙江迪米电陶科技",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S166",
+"t": "迪米电陶 — 压电驱动/控制器类目页（参数未以文字公开）",
+"u": "https://www.dm-pzt.cn/h-col-441.html",
+"pub": "黑龙江迪米电陶科技",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S167",
+"t": "攀特电陶官网 — PTJ150 矩形叠层致动器（完整规格表）",
+"u": "https://www.pantpiezo.com/product/3.html",
+"pub": "苏州攀特电陶",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S168",
+"t": "瑞控信官网 — 标准型音圈快反镜参数表（1/2/3 英寸、7555 椭圆）",
+"u": "https://www.raycon-tech.cn/display/773570.html",
+"pub": "安徽瑞控信光电",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S169",
+"t": "三英精控 — NS-RB0.8-01 产品页（规格表图片 + STEP 模型）",
+"u": "https://www.symc-tec.com/product/415.html",
+"pub": "三英精控",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S170",
+"t": "三英精控 — NS-RB8-01 产品页（规格表图片）",
+"u": "https://www.symc-tec.com/product/116.html",
+"pub": "三英精控",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S171",
+"t": "三英精控 — 下载专区（NS-RB 7 个型号 STEP 模型，文件 477–483）",
+"u": "https://www.symc-tec.com/companyfile/1/",
+"pub": "三英精控",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S172",
+"t": "Optotune MR-15-30 datasheet Rev. 3（PDF）",
+"u": "https://www.optotune.com/wp-content/uploads/OptotuneMR-15-30datasheet.pdf",
+"pub": "Optotune",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S173",
+"t": "Optotune MR-15-30 产品页",
+"u": "https://www.optotune.com/product/mr-15-30/",
+"pub": "Optotune",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S174",
+"t": "piezosystem jena PSH 20/2 & PSH 35/2 datasheet（PDF）",
+"u": "https://www.piezosystem.com/wp-content/uploads/2024/10/PSH-20_2-35_2-Datasheet.pdf",
+"pub": "piezosystem jena",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S175",
+"t": "安泰电子官网 — ATA-7100 高压放大器",
+"u": "https://www.aigtek.com/products/4167.html",
+"pub": "西安安泰电子",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S176",
+"t": "安泰电子 ATA-7100 产品手册（PDF）",
+"u": "https://file.aigtek.com/202504/226312c4931f0f7.pdf",
+"pub": "西安安泰电子",
+"d": "2026-12-11 (accessed)",
+"k": "official"
+},
+{
+"id": "S177",
+"t": "DirectIndustry — Aigtek ATA-67100 产品目录摘录（厂家上传 PDF）",
+"u": "https://pdf.directindustry.com/pdf/xi-aigtek-electronic-technology-co-ltd/ata-67100-high-voltage-amplifier/244190-1052777.html",
+"pub": "DirectIndustry",
+"d": "2026-12-11 (accessed)",
+"k": "listing"
+},
+{
+"id": "S178",
+"t": "炫控纬度官网 — FSM25 产品页（无下载、无参数文字）",
+"u": "http://www.xuankongweidu.com/pro_44501732.html",
+"pub": "炫控纬度光电",
+"d": "2026-12-11 (accessed)",
+"k": "official"
 }
 ],
 "competitors": [
@@ -8000,6 +8168,16 @@
 "verified": "2026-12-08",
 "docs": [
 {
+"t": "隐冠 压电产品手册 PDF（2026-06）",
+"u": "https://cloud-1251007531.bcdn8.com/yueji0213/uploads/20260612/3d3c8ba48817888af31c8c4f341261f3.pdf",
+"k": "catalogue"
+},
+{
+"t": "隐冠 压电选型手册 PDF（2026-03）",
+"u": "https://cloud-1251007531.bcdn8.com//yueji0213/uploads/20260305/3716fff726b8fb3803e336615e9562b2.pdf",
+"k": "catalogue"
+},
+{
 "t": "产品页 Product page",
 "u": "https://www.ygbdt.com/productshow-290-661-1.html",
 "k": "page"
@@ -8082,6 +8260,11 @@
 "t": "产品页 Product page",
 "u": "http://www.nano-stage.com/cpzs/ydqt/198.html",
 "k": "page"
+},
+{
+"t": "官网唯一 PDF 为压电位移台资料，不含此快反镜",
+"u": "https://www.nano-stage.com/images/yadian_wendang.pdf",
+"k": "page"
 }
 ]
 },
@@ -8140,7 +8323,7 @@
 {
 "t": "品牌手册 Brand handbook (PDF)",
 "u": "https://www.hanslaser.com/public/uploads/files/20240315/3951dd6668edbbe9cf5f9d804e8f283c.pdf",
-"k": "page"
+"k": "catalogue"
 }
 ],
 "dis": {
@@ -8151,7 +8334,7 @@
 {
 "id": "p-aigtek-67100",
 "mfr": "aigtek",
-"model": "ATA-67100",
+"model": "ATA-7100（DirectIndustry 旧名 ATA-67100）",
 "name": {
 "zh": "高压放大器",
 "en": "High-voltage amplifier"
@@ -8161,32 +8344,41 @@
 "status": "available",
 "specs": {
 "voltage": {
-"v": "±10 kV 输出（最大 20,000 V）",
-"s": "S35",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "20 kVp-p（±10 kVp）",
+"s": "S175",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 10000
 },
 "power": {
-"v": "最大 20 W；最大输出电流 2 mAp",
-"s": "S35",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "20 Wp；电流 2 mAp",
+"s": "S175",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "bandwidth": {
-"v": "DC ~ 1.2 kHz",
-"s": "S35",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "DC ~ 1.2 kHz（-3 dB）",
+"s": "S175",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 1200
+},
+"response": {
+"v": "压摆率 ≥ 53 V/μs",
+"s": "S175",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "controller": {
-"v": "单通道，可编程增益",
-"s": "S35",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "单通道；增益数控可调",
+"s": "S175",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 }
 },
 "vs": [
@@ -8196,8 +8388,23 @@
 "zh": "面向高压压电，与 -20~150V 低压促动器不直接匹配",
 "en": "For HV piezo; not a match for −20…150 V low-voltage actuators"
 },
-"verified": "2026-12-08",
+"verified": "2026-12-11",
 "docs": [
+{
+"t": "ATA-7100 产品手册 PDF",
+"u": "https://file.aigtek.com/202504/226312c4931f0f7.pdf",
+"k": "manual"
+},
+{
+"t": "官网产品页",
+"u": "https://www.aigtek.com/products/4167.html",
+"k": "spec"
+},
+{
+"t": "DirectIndustry 目录摘录（ATA-67100）",
+"u": "https://pdf.directindustry.com/pdf/xi-aigtek-electronic-technology-co-ltd/ata-67100-high-voltage-amplifier/244190-1052777.html",
+"k": "catalogue"
+},
 {
 "t": "产品页 Product page",
 "u": "https://www.directindustry.com/prod/xi-an-aigtek-electronic-technology-co-ltd/product-244190-2832891.html",
@@ -8456,34 +8663,88 @@
 "status": "new",
 "specs": {
 "tilt": {
-"v": "开环最高 44 mrad（早先来源称闭环 36 mrad，本次未能复核）",
-"s": "S82",
-"c": "medium",
+"v": "PSH 35/2：开环 ±22 mrad，闭环 ±18 mrad（SG）；PSH 20/2：±12 / ±10 mrad",
+"s": "S174",
+"c": "high",
 "t": "mfr",
-"n": 44,
-"chk": "2026-12-08"
+"chk": "2026-12-11",
+"n": 18
 },
 "resonance": {
-"v": "最高 2 kHz",
-"s": "S82",
+"v": "空载 1800 Hz（35/2）/ 2000 Hz（20/2）；负载 70 g·mm² 时 1300 / 1400 Hz",
+"s": "S174",
 "c": "high",
 "t": "mfr",
-"n": 2000,
-"chk": "2026-12-08"
+"chk": "2026-12-11",
+"n": 1800
 },
 "mirror": {
-"v": "最大 Ø32 mm",
-"s": "S82",
+"v": "数据表未给最大镜尺寸（称镜形状不受限）；早先媒体来源称最大 ø32 mm",
+"s": "S174",
 "c": "high",
 "t": "mfr",
-"chk": "2026-12-08"
+"chk": "2026-12-11"
+},
+"resolution": {
+"v": "开环 0.5 μrad；闭环 1 μrad（SG）",
+"s": "S174",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"voltage": {
+"v": "PSH 35/2：-10 ~ 180 V；PSH 20/2：-20 ~ 130 V",
+"s": "S174",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"capacitance": {
+"v": "2 × 3.4 μF（35/2）；2 × 2.7 μF（20/2）",
+"s": "S174",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"size": {
+"v": "ø50 × 55 mm",
+"s": "S174",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"mass": {
+"v": "230 – 250 g",
+"s": "S174",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"temp": {
+"v": "PSH 35/2：-40 ~ 160 °C；PSH 20/2：-20 ~ 80 °C",
+"s": "S174",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"custom": {
+"v": "料号 K-135-00D / K-135-01D（SG），K-115-00D / -01D",
+"s": "S174",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 }
 },
 "vs": [
 "p-dtt35sgs"
 ],
-"verified": "2026-12-08",
+"verified": "2026-12-11",
 "docs": [
+{
+"t": "PSH 20/2 & 35/2 datasheet PDF",
+"u": "https://www.piezosystem.com/wp-content/uploads/2024/10/PSH-20_2-35_2-Datasheet.pdf",
+"k": "datasheet"
+},
 {
 "t": "产品新闻 Product news",
 "u": "https://photonics.com/Products/Tip-Tilt_Systems/pr70405",
@@ -9140,12 +9401,91 @@
 "status": "available",
 "specs": {
 "tilt": {
-"v": "最大 ±5 mrad",
-"s": "S56",
+"v": "最大 ±5 mrad（开环）",
+"s": "S164",
 "c": "high",
 "t": "mfr",
-"n": 5,
-"chk": "2026-12-08"
+"chk": "2026-12-11",
+"n": 5
+},
+"resolution": {
+"v": "< ±1 μrad（SG 闭环）",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"accuracy": {
+"v": "线性度 < 0.2 %",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"resonance": {
+"v": "额定负载 > 1300 Hz（42×30 mm 椭圆熔石英镜）",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 1300
+},
+"bandwidth": {
+"v": "-3 dB 闭环带宽 > 450 Hz（额定负载、全行程）；90° 相位滞后 > 600 Hz",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 450
+},
+"response": {
+"v": "全行程阶跃稳定 < 1 ms",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"voltage": {
+"v": "-20 ~ 150 V",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"power": {
+"v": "静态保持 0.14 W；±2.5 mrad@200 Hz 两轴 8.81 W",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"size": {
+"v": "44.8 × 59.6 × 32.5 mm",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"temp": {
+"v": "-55 ~ +65 °C",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"sensor": {
+"v": "SG 应变片",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"mirror": {
+"v": "额定负载 42 × 30 mm 椭圆镜",
+"s": "S164",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 }
 },
 "vs": [
@@ -9155,12 +9495,12 @@
 "zh": "仅公开偏转角",
 "en": "Only tilt published"
 },
-"verified": "2026-12-08",
+"verified": "2026-12-11",
 "docs": [
 {
-"t": "官网 Website",
-"u": "https://www.dm-pzt.cn/",
-"k": "page"
+"t": "官网规格表（含 3D 模型查看）",
+"u": "https://www.dm-pzt.cn/h-col-329.html",
+"k": "spec"
 }
 ]
 },
@@ -9250,19 +9590,16 @@
 "verified": "2026-12-08",
 "docs": [
 {
-"t": "产品页 Product page",
+"t": "官网规格表",
 "u": "https://dm-pzt.cn/sys-pd/170.html",
-"k": "page"
+"k": "spec"
 }
 ]
 },
 {
 "id": "p-dimi-amp",
 "mfr": "dimi",
-"model": {
-"zh": "位移放大型促动器（系列）",
-"en": "Amplified actuator range"
-},
+"model": "DMPA 系列（DMPA.30US … DMPA.2000XL，约 30 型）",
 "name": {
 "zh": "位移放大型压电促动器",
 "en": "Amplified piezo actuators"
@@ -9273,11 +9610,48 @@
 "specs": {
 "stroke": {
 "v": "34 – 2000 μm（系列范围）",
-"s": "S56",
+"s": "S165",
 "c": "high",
 "t": "mfr",
-"n": 2000,
-"chk": "2026-12-08"
+"chk": "2026-12-11",
+"n": 2000
+},
+"load": {
+"v": "运动方向出力 3.2 – 3300 N（如 DMPA.60XML 3300 N / 65 μm）",
+"s": "S165",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 3300
+},
+"stiffness": {
+"v": "0.02 – 51 N/μm",
+"s": "S165",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"resonance": {
+"v": "空载 87 – 4778 Hz",
+"s": "S165",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 4778
+},
+"capacitance": {
+"v": "0.04 – 77 μF",
+"s": "S165",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"custom": {
+"v": "示例：DMPA.400M 460 μm / 420 Hz / 34 N / 0.07 N/μm / 2.2 μF。型号后缀（S、M、SM、XL、XML…）与赛得航 APA® 命名方式平行，值得逐型对比",
+"s": "S165",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 }
 },
 "vs": [
@@ -9292,12 +9666,12 @@
 "zh": "未公开各型号出力、刚度、谐振与寿命",
 "en": "No force, stiffness, resonance or lifetime per model"
 },
-"verified": "2026-12-08",
+"verified": "2026-12-11",
 "docs": [
 {
-"t": "官网 Website",
-"u": "https://www.dm-pzt.cn/",
-"k": "page"
+"t": "官网规格表（DMPA 全系列）",
+"u": "https://www.dm-pzt.cn/h-col-333.html",
+"k": "spec"
 }
 ]
 },
@@ -9337,8 +9711,8 @@
 "verified": "2026-12-08",
 "docs": [
 {
-"t": "官网 Website",
-"u": "https://www.dm-pzt.cn/",
+"t": "驱动/控制器类目页（参数未以文字公开）",
+"u": "https://www.dm-pzt.cn/h-col-441.html",
 "k": "page"
 }
 ]
@@ -9356,64 +9730,71 @@
 "status": "available",
 "specs": {
 "stroke": {
-"v": "40 μm @150 V（10×10×36 mm）",
-"s": "S66",
-"c": "medium",
-"t": "listing",
-"n": 40,
-"chk": "2026-12-08"
+"v": "40 μm @150 V（PTJ1501010401，10×10×36 mm）",
+"s": "S167",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 40
 },
 "load": {
-"v": "阻挡力 90 N @150 V（平台原值，偏低存疑，待厂家核实）",
-"s": "S66",
-"c": "low",
-"t": "listing",
-"n": 90,
-"chk": "2026-12-08"
+"v": "零位移推力 3600 N @150 V",
+"s": "S167",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 3600
 },
 "stiffness": {
-"v": "42 N/μm ±20%",
-"s": "S66",
-"c": "medium",
-"t": "listing",
-"n": 42,
-"chk": "2026-12-08"
+"v": "90 N/μm",
+"s": "S167",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 90
 },
 "capacitance": {
-"v": "15 μF ±20%",
-"s": "S66",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "15 μF ±20 %",
+"s": "S167",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "resonance": {
 "v": "42 kHz",
-"s": "S66",
-"c": "medium",
-"t": "listing",
-"n": 42000,
-"chk": "2026-12-08"
+"s": "S167",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 42000
 },
 "voltage": {
-"v": "-20 ~ 150 V DC",
-"s": "S66",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "-20 ~ 150 V（额定 150 V）",
+"s": "S167",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "temp": {
-"v": "-20 ~ 120 °C",
-"s": "S66",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "-20 ~ 100 °C，湿度 ≤ 75 %",
+"s": "S167",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "custom": {
-"v": "推荐预紧 15 MPa（动态），最大 20 MPa",
-"s": "S66",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "官网称一般不允许空载使用，需加预应力（10×10 截面建议 1500 N、最大 2000 N）",
+"s": "S167",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"size": {
+"v": "10 × 10 × 36 mm；系列截面 3×3 至 14×14 mm，行程 4 – 60 μm，推力 250 – 7200 N",
+"s": "S167",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 }
 },
 "vs": [
@@ -9423,8 +9804,13 @@
 "zh": "裸叠堆需客户自行预紧",
 "en": "Bare stack; customer must preload"
 },
-"verified": "2026-12-08",
+"verified": "2026-12-11",
 "docs": [
+{
+"t": "官网完整规格表（PTJ150 系列）",
+"u": "https://www.pantpiezo.com/product/3.html",
+"k": "spec"
+},
 {
 "t": "B2B 列表 Listing",
 "u": "https://www.made-in-china.com/product/Amplified-Piezoelectric-Actuator-Piezoelectric-Stack-Actuator-Ptj1501010406-cxLrgDlPvBkT.html",
@@ -9552,9 +9938,9 @@
 "verified": "2026-12-08",
 "docs": [
 {
-"t": "发布文章 Launch post",
+"t": "官网发布稿（含参数表）",
 "u": "https://www.raycon-tech.cn/display/781799.html",
-"k": "page"
+"k": "spec"
 }
 ]
 },
@@ -9610,9 +9996,9 @@
 "verified": "2026-12-08",
 "docs": [
 {
-"t": "产品页 Product page",
+"t": "官网规格页",
 "u": "https://www.symc-tec.com/product/459.html",
-"k": "page"
+"k": "spec"
 }
 ]
 },
@@ -9653,80 +10039,121 @@
 "verified": "2026-12-08",
 "docs": [
 {
-"t": "产品页 Product page",
+"t": "官网规格页",
 "u": "https://www.symc-tec.com/product/465.html",
-"k": "page"
+"k": "spec"
 }
 ]
 },
 {
 "id": "p-opt-fsm",
 "mfr": "optotune",
-"model": {
-"zh": "Optotune 快反镜 15 mm",
-"en": "Optotune FSM 15 mm"
-},
+"model": "MR-15-30（及 -BK 黑化版）",
 "name": {
-"zh": "双轴音圈快反镜",
-"en": "Dual-axis voice-coil FSM"
+"zh": "Optotune MR-15-30 双轴快反镜 15 mm",
+"en": "Optotune MR-15-30 dual-axis FSM 15 mm"
 },
 "cat": "fsm",
 "tech": "voicecoil",
 "status": "available",
 "specs": {
 "tilt": {
-"v": "±25° 机械（±50° 光学）",
-"s": "S75",
-"c": "medium",
-"t": "listing",
-"n": 436,
-"chk": "2026-12-08"
+"v": "±25° 机械（双轴）",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 436
 },
 "mirror": {
-"v": "15 mm；银/金/介质膜",
-"s": "S75",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "ø15.0 mm",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "size": {
-"v": "外壳 Φ45 mm",
-"s": "S75",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "外壳 ø30.0 mm × 14.5 mm",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "controller": {
-"v": "USB / SPI / 模拟输入",
-"s": "S75",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "模拟线圈驱动与反馈接口；配 MR-E-3 控制器",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "repeatability": {
-"v": "30 – 100 μrad RMS",
-"s": "S77",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "40 μrad RMS（全视场、室温）",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "temp": {
-"v": "工作 0 ~ +40 °C；储存 -40 ~ +85 °C",
-"s": "S77",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "工作 -20 ~ +85 °C",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 },
 "sensor": {
-"v": "带位置反馈（双轴）",
-"s": "S77",
-"c": "medium",
-"t": "listing",
-"chk": "2026-12-08"
+"v": "光学位置反馈（模拟 0–200 μA）",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"mass": {
+"v": "29.3 g",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"resolution": {
+"v": "传感器分辨率 22 μrad（14 位 ADC）",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"bandwidth": {
+"v": "满量程 20 Hz（±25° 正弦）；小信号 300 / 400 Hz（X/Y）",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 400
+},
+"response": {
+"v": "0.1° 阶跃稳定 2 – 2.5 ms；10° 阶跃 8 ms（典型）",
+"s": "S172",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 }
 },
-"verified": "2026-12-08",
+"verified": "2026-12-11",
 "docs": [
+{
+"t": "MR-15-30 datasheet Rev.3 PDF",
+"u": "https://www.optotune.com/wp-content/uploads/OptotuneMR-15-30datasheet.pdf",
+"k": "datasheet"
+},
+{
+"t": "MR-15-30-BK datasheet PDF",
+"u": "https://www.optotune.com/wp-content/uploads/OptotuneMR-15-30-BKdatasheet.pdf",
+"k": "datasheet"
+},
+{
+"t": "官网产品页",
+"u": "https://www.optotune.com/product/mr-15-30/",
+"k": "page"
+},
 {
 "t": "产品页 Product page",
 "u": "https://edmundoptics.ca/f/PdfExport/39643",
@@ -9747,25 +10174,83 @@
 "status": "available",
 "specs": {
 "sensor": {
-"v": "应变片（RB0.8-01）",
-"s": "S105",
+"v": "SGS 应变片（RB0.8-01）；电容式（RB8-01）",
+"s": "S169",
 "c": "high",
 "t": "mfr",
-"chk": "2026-12-09"
+"chk": "2026-12-11"
 },
 "size": {
-"v": "Φ22 × 18 mm（RB0.8-01）",
-"s": "S105",
+"v": "Φ22 × 18 mm（RB0.8-01）；Φ36 × 57 mm（RB8-01）",
+"s": "S169",
 "c": "high",
 "t": "mfr",
-"chk": "2026-12-09"
+"chk": "2026-12-11"
 },
 "custom": {
-"v": "提供 STEP 模型下载；其余参数以图片发布，未录入",
-"s": "S105",
+"v": "7 个型号均提供 STEP 模型下载；RB2/RB4 系列规格图片尚未录入",
+"s": "S171",
 "c": "high",
 "t": "mfr",
-"chk": "2026-12-09"
+"chk": "2026-12-11"
+},
+"tilt": {
+"v": "NS-RB0.8-01：闭环 0.8/0.8 mrad；NS-RB8-01：闭环 7 mrad、开环 8 mrad",
+"s": "S169",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 7
+},
+"resolution": {
+"v": "闭环 0.1 μrad（RB0.8-01）/ 0.05 μrad（RB8-01）；官网注：与带宽有关",
+"s": "S169",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"accuracy": {
+"v": "线性度 0.2 %（RB8-01）",
+"s": "S170",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"resonance": {
+"v": "空载 1000 Hz（RB0.8-01）/ 1700 Hz（RB8-01）",
+"s": "S169",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 1700
+},
+"load": {
+"v": "最大负载 500 g",
+"s": "S169",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"voltage": {
+"v": "0 ~ 150 V（RB0.8-01）；-30 ~ 150 V（RB8-01）",
+"s": "S169",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"mass": {
+"v": "0.02 kg（RB0.8-01）；0.13 kg（RB8-01）",
+"s": "S169",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"controller": {
+"v": "SC400-2R/2H（RB0.8-01）；SC300-2 / SC400-2（RB8-01）",
+"s": "S169",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
 }
 },
 "vs": [
@@ -9774,12 +10259,22 @@
 ],
 "docs": [
 {
-"t": "官网型号列表",
-"u": "https://www.symc-tec.com/product/23/",
-"k": "page"
+"t": "NS-RB0.8-01 规格表（官网图片）",
+"u": "https://www.symc-tec.com/product/415.html",
+"k": "spec"
+},
+{
+"t": "NS-RB8-01 规格表（官网图片）",
+"u": "https://www.symc-tec.com/product/116.html",
+"k": "spec"
+},
+{
+"t": "下载专区：7 个 STEP 模型",
+"u": "https://www.symc-tec.com/companyfile/1/",
+"k": "cad"
 }
 ],
-"verified": "2026-12-09",
+"verified": "2026-12-11",
 "dis": {
 "zh": "参数表为图片，未能逐项录入",
 "en": "Spec tables are images; not transcribed"
@@ -9848,6 +10343,11 @@
 {
 "t": "官网产品页",
 "u": "http://www.xuankongweidu.com/pro_25502219_7168352_0_1.html",
+"k": "page"
+},
+{
+"t": "FSM25 产品页（无下载、无参数文字）",
+"u": "http://www.xuankongweidu.com/pro_44501732.html",
 "k": "page"
 }
 ],
@@ -10984,6 +11484,270 @@
 "mfr": "pi",
 "status": "available",
 "verified": "2026-12-09"
+},
+{
+"id": "p-yg-c7",
+"mfr": "yinguan",
+"model": "PAPL-C7-18 … C7-180（N/S/NU/SU）",
+"name": {
+"zh": "C7 系列预紧型压电致动器",
+"en": "C7 pre-stressed piezo actuator series"
+},
+"cat": "act",
+"tech": "piezo",
+"status": "available",
+"specs": {
+"stroke": {
+"v": "18 / 36 / 54 / 72 / 90 / 108 / 180 μm @150 V",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 180
+},
+"load": {
+"v": "推力 2000 N；拉力 150 N",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 2000
+},
+"stiffness": {
+"v": "225 / 107 / 75 / 57 / 44 / 38 / 10 N/μm（随行程递减）",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 225
+},
+"resonance": {
+"v": "22 / 17.5 / 15 / 13 / 11 / 10 / 4.5 kHz",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 22000
+},
+"capacitance": {
+"v": "3 – 30 μF",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"voltage": {
+"v": "-20 ~ 150 V",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"temp": {
+"v": "-20 ~ 80 °C",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"sensor": {
+"v": "SGS 应变片可选（S 型）",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"vacuum": {
+"v": "真空型 10⁻⁵ Pa（U 型）；C001 系列无磁、10⁻⁷ Pa",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"custom": {
+"v": "同系列另有 A5/B5/C5（1000 N）、B7/C001（2000 N）",
+"s": "S161",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+}
+},
+"apps": {
+"zh": "半导体设备、精密定位",
+"en": "Semiconductor equipment, precision positioning"
+},
+"docs": [
+{
+"t": "官网规格表",
+"u": "https://www.ygpiezo.com/Piezoelectric_Pre-stressed_Actuator/144",
+"k": "spec"
+},
+{
+"t": "压电产品手册 PDF",
+"u": "https://cloud-1251007531.bcdn8.com/yueji0213/uploads/20260612/3d3c8ba48817888af31c8c4f341261f3.pdf",
+"k": "catalogue"
+}
+],
+"verified": "2026-12-11",
+"vs": [
+"p-ppa80l"
+]
+},
+{
+"id": "p-yg-a303",
+"mfr": "yinguan",
+"model": "A-303.1A",
+"name": {
+"zh": "三通道压电控制器",
+"en": "3-channel piezo controller"
+},
+"cat": "ctrl",
+"tech": "electronics",
+"status": "available",
+"specs": {
+"controller": {
+"v": "3 通道；SGS 闭环，模拟 PI + 陷波；RS485",
+"s": "S162",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"voltage": {
+"v": "-20 ~ +150 V",
+"s": "S162",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"power": {
+"v": "每通道峰值 55 W / 平均 17 W；峰值 367 mA / 平均 117 mA；整机 70 W，DC 24 V 供电",
+"s": "S162",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"temp": {
+"v": "5 ~ 50 °C",
+"s": "S162",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"size": {
+"v": "247 × 106 × 55 mm",
+"s": "S162",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"mass": {
+"v": "1.25 kg",
+"s": "S162",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"custom": {
+"v": "同类另有 A-101（150 V、3 kHz、RS232）、A-301、A-136.50（36 通道 EtherCAT）、B-601、B-54x",
+"s": "S162",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+}
+},
+"apps": {
+"zh": "压电致动器与位移台驱动",
+"en": "Driving piezo actuators and stages"
+},
+"docs": [
+{
+"t": "官网规格表",
+"u": "https://www.ygpiezo.com/Linear_Drive_and_Control/124",
+"k": "spec"
+},
+{
+"t": "压电产品手册 PDF",
+"u": "https://cloud-1251007531.bcdn8.com/yueji0213/uploads/20260612/3d3c8ba48817888af31c8c4f341261f3.pdf",
+"k": "catalogue"
+}
+],
+"verified": "2026-12-11",
+"vs": [
+"p-ca45"
+]
+},
+{
+"id": "p-rkx-fsmc",
+"mfr": "ruikongxin",
+"model": "FSMC025 / FSMC050 / FSMC075 / FSMC755 标准型",
+"name": {
+"zh": "标准型音圈快反镜（1/2/3 英寸、75×55 椭圆）",
+"en": "Standard voice-coil FSMs (1/2/3 in, 75×55 elliptical)"
+},
+"cat": "fsm",
+"tech": "voicecoil",
+"status": "available",
+"specs": {
+"tilt": {
+"v": "±1° / ±1.5° / ±3° / ±5° 四档",
+"s": "S168",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 87
+},
+"bandwidth": {
+"v": "闭环 -3 dB@1 mrad：1 英寸 ±1° 档 800/600 Hz（2.3/5 mm 镜厚）；±5° 档 400/300 Hz；2 英寸 ±1° 档 650/500/350 Hz",
+"s": "S168",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11",
+"n": 800
+},
+"response": {
+"v": "阶跃@1 mrad：1 英寸 1 – 2.5 ms；2/3 英寸 1.5 – 8 ms",
+"s": "S168",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"resolution": {
+"v": "1 – 7 μrad（随角度档）",
+"s": "S168",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"repeatability": {
+"v": "1.5 – 10 μrad RMSE",
+"s": "S168",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+},
+"mirror": {
+"v": "25 / 50 / 75 mm 圆镜，75×55 mm 椭圆；金/银/介质膜；立式或法兰安装",
+"s": "S168",
+"c": "high",
+"t": "mfr",
+"chk": "2026-12-11"
+}
+},
+"apps": {
+"zh": "成像吊舱、光束指向、激光通信、光电跟踪",
+"en": "Imaging pods, beam pointing, laser comms, EO tracking"
+},
+"docs": [
+{
+"t": "官网参数表",
+"u": "https://www.raycon-tech.cn/display/773570.html",
+"k": "spec"
+}
+],
+"verified": "2026-12-11",
+"vs": [
+"p-dtt35sgs"
+]
 }
 ],
 "alerts": [
@@ -11595,6 +12359,14 @@
 "target": "simit",
 "zh": "MEMS 快反镜报道年份未在来源摘录中注明，待核实",
 "en": "Year of MEMS FSM report not stated in source excerpt"
+},
+{
+"at": "2026-12-11T10:00",
+"by": "Claude",
+"action": "update",
+"target": "yinguan, natsu, hans, aigtek, simit, ioe, jena, dimi, pant, ruikongxin, sanying, optotune, xuankong",
+"zh": "数据表核查：逐家查官网下载区与产品页。新增隐冠手册 PDF 与 C7、A-303 两个产品；Optotune、jena 换成官方 PDF 数据表（jena 闭环 ±18 mrad 已核实）；安泰 ATA-67100 即官网 ATA-7100，链接官方手册；攀特按官网规格表更正（推力 3600 N、刚度 90 N/μm，平台数据错列）；迪米、瑞控信、三英补齐官网规格表；三英 NS-RB 补 STEP 模型；中科院两个样机不计入数据表统计；纳兹与炫控确无公开数据表。",
+"en": "Datasheet audit: checked each maker's download area and product pages. Added YiNGUAN handbook PDFs plus C7 and A-303 products; Optotune and jena now link official PDF datasheets (jena ±18 mrad closed loop verified); Aigtek ATA-67100 is ATA-7100 on the official site, manual linked; PANT corrected from its official table (3600 N blocking force, 90 N/µm — the listing had shifted columns); Dimi, Ruikongxin and Sanying now link official spec tables; Sanying NS-RB STEP models added; the two CAS prototypes are excluded from the count; Natsu and Xuankong genuinely publish no datasheet."
 }
 ],
 "prices": [
@@ -12605,6 +13377,111 @@
 "st": "ok",
 "zh": "2026-12-09 读取官网规格表",
 "en": "Spec table read from official page 2026-12-09"
+},
+"S158": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S159": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S160": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S161": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S162": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S163": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S164": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S165": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S166": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S167": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S168": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S169": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S170": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S171": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S172": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S173": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S174": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S175": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S176": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
+},
+"S177": {
+"st": "ok",
+"zh": "2026-12-11 读取（第三方平台托管的厂家文件）",
+"en": "Read 2026-12-11 (maker file hosted by a third-party platform)"
+},
+"S178": {
+"st": "ok",
+"zh": "2026-12-11 官网/文件读取",
+"en": "Read from official page/file 2026-12-11"
 }
 },
 "seo": {
