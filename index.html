@@ -181,7 +181,7 @@ const CO=()=>lang==='zh'?'：':(lang==='fr'?' : ':': ');
 const LE=a=>lang==='zh'?a[0]:E(a[1]);
 const FRW=w=>lang==='fr'?w.map(([h,it])=>[E(h),it.map(E)]):w;
 const T={
- dash:['首页概览','Dashboard'],comp:['竞争对手数据库','Competitors'],prod:['产品与参数对比','Products & specs'],map:['市场定位地图','Market map'],gap:['机会与差距分析','Gaps & opportunities'],seo:['SEO 与社媒','SEO & social'],trk:['趋势跟踪','Tracking'],bc:['销售作战卡','Battlecards'],src:['资料来源与证据库','Sources & evidence'],admin:['数据更新后台','Admin'],plan:['方案与计划','Plan & template'],
+ dash:['首页概览','Dashboard'],comp:['竞争对手数据库','Competitors'],prod:['产品与参数对比','Products & specs'],map:['市场定位地图','Market map'],gap:['机会与差距分析','Gaps & opportunities'],seo:['SEO 与社媒','SEO & social'],trk:['趋势跟踪','Tracking'],bc:['销售作战卡','Battlecards'],src:['资料来源与证据库','Sources & evidence'],admin:['数据更新后台','Admin'],plan:['行动计划','Action plan'],
  na:['未公开','Not publicly available'],role:['角色','Role'],
  r_admin:['管理员','Admin'],r_analyst:['分析师','Analyst'],r_sales:['销售','Sales'],r_viewer:['只读','Viewer'],
  c_self:['赛得航','Saidehang'],c_direct:['直接竞争','Direct'],c_indirect:['间接竞争','Indirect'],c_aspirational:['标杆型','Aspirational'],c_emerging:['新兴/自研','Emerging / in-house'],c_channel:['渠道型','Channel'],
@@ -587,7 +587,7 @@ function vSeo(){
 /* ---------- tracking (weekly snapshots, see tracking/README.md) ---------- */
 let TRK=null,trkState='idle',trkWeek='';
 function loadTrk(){if(trkState!=='idle')return;trkState='loading';
-  fetch('data/tracking/history.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{TRK=j;trkState='ok';if(/^#tracking/.test(location.hash))soft()}).catch(()=>{trkState='err';if(/^#tracking/.test(location.hash))soft()})}
+  fetch('data/tracking/history.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{TRK=j;trkState='ok';if(/^#(tracking|plan)/.test(location.hash))soft()}).catch(()=>{trkState='err';if(/^#(tracking|plan)/.test(location.hash))soft()})}
 const GENERIC=p=>!/赛得航|Cedrat/i.test(p.q);
 function trkKpi(w,dev){const s=w&&w.serp&&w.serp[dev];if(!s)return null;const kws=TRK.kw;const c=id=>kws.filter(k=>s.kws[k]&&s.kws[k].status==='ok');
   const ok=c();const code=(id,k)=>((s.kws[k]||{}).codes||{})[id]||'';
@@ -710,23 +710,35 @@ function vAdmin(){
 }
 
 /* ---------- plan ---------- */
+const GOALS=[['baidu','被百度找到','Get found on Baidu'],['ai','被 AI 回答提到','Get named in AI answers'],['compete','应对竞争对手','Answer the competition'],['measure','衡量效果','Measure it']];
+const AST=[['todo','待办','To do'],['doing','进行中','Doing'],['done','完成','Done']];
+const actState=id=>{const o=overlay['a:'+id];return (o&&o.data)||{}};
+function actNow(m){const en=lang!=='zh';const w=TRK?TRK.weeks[TRK.weeks.length-1]:{serp:{},ai:{}};const k=TRK&&trkKpi(w,'mobile'),ai=TRK&&trkAi(w,'wenxin');
+  if(m==='kwAny'&&k)return en?E`Now: present on ${k.any}/${TRK.kw.length} keywords, own site on page 1 for ${k.own} (mobile, ${w.week})`:`现在：出现在 ${k.any}/${TRK.kw.length} 个词，官网进首页 ${k.own} 个（移动端，${w.week}）`;
+  if(m==='aiGen'&&ai)return en?E`Now: ${ai.self}/${ai.n} generic AI questions name Saidehang (${w.week})`:`现在：${ai.n} 个通用 AI 问题中 ${ai.self} 个提到赛得航（${w.week}）`;
+  if(m==='brand'&&TRK&&w.serp.mobile){const r=w.serp.mobile.kws['赛得航'];const ok=r&&((r.codes||{}).saidehang||'').includes('o');return ok?(en?E('Now: saidehang.com shows for 赛得航'):'现在：搜“赛得航”能看到官网'):(en?E`Now: saidehang.com not in the top 10 for 赛得航 (${w.week})`:`现在：搜“赛得航”前 10 条没有官网（${w.week}）`)}
+  if(m==='ds'){const l=data().prods.filter(p=>p.mfr==='saidehang');return en?E`Now: ${l.filter(pdfSheet).length}/${l.length} Saidehang products with a downloadable PDF in this database`:`现在：本库中赛得航 ${l.length} 个产品有 ${l.filter(pdfSheet).length} 个可下载 PDF`}
+  if(m==='aicaigou'){const on=Object.values(SEED.seo.serp.saidehang||{}).some(v=>v.includes('b'));return on?'':(en?E('Now: not listed on Aicaigou'):'现在：未入驻爱采购')}
+  if(m==='tongji'){const a=((SEED.seo.audit||{}).sites||{}).saidehang;return a?(a.tongji?'':(en?E('Now: no Baidu analytics; Google Tag Manager loaded'):'现在：无百度统计；加载 Google Tag Manager')):''}
+  return ''}
 function vPlan(){
-  const {comps}=data();const g=k=>comps.filter(c=>c.cls===k).map(c=>`<a href="#c/${esc(c.id)}">${esc(nm(c))}</a>`).join('、');
-  const W=lang!=='zh'?FRW([
-   ['Week 1 — Close the high-threat gaps',['Transcribe full Saidehang datasheets (DTT, APA, PPA, CCBµ, PLa) into the database','Capture CoreMorrow FSM detail pages model by model (loaded resonance, temperature, controller)','Find Shanghai Maikai website and products']],
-   ['Week 2 — Voice coil and defence',['Capture DH Wisdom FSM-7xx/8xx detail pages','Profile Ruikongxin: website, listing status, key products','Check Dimi, Nadong, Xuankong, Maiweixin legal names via business registry']],
-   ['Week 3 — Customers and prices',['Interview 5 sales/BD colleagues to calibrate positioning scores','Collect competitor quotes from lost or open deals (record as estimates)','Map past tender winners as competitors-and-customers']],
-   ['Week 4 — Sales enablement',['Review battlecards with sales; add real objections','Set monthly refresh owners; first trade-show and WeChat scan','Present to management; agree priority markets']]]):[
-   ['第 1 周 — 补齐高威胁对手',['把赛得航完整数据表（DTT、APA、PPA、CCBμ、PLa）录入数据库','逐型号抓取芯明天快反镜详情页（带载谐振、温度、控制器）','查找上海麦锴官网与产品']],
-   ['第 2 周 — 音圈与国防方向',['抓取巅慧 FSM-7xx/8xx 详情页参数','补全瑞控信档案：官网、上市状态、主要产品','通过工商信息核实迪米、纳动、炫控纬度、迈微信全称']],
-   ['第 3 周 — 客户与价格',['访谈 5 位销售/BD 同事，校准定位评分','从丢单或在谈项目收集对手报价（标为估计值）','梳理历史中标单位：既是对手也是潜在客户']],
-   ['第 4 周 — 销售赋能',['与销售共同审阅作战卡，补充真实异议','指定每月更新负责人；首次展会与微信公众号扫描','向管理层汇报，确定优先市场']]];
-  return `<h1>${esc(t('plan'))}</h1><p class="lede">${lang!=='zh'?E('The information architecture, competitor list, data template and 30-day research plan behind this site. The site itself is the dashboard and comparison mock-up.'):'本站背后的信息架构、竞争者清单、数据模板与 30 天研究计划。本站本身即为首页与对比表的样机。'}</p>
+  loadTrk();const {comps}=data();const g=k=>comps.filter(c=>c.cls===k).map(c=>`<a href="#c/${esc(c.id)}">${esc(nm(c))}</a>`).join('、');const en=lang!=='zh';const A=SEED.actions||[];const edit=!!db&&can('sales');
+  const st=a=>actState(a.id).status||'todo';const cnt=k=>A.filter(a=>st(a)===k).length;
+  const lnk=h=>`<a href="${esc(h)}">${esc({'#seo':t('seo'),'#tracking':t('trk'),'#gaps':t('gap'),'#battlecards':t('bc')}[h]||(h.startsWith('#c/')?sn(compById(h.slice(3)))||h:h))}</a>`;
+  const card=a=>{const s=actState(a.id),now=actNow(a.metric);const done=st(a)==='done';
+   return `<div class="panel${done?'':' tint'}" style="${done?'opacity:.7':''}"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><h3 style="margin:0">${esc(L(a.t))}</h3><span class="tag" style="white-space:nowrap">${esc((x=>en?E`Effort: ${x}`:'工作量：'+x)({S:en?E('Small'):'小',M:en?E('Medium'):'中',L:en?E('Large'):'大'}[a.effort]))}</span></div>
+    <p class="note" style="margin:6px 0">${esc(L(a.why))}</p>${now?`<p style="margin:6px 0"><b>${esc(now)}</b></p>`:''}
+    <div class="filters" style="margin-top:8px">${edit?`<select data-act="${esc(a.id)}" data-f="status" aria-label="${en?E('Status'):'状态'}">${AST.map(([k,z,e])=>`<option value="${k}" ${st(a)===k?'selected':''}>${esc(en?E(e):z)}</option>`).join('')}</select><input data-act="${esc(a.id)}" data-f="owner" value="${esc(s.owner||'')}" placeholder="${en?E('Owner'):'负责人'}" style="max-width:11em">`:`<span class="tag">${esc((x=>en?E(x[2]):x[1])(AST.find(x=>x[0]===st(a))))}</span>${s.owner?` <span class="note">${esc(s.owner)}</span>`:''}`}<span class="note">${a.ev.map(lnk).join(' · ')}</span></div></div>`};
+  return `<h1>${esc(t('plan'))}</h1><p class="lede">${en?E('What to do next to be found on Baidu, be named in AI answers and answer the competition. Every action cites the evidence behind it and the number in Tracking that should move.'):'下一步做什么：被百度找到、被 AI 回答提到、应对竞争对手。每项行动都附有依据，以及“趋势跟踪”中应当变化的数字。'}</p>
+  <div class="kpis">${AST.map(([k,z,e])=>`<div class="kpi"><b>${cnt(k)}</b><span>${esc(en?E(e):z)}</span></div>`).join('')}</div>
+  ${edit?'':`<p class="note">${en?E('Status and owner can be changed by sales role and above in the Claude-hosted version of this site.'):'销售及以上角色可在 Claude 托管版网站中修改状态和负责人。'}</p>`}
+  ${GOALS.map(([g,z,e])=>{const l=A.filter(a=>a.goal===g);return l.length?`<section><h2>${esc(en?E(e):z)}</h2><div class="grid2 even">${l.map(card).join('')}</div></section>`:''}).join('')}
+  <details style="margin-top:18px"><summary>${en?E('About this site: structure, competitor groups and data template'):'关于本站：结构、竞争者分组与数据模板'}</summary>
   <section class="grid2 even" style="margin-top:12px"><div><h2>${lang!=='zh'?E('1. Information architecture'):'1. 信息架构'}</h2><div class="tree"><ul>${VIEWS.map(([id,k,min])=>`<li><a href="#${id}">${esc(t(k))}</a> <span class="note">— ${esc(t('r_'+Object.keys(RANK)[min]))}+</span></li>`).join('')}<li>${lang!=='zh'?E('Competitor profile page (#c/id)'):'竞争者档案页（#c/编号）'}</li></ul></div>
    <h3 style="margin-top:14px">${lang!=='zh'?E('Data model'):'数据模型'}</h3><p class="note">${lang!=='zh'?E('Sources → Competitors → Products → Spec values (each value: text, number, source id, confidence, claim type). Shared overlays, flags, change log and roles are stored with the page.'):'来源 → 竞争者 → 产品 → 参数值（每个值：文本、数值、来源ID、可信度、声明类型）。共享覆盖层、标记、变更记录与角色随页面保存。'}</p></div>
   <div><h2>${lang!=='zh'?E('2. Competitors by group'):'2. 竞争者分组'}</h2><dl class="kv"><dt>${esc(t('c_direct'))}</dt><dd>${g('direct')}</dd><dt>${esc(t('c_indirect'))}</dt><dd>${g('indirect')}</dd><dt>${esc(t('c_emerging'))}</dt><dd>${g('emerging')}</dd><dt>${esc(t('c_aspirational'))}</dt><dd>${g('aspirational')}</dd><dt>${esc(t('c_channel'))}</dt><dd>${g('channel')}</dd></dl></div></section>
   <section><h2>${lang!=='zh'?E('3. Data-entry template'):'3. 数据录入模板'}</h2><div class="grid2 even"><div class="panel"><h3>${lang!=='zh'?E('Competitor record'):'竞争者记录'}</h3><p class="note">${esc(COMP_FIELDS.join(' · '))}</p></div><div class="panel"><h3>${lang!=='zh'?E('Product record'):'产品记录'}</h3><p class="note">${esc(PROD_FIELDS.join(' · '))}</p></div></div><p class="note">${lang!=='zh'?E('Download blank CSV templates from Admin.'):'空白 CSV 模板可在“数据更新后台”下载。'}</p></section>
-  <section><h2>${lang!=='zh'?E('4. Prioritised 30-day research plan'):'4. 前 30 天研究计划'}</h2><div class="weeks">${W.map(([h,items])=>`<div class="week"><h3>${esc(h)}</h3><ul>${items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div></section>`;
+  </details>`;
 }
 const COMP_FIELDS=['id','name_zh','name_en','class','threat','threat_rationale','company_type','region','categories','website','wechat','linkedin','contact','hq_manufacturing','ownership_parent','founded','employees','rd','capacity','business_model','industries','product_lines','portfolio_depth','differentiators','certifications','export','channels','support','pricing','price_tier','service_position','news','swot_s','swot_w','swot_o','swot_t','score_tech','score_local','evidence_claim','evidence_source_id','last_verified'];
 const PROD_FIELDS=['id','manufacturer_id','model','name_zh','name_en','category','technology','status',...SPEC.flatMap(([k])=>[k,k+'_source',k+'_confidence',k+'_claim_type']),'applications','customers','price','lead_time','china_availability','vs_saidehang_models','advantages','disadvantages','docs','last_verified'];
@@ -757,6 +769,8 @@ function toast(m){let el=$('#toast');if(!el){el=document.createElement('div');el
 
 /* ---------- events ---------- */
 function afterRender(view){
+  document.querySelectorAll('[data-act]').forEach(el=>el.addEventListener('change',async e=>{if(!db)return;const id=el.dataset.act,f=el.dataset.f;const cur={...actState(id),[f]:el.value.trim()};
+    try{await db.doc('records/a_'+id).set({key:'a:'+id,kind:'action',data:cur,deleted:false,by:me.id,at:nowIso()});await logChange('update','action:'+id,f+'='+cur[f]);toast(lang!=='zh'?E('Saved'):'已保存')}catch(err){toast((lang!=='zh'?E('Could not save: '):'无法保存：')+(err&&err.code||'error'))}}));
   const tw=$('#trkWeek');if(tw)tw.addEventListener('change',e=>{trkWeek=e.target.value;route()});const tx=$('#trkXlsx');if(tx)tx.addEventListener('click',exportTrk);
   if(view==='dashboard'||view==='map')drawPos();
   const rebindComp=()=>{const box=$('#compList');if(box)box.innerHTML=compTable()};

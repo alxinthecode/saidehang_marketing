@@ -12383,6 +12383,14 @@
 "target": "seo",
 "zh": "删除“官网技术体检”10 分制：它只检查基本元素是否存在，赛得航得 10/10 却几乎没有排名，属误导。改为：阻碍项清单（通过/不通过，无总分）、与对手的内容差距、赛得航官网逐项整改清单。",
 "en": "Dropped the 10-point website check: it only tested whether basic elements exist, so Saidehang scored 10/10 while ranking for almost nothing — misleading. Replaced with a blockers list (pass/fail, no total), the content gap against rivals, and a page-level fix list for saidehang.com."
+},
+{
+"at": "2026-12-11T13:00",
+"by": "Claude",
+"action": "add",
+"target": "plan",
+"zh": "“方案与计划”改为“行动计划”：16 项有证据支撑的行动（百度可见度、AI 回答、竞争应对、衡量），团队可在页面上更新状态与负责人。原 30 天研究计划已大部分完成，移除。",
+"en": "“Plan & template” became “Action plan”: 16 evidence-based actions (Baidu visibility, AI answers, competition, measurement) whose status and owner the team can update on the page. The original 30-day research plan, mostly done, was removed."
 }
 ],
 "prices": [
@@ -14583,5 +14591,318 @@
 "zh": "赛得航（CEDRAT TECHNOLOGIES）：DTT 快反镜工作温度 -50~+65 °C（DTT15XS）；PHARAO（2003，CNES）与 ATLID（EarthCARE）在轨；APA® 放大型促动器（如 APA400MML 368 μm / 201 N，APA120ML 129 μm / 1400 N），寿命 >10¹⁰ 次；上海本地团队。",
 "en": "Saidehang (CEDRAT TECHNOLOGIES): DTT FSMs −50…+65 °C (DTT15XS); PHARAO (2003, CNES) and ATLID (EarthCARE) flight heritage; APA® amplified actuators (e.g. APA400MML 368 µm/201 N, APA120ML 129 µm/1400 N), >10¹⁰ cycles; Shanghai team."
 }
+},
+"actions": [
+{
+"id": "b1",
+"goal": "baidu",
+"effort": "S",
+"metric": "kwAny",
+"t": {
+"zh": "在快反镜产品页的标题、H1、描述和正文中使用“快反镜 / 压电快反镜”",
+"en": "Use 快反镜 / 压电快反镜 in FSM page titles, H1s, descriptions and text",
+"fr": "Utiliser 快反镜 / 压电快反镜 dans les titres, H1, descriptions et textes des pages FSM"
+},
+"why": {
+"zh": "抽查的 4 个产品页中“快反镜”出现 0 次，网站用的是“快速转向镜”；百度移动端 9 个品类词中赛得航官网 0 个进入首页（12 月 11 日）。",
+"en": "The word appears 0 times on the 4 product pages checked; the site says 快速转向镜. On mobile Baidu, saidehang.com is on page 1 for 0 of 9 category keywords (11 Dec).",
+"fr": "Le terme apparaît 0 fois sur les 4 pages produits vérifiées ; le site dit 快速转向镜. Sur Baidu mobile, saidehang.com est en page 1 pour 0 des 9 mots-clés de catégorie (11 déc.)."
+},
+"ev": [
+"#seo",
+"#tracking"
+]
+},
+{
+"id": "b2",
+"goal": "baidu",
+"effort": "M",
+"metric": "ds",
+"t": {
+"zh": "在每个产品页放中文数据表 PDF",
+"en": "Put a Chinese datasheet PDF on every product page",
+"fr": "Mettre une fiche technique PDF en chinois sur chaque page produit"
+},
+"why": {
+"zh": "抽查的产品页没有 PDF 链接；本库中赛得航 13 个产品只有 7 个有公开数据表。安泰、隐冠、Optotune 都提供下载。",
+"en": "The product pages checked have no PDF link; in this database only 7 of 13 Saidehang products have a public datasheet. Aigtek, YiNGUAN and Optotune offer downloads.",
+"fr": "Les pages produits vérifiées n’ont aucun lien PDF ; dans cette base, seuls 7 des 13 produits Saidehang ont une fiche publique. Aigtek, YiNGUAN et Optotune proposent des téléchargements."
+},
+"ev": [
+"#seo",
+"#gaps"
+]
+},
+{
+"id": "b3",
+"goal": "baidu",
+"effort": "S",
+"metric": "tongji",
+"t": {
+"zh": "中文站去掉 Google Tag Manager，装百度统计",
+"en": "Remove Google Tag Manager from the Chinese site; install Baidu Tongji",
+"fr": "Retirer Google Tag Manager du site chinois ; installer Baidu Tongji"
+},
+"why": {
+"zh": "官网加载 googletagmanager.com（在中国被屏蔽）；未装百度统计，所以无法知道中国访客量。检查的 11 家对手中 8 家装了百度统计。",
+"en": "The site loads googletagmanager.com (blocked in China) and has no Baidu analytics, so Chinese visits cannot be counted. 8 of 11 rivals checked use Baidu analytics.",
+"fr": "Le site charge googletagmanager.com (bloqué en Chine) et n’a pas Baidu Tongji : les visites chinoises ne sont pas mesurables. 8 des 11 concurrents vérifiés l’utilisent."
+},
+"ev": [
+"#seo"
+]
+},
+{
+"id": "b4",
+"goal": "baidu",
+"effort": "S",
+"metric": "brand",
+"t": {
+"zh": "百度搜索资源平台：验证 saidehang.com、抓取诊断、提交站点地图和旧域名改版",
+"en": "Baidu Webmaster: verify saidehang.com, run a crawl test, submit the sitemap and the old-domain site move",
+"fr": "Baidu Webmaster : vérifier saidehang.com, tester l’exploration, soumettre le plan du site et la migration de l’ancien domaine"
+},
+"why": {
+"zh": "搜索“赛得航”时，移动端前 10 条没有 saidehang.com（12 月 11 日）；电脑端曾显示旧域名 cedrat-technologies.cn。非中文浏览器会被跳转到 /en/，需确认百度蜘蛛拿到的是中文页。",
+"en": "Searching 赛得航 on mobile Baidu, saidehang.com is not in the top 10 (11 Dec); desktop showed the old domain cedrat-technologies.cn. Non-Chinese browsers are redirected to /en/: confirm Baiduspider gets the Chinese page.",
+"fr": "En cherchant 赛得航 sur Baidu mobile, saidehang.com n’est pas dans les 10 premiers (11 déc.) ; l’ordinateur affichait l’ancien domaine cedrat-technologies.cn. Les navigateurs non chinois sont redirigés vers /en/ : vérifier que Baiduspider reçoit la page chinoise."
+},
+"ev": [
+"#tracking",
+"#seo"
+]
+},
+{
+"id": "b5",
+"goal": "baidu",
+"effort": "S",
+"metric": "brand",
+"t": {
+"zh": "认领爱企查企业页，补全官网、简介和母公司信息",
+"en": "Claim the Aiqicha company page and add website, description and parent company",
+"fr": "Revendiquer la fiche entreprise Aiqicha et y ajouter site, présentation et maison mère"
+},
+"why": {
+"zh": "百度搜“赛得航”时排在官网位置的是企业信息页，显示“企业待认领”（12 月 11 日）。",
+"en": "For the query 赛得航, Baidu shows the company-registry card marked “企业待认领” (unclaimed) where the website should be (11 Dec).",
+"fr": "Pour la requête 赛得航, Baidu affiche la fiche du registre marquée « 企业待认领 » (non revendiquée) à la place du site (11 déc.)."
+},
+"ev": [
+"#tracking"
+]
+},
+{
+"id": "b6",
+"goal": "baidu",
+"effort": "S",
+"metric": "kwAny",
+"t": {
+"zh": "首页 H1 和栏目标题加入品类词；修正 PPA80L 描述错误",
+"en": "Put category words in the homepage H1 and section titles; fix the PPA80L description error",
+"fr": "Mettre des mots de catégorie dans le H1 et les titres de rubrique ; corriger la description du PPA80L"
+},
+"why": {
+"zh": "首页 H1 只有公司名；PPA80L 描述中有“刚度 2 N/µm, 41”。",
+"en": "The homepage H1 is only the company name; the PPA80L description reads “刚度 2 N/µm, 41”.",
+"fr": "Le H1 de l’accueil ne contient que le nom de l’entreprise ; la description du PPA80L indique « 刚度 2 N/µm, 41 »."
+},
+"ev": [
+"#seo"
+]
+},
+{
+"id": "b7",
+"goal": "baidu",
+"effort": "M",
+"metric": "aicaigou",
+"t": {
+"zh": "入驻百度爱采购，上架主力型号",
+"en": "List the main models on Baidu Aicaigou",
+"fr": "Référencer les principaux modèles sur Baidu Aicaigou"
+},
+"why": {
+"zh": "爱采购版块出现在 9 个品类词中的 8 个，芯明天在其中标价展示（如 P33 ¥2.6 万/台）。",
+"en": "The Aicaigou block appears on 8 of 9 category keywords; CoreMorrow shows priced listings there (e.g. P33 at ¥26,000 per unit).",
+"fr": "Le bloc Aicaigou apparaît sur 8 des 9 mots-clés ; CoreMorrow y affiche des offres avec prix (p. ex. P33 à 26 000 ¥ l’unité)."
+},
+"ev": [
+"#seo",
+"#c/coremorrow"
+]
+},
+{
+"id": "b8",
+"goal": "baidu",
+"effort": "L",
+"metric": "kwAny",
+"t": {
+"zh": "按关键词写中文应用文章与选型问答，扩充可收录内容",
+"en": "Write Chinese application notes and selection Q&As per keyword to grow indexable content",
+"fr": "Rédiger des notes d’application et des FAQ de sélection en chinois par mot-clé"
+},
+"why": {
+"zh": "赛得航约 113 个中文网址，芯明天约 2,100、安泰约 1,100、PI 中国约 850。",
+"en": "About 113 Chinese URLs for Saidehang versus ~2,100 for CoreMorrow, ~1,100 for Aigtek and ~850 for PI China.",
+"fr": "Environ 113 URL chinoises pour Saidehang contre ~2 100 pour CoreMorrow, ~1 100 pour Aigtek et ~850 pour PI Chine."
+},
+"ev": [
+"#seo"
+]
+},
+{
+"id": "a1",
+"goal": "ai",
+"effort": "M",
+"metric": "aiBrand",
+"t": {
+"zh": "建立或补全百度百科词条：赛得航科技、Cedrat Technologies",
+"en": "Create or complete Baidu Baike entries for 赛得航科技 and Cedrat Technologies",
+"fr": "Créer ou compléter les fiches Baidu Baike de 赛得航科技 et Cedrat Technologies"
+},
+"why": {
+"zh": "百度 AI 回答把百度百科列为来源；“Cedrat Technologies”的 AI 摘要引用百度百科。",
+"en": "Baidu AI answers list Baidu Baike as a source; the AI summary for “Cedrat Technologies” cites Baike.",
+"fr": "Les réponses IA de Baidu citent Baidu Baike comme source ; le résumé IA pour « Cedrat Technologies » s’appuie sur Baike."
+},
+"ev": [
+"#tracking"
+]
+},
+{
+"id": "a2",
+"goal": "ai",
+"effort": "S",
+"metric": "aiBrand",
+"t": {
+"zh": "所有中文资料开头写清母公司实力：1977 年成立、PHARAO（2003，CNES）、ATLID（EarthCARE）在轨",
+"en": "Open every Chinese profile with the parent's track record: founded 1977, PHARAO (2003, CNES), ATLID (EarthCARE) in orbit",
+"fr": "Ouvrir chaque présentation chinoise par l’historique de la maison mère : fondée en 1977, PHARAO (2003, CNES), ATLID (EarthCARE) en orbite"
+},
+"why": {
+"zh": "百度 AI 回答“赛得航和芯明天对比”时称两者“不是同一量级”，依据是 2025 年成立、注册资本 350 万元；回答“赛得航科技怎么样”时说“公开评价几乎为零”（12 月 11 日）。",
+"en": "Asked to compare Saidehang and CoreMorrow, Baidu AI said they are “not in the same league”, citing the 2025 registration and ¥3.5M capital; for “赛得航科技怎么样” it said there are almost no public reviews (11 Dec).",
+"fr": "Interrogée sur Saidehang face à CoreMorrow, l’IA de Baidu a répondu qu’ils ne sont « pas du même niveau », en citant l’immatriculation 2025 et 3,5 M¥ de capital ; pour « 赛得航科技怎么样 », elle dit qu’il n’existe presque aucun avis public (11 déc.)."
+},
+"ev": [
+"#tracking"
+]
+},
+{
+"id": "a3",
+"goal": "ai",
+"effort": "M",
+"metric": "aiGen",
+"t": {
+"zh": "在百家号、知乎、微信公众号发布快反镜/促动器选型文章（带完整测试条件）",
+"en": "Publish FSM and actuator selection articles on Baijiahao, Zhihu and WeChat, with full test conditions",
+"fr": "Publier des articles de sélection FSM et actionneurs sur Baijiahao, Zhihu et WeChat, avec conditions d’essai complètes"
+},
+"why": {
+"zh": "9 个通用问题中只有 1 个提到赛得航；AI 引用的来源多为百家号、微信公众号文章和行业报告。",
+"en": "Only 1 of 9 generic questions names Saidehang; the sources the AI cites are mostly Baijiahao and WeChat articles and market reports.",
+"fr": "Seule 1 des 9 questions génériques cite Saidehang ; les sources citées par l’IA sont surtout des articles Baijiahao et WeChat et des rapports de marché."
+},
+"ev": [
+"#tracking"
+]
+},
+{
+"id": "a4",
+"goal": "ai",
+"effort": "M",
+"metric": "aiGen",
+"t": {
+"zh": "发布“Cedrat Technologies 中国子公司赛得航”的新闻稿，让中英文名在报道中关联",
+"en": "Issue a press release tying “Cedrat Technologies” to “赛得航” so reports link the two names",
+"fr": "Publier un communiqué reliant « Cedrat Technologies » et « 赛得航 » pour que les médias associent les deux noms"
+},
+"why": {
+"zh": "AI 引用的行业报告名单里有 Cedrat Technologies，但回答里没有出现“赛得航”。",
+"en": "A market report cited by the AI lists Cedrat Technologies among piezo FSM makers, yet the answer does not mention 赛得航.",
+"fr": "Un rapport de marché cité par l’IA liste Cedrat Technologies parmi les fabricants de FSM piézo, mais la réponse ne mentionne pas 赛得航."
+},
+"ev": [
+"#tracking"
+]
+},
+{
+"id": "a5",
+"goal": "ai",
+"effort": "M",
+"metric": "aiGen",
+"t": {
+"zh": "针对“卫星激光通信快反镜”“宇航级快反镜”发布在轨案例与鉴定数据",
+"en": "Publish flight heritage and qualification data aimed at 卫星激光通信快反镜 and 宇航级快反镜",
+"fr": "Publier l’héritage en vol et les données de qualification ciblant 卫星激光通信快反镜 et 宇航级快反镜"
+},
+"why": {
+"zh": "这两个问题的 AI 回答列出麦锴、芯明天、瑞控信及其在轨说法，没有赛得航。",
+"en": "For these two questions the AI lists MEXpert, CoreMorrow and Ruikongxin with their in-orbit claims, and not Saidehang.",
+"fr": "Pour ces deux questions, l’IA cite MEXpert, CoreMorrow et Ruikongxin avec leurs références en orbite, et pas Saidehang."
+},
+"ev": [
+"#tracking",
+"#c/maikai"
+]
+},
+{
+"id": "c1",
+"goal": "compete",
+"effort": "S",
+"metric": "none",
+"t": {
+"zh": "销售话术：面对“高端选 PI”，定位为欧洲方案 + 上海本地支持",
+"en": "Sales line against “PI for high end”: the European option with local Shanghai support",
+"fr": "Argument commercial face à « PI pour le haut de gamme » : l’option européenne avec support local à Shanghai"
+},
+"why": {
+"zh": "多数通用问题的 AI 回答把 PI 作为高端或进口首选。",
+"en": "Most generic AI answers name PI as the high-end or import choice.",
+"fr": "La plupart des réponses IA génériques désignent PI comme le choix haut de gamme ou d’import."
+},
+"ev": [
+"#c/pi",
+"#battlecards"
+]
+},
+{
+"id": "c2",
+"goal": "compete",
+"effort": "M",
+"metric": "none",
+"t": {
+"zh": "对芯明天：用带载谐振、闭环行程和鉴定数据回应其卫星案例与爱采购价格",
+"en": "Against CoreMorrow: answer its satellite references and Aicaigou prices with loaded resonance, closed-loop stroke and qualification data",
+"fr": "Face à CoreMorrow : répondre à ses références satellites et prix Aicaigou par la résonance chargée, la course en boucle fermée et les données de qualification"
+},
+"why": {
+"zh": "AI 回答引用芯明天的“夸父一号”等案例；爱采购上有其标价型号。",
+"en": "AI answers quote CoreMorrow's Kuafu-1 and similar references; it lists priced models on Aicaigou.",
+"fr": "Les réponses IA citent les références de CoreMorrow (Kuafu-1, etc.) ; elle affiche des modèles avec prix sur Aicaigou."
+},
+"ev": [
+"#c/coremorrow",
+"#battlecards"
+]
+},
+{
+"id": "m1",
+"goal": "measure",
+"effort": "S",
+"metric": "none",
+"t": {
+"zh": "每月 5 日看“趋势跟踪”并更新本页状态",
+"en": "On the 5th of each month, review the Tracking tab and update statuses here",
+"fr": "Le 5 de chaque mois, consulter l’onglet Suivi et mettre à jour les statuts ici"
+},
+"why": {
+"zh": "月度扫描在每月 5 日自动运行。",
+"en": "The monthly scan runs automatically on the 5th.",
+"fr": "L’analyse mensuelle s’exécute automatiquement le 5."
+},
+"ev": [
+"#tracking"
+]
 }
+]
 }
