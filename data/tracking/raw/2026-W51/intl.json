@@ -1,0 +1,150 @@
+{
+ "at": "2026-12-14",
+ "note": "free model service, no web search",
+ "items": [
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p1",
+   "q": "压电快反镜哪家好",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p2",
+   "q": "国产快反镜厂家有哪些",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p3",
+   "q": "卫星激光通信快反镜供应商",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p4",
+   "q": "宇航级快反镜",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p5",
+   "q": "放大型压电促动器哪家好",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p6",
+   "q": "压电陶瓷驱动器品牌推荐",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p7",
+   "q": "压电控制器厂家推荐",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p8",
+   "q": "同步辐射用压电促动器 真空 无磁 怎么选",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p9",
+   "q": "芯明天和PI哪个好",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p10",
+   "q": "赛得航和芯明天对比",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p11",
+   "q": "赛得航科技怎么样",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "openai/gpt-4.1-mini",
+   "pid": "p12",
+   "q": "Cedrat Technologies 压电快反镜",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p1",
+   "q": "压电快反镜哪家好",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p2",
+   "q": "国产快反镜厂家有哪些",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p3",
+   "q": "卫星激光通信快反镜供应商",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p4",
+   "q": "宇航级快反镜",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p5",
+   "q": "放大型压电促动器哪家好",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p6",
+   "q": "压电陶瓷驱动器品牌推荐",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p7",
+   "q": "压电控制器厂家推荐",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p8",
+   "q": "同步辐射用压电促动器 真空 无磁 怎么选",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p9",
+   "q": "芯明天和PI哪个好",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p10",
+   "q": "赛得航和芯明天对比",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p11",
+   "q": "赛得航科技怎么样",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  },
+  {
+   "model": "deepseek/DeepSeek-V3-0324",
+   "pid": "p12",
+   "q": "Cedrat Technologies 压电快反镜",
+   "err": "SyntaxError: Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  }
+ ]
+}
