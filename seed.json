@@ -5990,7 +5990,8 @@
 "u": "https://directindustry.com/prod/cedrat-technologies/product-54728-407645.html",
 "k": "page"
 }
-]
+],
+"form": "amplified"
 },
 {
 "id": "p-apa60sm",
@@ -6032,7 +6033,8 @@
 "u": "https://directindustry.com/prod/cedrat-technologies/product-54728-407658.html",
 "k": "page"
 }
-]
+],
+"form": "amplified"
 },
 {
 "id": "p-apa400mml",
@@ -6079,7 +6081,8 @@
 "u": "https://epaper.kek.jp/medsi2018/papers/thopma01.pdf",
 "k": "paper"
 }
-]
+],
+"form": "amplified"
 },
 {
 "id": "p-apa600m",
@@ -6131,7 +6134,8 @@
 "u": "https://directindustry.com/prod/cedrat-technologies/product-54728-1461861.html",
 "k": "page"
 }
-]
+],
+"form": "amplified"
 },
 {
 "id": "p-apa500l",
@@ -6167,7 +6171,8 @@
 "u": "https://directindustry.com/prod/cedrat-technologies/product-54728-1461991.html",
 "k": "page"
 }
-]
+],
+"form": "amplified"
 },
 {
 "id": "p-apa120ml",
@@ -6203,7 +6208,8 @@
 "u": "https://www.directindustry.com/prod/cedrat-technologies/product-54728-1461957.html",
 "k": "page"
 }
-]
+],
+"form": "amplified"
 },
 {
 "id": "p-ppa80l",
@@ -6284,7 +6290,8 @@
 "u": "https://pdf.directindustry.com/pdf/cedrat-technologies/ppa80l/54728-846227.html",
 "k": "datasheet"
 }
-]
+],
+"form": "stack"
 },
 {
 "id": "p-ca45",
@@ -6462,7 +6469,9 @@
 "u": "http://www.coremorrow.com/en/proshow-20-295-1.html",
 "k": "page"
 }
-]
+],
+"map": false,
+"mapWhy": "variant summary row; models are plotted individually"
 },
 {
 "id": "p-cm-sat",
@@ -6531,7 +6540,9 @@
 "u": "http://www.coremorrow.com/en/newsshow-66-1232-1.html",
 "k": "page"
 }
-]
+],
+"map": false,
+"mapWhy": "news item, custom build"
 },
 {
 "id": "p-cm-tt24",
@@ -7587,7 +7598,8 @@
 "k": "datasheet"
 }
 ],
-"verified": "2026-12-08"
+"verified": "2026-12-08",
+"form": "amplified"
 },
 {
 "id": "p-cm-p06-105",
@@ -7658,7 +7670,8 @@
 "k": "datasheet"
 }
 ],
-"verified": "2026-12-08"
+"verified": "2026-12-08",
+"form": "amplified"
 },
 {
 "id": "p-cm-p06-120",
@@ -7729,7 +7742,8 @@
 "k": "datasheet"
 }
 ],
-"verified": "2026-12-08"
+"verified": "2026-12-08",
+"form": "amplified"
 },
 {
 "id": "p-cm-p06-400",
@@ -7800,7 +7814,8 @@
 "k": "datasheet"
 }
 ],
-"verified": "2026-12-08"
+"verified": "2026-12-08",
+"form": "amplified"
 },
 {
 "id": "p-cm-p06-550",
@@ -7871,7 +7886,8 @@
 "k": "datasheet"
 }
 ],
-"verified": "2026-12-08"
+"verified": "2026-12-08",
+"form": "amplified"
 },
 {
 "id": "p-cm-p06-2000",
@@ -7977,7 +7993,8 @@
 "k": "datasheet"
 }
 ],
-"verified": "2026-12-08"
+"verified": "2026-12-08",
+"form": "amplified"
 },
 {
 "id": "p-cm-e53",
@@ -8182,7 +8199,8 @@
 "u": "https://www.ygbdt.com/productshow-290-661-1.html",
 "k": "page"
 }
-]
+],
+"form": "stack"
 },
 {
 "id": "p-natsu-vc",
@@ -9594,7 +9612,8 @@
 "u": "https://dm-pzt.cn/sys-pd/170.html",
 "k": "spec"
 }
-]
+],
+"form": "stack"
 },
 {
 "id": "p-dimi-amp",
@@ -9673,7 +9692,10 @@
 "u": "https://www.dm-pzt.cn/h-col-333.html",
 "k": "spec"
 }
-]
+],
+"map": false,
+"mapWhy": "series range, not one model",
+"form": "amplified"
 },
 {
 "id": "p-dimi-drv",
@@ -9816,7 +9838,8 @@
 "u": "https://www.made-in-china.com/product/Amplified-Piezoelectric-Actuator-Piezoelectric-Stack-Actuator-Ptj1501010406-cxLrgDlPvBkT.html",
 "k": "page"
 }
-]
+],
+"form": "stack"
 },
 {
 "id": "p-rkx-efc",
@@ -10939,7 +10962,9 @@
 ],
 "mfr": "pi",
 "status": "available",
-"verified": "2026-12-09"
+"verified": "2026-12-09",
+"form": "amplified",
+"forceType": "push"
 },
 {
 "id": "p-pi-p603",
@@ -11054,7 +11079,9 @@
 ],
 "mfr": "pi",
 "status": "available",
-"verified": "2026-12-09"
+"verified": "2026-12-09",
+"form": "amplified",
+"forceType": "push"
 },
 {
 "id": "p-pi-p604",
@@ -11146,7 +11173,9 @@
 ],
 "mfr": "pi",
 "status": "available",
-"verified": "2026-12-09"
+"verified": "2026-12-09",
+"form": "amplified",
+"forceType": "push"
 },
 {
 "id": "p-pi-p845",
@@ -11245,7 +11274,8 @@
 ],
 "mfr": "pi",
 "status": "available",
-"verified": "2026-12-09"
+"verified": "2026-12-09",
+"form": "stack"
 },
 {
 "id": "p-pi-p216",
@@ -11341,7 +11371,8 @@
 ],
 "mfr": "pi",
 "status": "available",
-"verified": "2026-12-09"
+"verified": "2026-12-09",
+"form": "stack"
 },
 {
 "id": "p-pi-e727",
@@ -11591,7 +11622,8 @@
 "verified": "2026-12-11",
 "vs": [
 "p-ppa80l"
-]
+],
+"form": "stack"
 },
 {
 "id": "p-yg-a303",

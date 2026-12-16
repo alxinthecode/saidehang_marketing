@@ -419,9 +419,40 @@ function vMap(){
   const others=data().comps.filter(c=>!c.self);
   return `<h1>${esc(t('map'))}</h1><p class="lede">${lang!=='zh'?E('Who plays where, by technology and by customer sector.'):'按技术路线与客户行业看谁在哪里竞争。'}</p>
   <div class="panel"><div class="fig" id="posFig" style="min-height:460px"></div><p class="note">${lang!=='zh'?E('Analyst first-pass scores (assumption). Quadrant labels describe the position, not a verdict.'):'分析师初评（假设）。象限名称描述位置，不是结论。'}</p></div>
+  ${specMapsHtml()}
   <section><h2>${lang!=='zh'?E('Category × technology'):'品类 × 技术路线'}</h2><div class="scroll"><table class="fitgrid"><thead><tr><th>${lang!=='zh'?E('Company'):'公司'}</th>${CATS.map(k=>`<th>${esc(t('k_'+k))}</th>`).join('')}<th>${lang!=='zh'?E('Technologies seen'):'已见技术'}</th></tr></thead><tbody>${data().comps.map(c=>{const techs=[...new Set(data().prods.filter(p=>p.mfr===c.id).map(p=>t('x_'+p.tech)))];return `<tr><td><a href="#c/${esc(c.id)}">${esc(nm(c))}</a></td>${CATS.map(k=>`<td class="c">${(c.cats||[]).includes(k)?`<span class="fitcell f2" title="✓"></span>`:`<span class="fitcell f0"></span>`}</td>`).join('')}<td>${esc(techs.join('、')||'—')}</td></tr>`}).join('')}</tbody></table></div></section>
   <section><h2>${lang!=='zh'?E('Customer-fit heatmap'):'客户行业匹配热力图'}</h2><div class="scroll"><table class="fitgrid"><thead><tr><th></th>${SECT.map(k=>`<th style="white-space:normal;min-width:5.5em">${esc(t('s_'+k))}</th>`).join('')}</tr></thead><tbody>${data().comps.filter(c=>Object.keys(c.fit||{}).length).map(c=>`<tr><td><a href="#c/${esc(c.id)}">${esc(nm(c))}</a></td>${SECT.map(k=>`<td class="c"><span class="fitcell f${(c.fit||{})[k]||0}"></span></td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="note">${lang!=='zh'?E('Based on sectors each company states publicly; dark = stated focus, light = some evidence.'):'依据各公司公开声明的应用行业；深色=主要方向，浅色=有一定证据。'}</p></section>`;
 }
+const SPECPAL=['var(--coral)','var(--blue)','var(--amber)','var(--violet)','#5f8f2a','#c2185b','#00838f','#8d6e63','#546e7a','#ef6c00'];
+const nOf=(p,k)=>{const v=(p.specs||{})[k];return v&&typeof v.n==='number'&&v.n>0?v.n:null};
+function resCond(v){const t=String(v||'');const iu=t.search(/空载|unloaded/i),il=t.search(/带载|负载|带.{0,12}镜|loaded/i);if(iu<0&&il<0)return 'unknown';if(iu<0)return 'loaded';if(il<0)return 'unloaded';return iu<il?'unloaded':'loaded'}
+function specPts(kind){const prods=data().prods.filter(p=>p.status!=='dev'&&p.map!==false);
+  if(kind==='fsm')return prods.filter(p=>p.cat==='fsm'&&['piezo','mems'].includes(p.tech)&&nOf(p,'tilt')&&nOf(p,'resonance')).map(p=>({p,x:nOf(p,'tilt'),y:nOf(p,'resonance'),shape:resCond(p.specs.resonance.v),xv:p.specs.tilt.v,yv:p.specs.resonance.v}));
+  return prods.filter(p=>p.cat==='act'&&p.form==='amplified'&&nOf(p,'stroke')&&nOf(p,'load')).map(p=>({p,x:nOf(p,'stroke'),y:nOf(p,'load'),shape:p.forceType==='push'?'push':'blocking',xv:p.specs.stroke.v,yv:p.specs.load.v}))}
+function specMapsHtml(){const en=lang!=='zh';const f=specPts('fsm'),a=specPts('act');const cnt=(l,id)=>l.filter(x=>x.p.mfr===id).length;
+  const sideFsm=data().prods.filter(p=>p.mfr==='saidehang'&&p.cat==='fsm').length,sideAct=data().prods.filter(p=>p.mfr==='saidehang'&&p.cat==='act'&&p.form==='amplified').length;
+  const cov=(l,side,tot)=>en?E`${l.length} models from ${new Set(l.map(x=>x.p.mfr)).size} companies. Saidehang: ${cnt(l,'saidehang')} of the ${tot} such models in this database have both figures.`:`${l.length} 个型号，${new Set(l.map(x=>x.p.mfr)).size} 家公司。赛得航：本库 ${tot} 个同类型号中有 ${cnt(l,'saidehang')} 个同时登记了这两个参数。`;
+  return `<section><h2>${en?E('Product parameter maps'):'产品参数地图'}</h2><p class="note">${en?E('Each dot is one model, placed by the manufacturer\'s published figures; hover a dot for the model and the exact figure. No scores or judgment. Only models with both figures in this database are shown, so coverage limits what you see.'):'每个点是一个具体型号，坐标为厂商公开的参数；鼠标停在点上可看型号和原始数值。不打分、不含主观判断。只显示本库中两个参数都已登记的型号，所以覆盖范围决定了图上能看到什么。'}</p>
+   <div class="grid2 even"><div class="panel"><h3 style="margin-top:0">${en?E('Fast steering mirrors (piezo and MEMS): tilt range vs resonance'):'快反镜（压电与 MEMS）：偏转角 vs 谐振频率'}</h3><div class="fig" id="specFsm" style="min-height:340px"></div><div class="note" id="specFsmLeg"></div><p class="note">${esc(cov(f,'saidehang',sideFsm))} ${en?E('● unloaded resonance · ○ with mirror (loaded) · ■ condition not stated. Loaded and unloaded figures are not directly comparable.'):'● 空载谐振 · ○ 带镜（带载）· ■ 未注明条件。空载与带载数据不能直接比较。'}</p></div>
+   <div class="panel"><h3 style="margin-top:0">${en?E('Amplified piezo actuators: stroke vs force'):'放大型压电促动器：行程 vs 出力'}</h3><div class="fig" id="specAct" style="min-height:340px"></div><div class="note" id="specActLeg"></div><p class="note">${esc(cov(a,'saidehang',sideAct))} ${en?E('● blocking force · ○ maximum push force (lever types; not a blocking force, not directly comparable). Pre-stressed stacks are a different product type and are not shown.'):'● 阻挡力 · ○ 最大推力（杠杆型；不是阻挡力，不能直接比较）。预紧叠堆属于另一类产品，未显示。'}</p></div></div></section>`}
+function drawSpec(id,pts,ax){const s=$('#'+id),leg=$('#'+id+'Leg');if(!s)return;const en=lang!=='zh';
+  const comps=[...new Set(pts.map(q=>q.p.mfr))].sort((a,b)=>(b==='saidehang')-(a==='saidehang')||pts.filter(q=>q.p.mfr===b).length-pts.filter(q=>q.p.mfr===a).length);
+  const col={};let k=0;comps.forEach(c=>{col[c]=c==='saidehang'?'var(--ok)':SPECPAL[k++%SPECPAL.length]});
+  if(leg)leg.innerHTML=comps.map(c=>`<span style="display:inline-flex;align-items:center;gap:4px;margin-right:12px"><svg width="10" height="10"><circle cx="5" cy="5" r="4.5" fill="${col[c]}"/></svg>${esc(sn(compById(c))||c)} (${pts.filter(q=>q.p.mfr===c).length})</span>`).join('');
+  const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const m={l:52,r:14,t:12,b:40};
+    const lx=v=>Math.log10(v),X=v=>m.l+(lx(v)-lx(ax.x0))/(lx(ax.x1)-lx(ax.x0))*(W-m.l-m.r),Y=v=>H-m.b-(lx(v)-lx(ax.y0))/(lx(ax.y1)-lx(ax.y0))*(H-m.t-m.b);
+    const ticks=(a0,a1)=>{const o=[];for(let e=Math.floor(lx(a0));e<=Math.ceil(lx(a1));e++)for(const d of [1,2,5]){const v=d*10**e;if(v>=a0&&v<=a1)o.push(v)}return o};
+    const fmt=v=>v>=1000?(v/1000)+'k':String(v);
+    const g=ticks(ax.x0,ax.x1).map(v=>`<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)"/><text x="${X(v)}" y="${H-m.b+15}" text-anchor="middle" font-size="11" fill="var(--mute)">${fmt(v)}</text>`).join('')+ticks(ax.y0,ax.y1).map(v=>`<line y1="${Y(v)}" y2="${Y(v)}" x1="${m.l}" x2="${W-m.r}" stroke="var(--line)"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--mute)">${fmt(v)}</text>`).join('');
+    const dots=pts.filter(q=>q.x>=ax.x0&&q.x<=ax.x1&&q.y>=ax.y0&&q.y<=ax.y1).sort((a,b)=>(a.p.mfr==='saidehang')-(b.p.mfr==='saidehang')).map(q=>{const cx=X(q.x),cy=Y(q.y),c=col[q.p.mfr],self=q.p.mfr==='saidehang',r=self?7:5;
+      const tip=`${sn(compById(q.p.mfr))} · ${typeof q.p.model==='string'?q.p.model:L(q.p.model)}\n${ax.xl}: ${q.xv}\n${ax.yl}: ${q.yv}`;
+      const shp=q.shape==='unknown'?`<rect x="${cx-r}" y="${cy-r}" width="${2*r}" height="${2*r}" fill="${c}" stroke="var(--card)" stroke-width="1.5"/>`:(q.shape==='loaded'||q.shape==='push')?`<circle cx="${cx}" cy="${cy}" r="${r}" fill="var(--card)" stroke="${c}" stroke-width="2.5"/>`:`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${c}" stroke="${self?'var(--ink)':'var(--card)'}" stroke-width="${self?2:1.5}"/>`;
+      return `<g><title>${esc(tip)}</title>${shp}</g>`}).join('');
+    s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(ax.xl+' / '+ax.yl)}" style="font-family:inherit">${g}${dots}<text x="${W-m.r}" y="${H-4}" text-anchor="end" font-size="12" fill="var(--mute)">${esc(ax.xl)} →</text><text transform="translate(13 ${m.t}) rotate(-90)" text-anchor="end" font-size="12" fill="var(--mute)">${esc(ax.yl)} →</text></svg>`};
+  const ro=new ResizeObserver(draw);ro.observe(s);(window.__ros=window.__ros||[]).push(ro);draw()}
+function drawSpecMaps(){(window.__ros||[]).forEach(r=>r.disconnect());window.__ros=[];const en=lang!=='zh';
+  drawSpec('specFsm',specPts('fsm'),{x0:1,x1:50,y0:300,y1:20000,xl:en?E('Tilt range (mrad, log)'):'偏转角（mrad，对数）',yl:en?E('Resonance (Hz, log)'):'谐振频率（Hz，对数）'});
+  drawSpec('specAct',specPts('act'),{x0:30,x1:3000,y0:1,y1:5000,xl:en?E('Stroke (µm, log)'):'行程（µm，对数）',yl:en?E('Force (N, log)'):'出力（N，对数）'})}
 function drawPos(){
   const s=$('#posFig');if(!s)return;
   const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
@@ -773,6 +804,7 @@ function afterRender(view){
     try{await db.doc('records/a_'+id).set({key:'a:'+id,kind:'action',data:cur,deleted:false,by:me.id,at:nowIso()});await logChange('update','action:'+id,f+'='+cur[f]);toast(lang!=='zh'?E('Saved'):'已保存')}catch(err){toast((lang!=='zh'?E('Could not save: '):'无法保存：')+(err&&err.code||'error'))}}));
   const tw=$('#trkWeek');if(tw)tw.addEventListener('change',e=>{trkWeek=e.target.value;route()});const tx=$('#trkXlsx');if(tx)tx.addEventListener('click',exportTrk);
   if(view==='dashboard'||view==='map')drawPos();
+  if(view==='map')drawSpecMaps();
   const rebindComp=()=>{const box=$('#compList');if(box)box.innerHTML=compTable()};
   ['q','cat','sector','cls','type','threat','region'].forEach(k=>{const el=$('#f_'+k);if(el)el.addEventListener(k==='q'?'input':'change',e=>{filt[k]=e.target.value;rebindComp()})});
   ['q','cat','tech','mfr','doc'].forEach(k=>{const el=$('#p_'+k);if(el)el.addEventListener(k==='q'?'input':'change',e=>{pf[k]=e.target.value;$('#prodList').innerHTML=prodTable(filteredProds(),true);if(k==='mfr'){const ps=$('#prices');if(ps)ps.outerHTML=priceSection()}})});
