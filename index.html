@@ -213,6 +213,7 @@ const VIEWS=[['dashboard','dash',0],['competitors','comp',0],['products','prod',
 let SEED=null,overlay={},flags=[],dbLog=[],roles={},members=[],me={id:null,owner:false,edit:false},realRole='viewer',preview='',db=null,user=null,downloads=null,dbState='idle',names={};
 const role=()=>preview||realRole;
 const can=r=>RANK[role()]>=RANK[r];
+const canExp=()=>!db||can('sales');
 
 function data(){
   const comps=SEED.competitors.map(c=>overlay['c:'+c.id]&&!overlay['c:'+c.id].deleted?overlay['c:'+c.id].data:c).filter(c=>!(overlay['c:'+c.id]&&overlay['c:'+c.id].deleted));
@@ -324,7 +325,7 @@ function compTable(){
 /* ---------- competitors ---------- */
 function vComp(){
   return `<h1>${esc(t('comp'))}</h1><p class="lede">${(()=>{const o=data().comps.filter(c=>!c.self);const dt=o.filter(c=>c.profile==='detailed').length;return lang!=='zh'?E`${o.length} players: ${dt} full profiles, ${o.length-dt} shorter profiles. Click a row for the profile.`:`共 ${o.length} 家：${dt} 家详细档案，${o.length-dt} 家基础档案。点击行查看档案。`})()}</p>${compFilters()}<div id="compList">${compTable()}</div>
-  <div class="filters">${can('sales')?`<button class="btn" id="expCompCsv">${esc(t('csv'))}</button><button class="btn" id="expAllXlsx">${esc(t('xlsx'))}</button>`:''}</div>`;
+  <div class="filters">${canExp()?`<button class="btn" id="expCompCsv">${esc(t('csv'))}</button><button class="btn" id="expAllXlsx">${esc(t('xlsx'))}</button>`:''}</div>`;
 }
 function vProfile(id){
   const c=compById(id);if(!c)return `<p class="msg warn">${lang!=='zh'?E('Not found.'):'未找到该公司。'}</p>`;
@@ -387,7 +388,7 @@ function vProd(){
    <select id="p_tech"><option value="">${lang!=='zh'?E('Technology'):'技术'}: ${esc(t('all'))}</option>${['piezo','voicecoil','mems','galvo','electronics'].map(k=>`<option value="${k}" ${pf.tech===k?'selected':''}>${esc(t('x_'+k))}</option>`).join('')}</select>
    <select id="p_mfr"><option value="">${lang!=='zh'?E('Maker'):'厂商'}: ${esc(t('all'))}</option>${mfrs.map(m=>`<option value="${esc(m)}" ${pf.mfr===m?'selected':''}>${esc(nm(compById(m)))}</option>`).join('')}</select>
    <select id="p_doc"><option value="">${esc(t('ds'))}: ${esc(t('all'))}</option><option value="yes" ${pf.doc==='yes'?'selected':''}>${lang!=='zh'?E('With datasheet'):'有数据表'}</option><option value="no" ${pf.doc==='no'?'selected':''}>${esc(t('nods'))}</option></select>
-   ${can('sales')?`<button class="btn" id="expProdCsv">${esc(t('csv'))}</button><button class="btn" id="expAllXlsx">${esc(t('xlsx'))}</button>`:''}</div>
+   ${canExp()?`<button class="btn" id="expProdCsv">${esc(t('csv'))}</button><button class="btn" id="expAllXlsx">${esc(t('xlsx'))}</button>`:''}</div>
   <div id="prodList">${prodTable(filteredProds(),true)}</div>
   <div class="cmpbar" id="cmpBar" ${sel.length?'':'hidden'}><span>${esc(t('selected'))} ${sel.length}/5</span><span style="display:flex;gap:8px"><button class="btn" id="cmpClear">${esc(t('clear'))}</button><a class="btn" href="#products/compare" style="text-decoration:none">${esc(t('compare'))}</a></span></div>
   <section id="cmpOut">${sel.length>=2?cmpTable(sel):`<p class="note">${lang!=='zh'?E('Select 2–5 products to see the comparison here.'):'选择 2–5 个产品后，在此显示对比表。'}</p>`}</section>
@@ -398,7 +399,7 @@ function priceSection(){
   return `<section id="prices"><h2>${lang!=='zh'?E('Price intelligence'):'价格情报'}</h2>
   <p class="lede">${lang!=='zh'?E('Every price links to the page it was read from. Chinese makers publish almost no prices: domestic platforms say "negotiable", and the only public numbers are CoreMorrow\'s export list prices (indicative, not transaction prices). The most reliable domestic prices are university and government tender awards, which list brand, model and unit price.'):'每个价格都链接到读取它的原页面。国内厂商几乎不公开价格：国内平台一律“面议”，目前唯一公开的数字是芯明天在出口 B2B 平台的挂牌价（参考价，非成交价）。最可靠的国内价格来源是高校与政府采购的中标/成交公告，其中会列出品牌、型号和单价。'}</p>
   ${rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>${lang!=='zh'?E('Maker'):'厂商'}</th><th>${lang!=='zh'?E('Item'):'产品'}</th><th>${lang!=='zh'?E('Model'):'型号'}</th><th>${lang!=='zh'?E('Price'):'价格'}</th><th>${lang!=='zh'?E('Price type'):'价格类型'}</th><th>${lang!=='zh'?E('Source'):'来源'}</th></tr></thead><tbody>${rows.map(r=>`<tr><td data-l="${lang!=='zh'?E('Maker'):'厂商'}">${esc(sn(compById(r.mfr))||r.mfr)}</td><td data-l="${lang!=='zh'?E('Item'):'产品'}">${esc(L(r.item))}${r.note?`<br><span class="note">${esc(L(r.note))}</span>`:''}</td><td data-l="${lang!=='zh'?E('Model'):'型号'}">${esc(r.model)}</td><td data-l="${lang!=='zh'?E('Price'):'价格'}" class="num"><b>${esc(r.price)}</b><i class="conf ${esc(r.c)}" title="${esc(r.c)}"></i></td><td data-l="${lang!=='zh'?E('Price type'):'价格类型'}">${esc(t('pt_'+r.type))}</td><td data-l="${lang!=='zh'?E('Source'):'来源'}">${srcLink(r.s)}</td></tr>`).join('')}</tbody></table></div>`:`<p class="note">${lang!=='zh'?E('No price points for this maker yet.'):'该厂商暂无价格数据。'}</p>`}
-  ${can('sales')?`<div class="filters"><button class="btn" id="expPriceCsv">${lang!=='zh'?E('Export prices (CSV)'):'导出价格（CSV）'}</button></div>`:''}</section>`;
+  ${canExp()?`<div class="filters"><button class="btn" id="expPriceCsv">${lang!=='zh'?E('Export prices (CSV)'):'导出价格（CSV）'}</button></div>`:''}</section>`;
 }
 function cmpTable(ids){
   const ps=ids.map(id=>data().prods.find(p=>p.id===id)).filter(Boolean);
@@ -658,7 +659,7 @@ function vTrack(arg){
   const rv=[...(TRK.reviews||[])].reverse();
   return `<h1>${esc(t('trk'))}</h1>
   <p class="lede">${en?E('Monthly snapshots of where Saidehang shows up on Baidu and in AI answers, compared with rivals; weekly checks of competitor websites and of this database. Every snapshot is saved, so changes after new content or channel work show up as a trend.'):'每月快照：赛得航在百度搜索和 AI 回答中出现在哪里、与对手相比如何；每周检查对手官网和本数据库。每次快照都会保存，因此新内容或渠道动作带来的变化会以趋势呈现。'}</p>
-  <div class="filters"><label>${en?E('Week'):'周次'} <select id="trkWeek">${weeks.map(w=>`<option ${w===W.week?'selected':''}>${esc(w)}</option>`).join('')}</select></label> <span class="note">${en?E`Latest data: ${esc(W.date||'—')}`:`最新数据：${esc(W.date||'—')}`}</span> ${can('sales')?`<button class="btn" id="trkXlsx">${esc(t('xlsx'))}</button>`:''}</div>
+  <div class="filters"><label>${en?E('Week'):'周次'} <select id="trkWeek">${weeks.map(w=>`<option ${w===W.week?'selected':''}>${esc(w)}</option>`).join('')}</select></label> <span class="note">${en?E`Latest data: ${esc(W.date||'—')}`:`最新数据：${esc(W.date||'—')}`}</span> ${canExp()?`<button class="btn" id="trkXlsx">${esc(t('xlsx'))}</button>`:''}</div>
   <div class="kpis">${kpM?k(`${kpM.any}/${nk}`,en?E('Saidehang present (mobile Baidu)'):'赛得航出现（百度移动端）'):''}${kpM?k(`${kpM.own}/${nk}`,en?E('Own site on page 1 (mobile)'):'官网进首页（移动端）'):''}${kpP?k(`${kpP.any}/${nk}`,en?E('Saidehang present (desktop)'):'赛得航出现（电脑端）'):''}${kpM?k(`${kpM.cm}/${nk}`,en?E('CoreMorrow present (mobile)'):'芯明天出现（移动端）'):''}${ai?k(`${ai.self}/${ai.n}`,en?E('Generic AI questions naming Saidehang'):'提到赛得航的通用 AI 问题'):''}${dq?k(`${dq.datasheet.pdf+dq.datasheet.specOnly}/${dq.datasheet.of}`,en?E('Products with datasheet or spec table'):'有数据表或参数表的产品'):''}</div>
   <section class="grid2 even" style="margin-top:12px"><div><h2>${en?E('Baidu page 1: category keywords'):'百度首页：品类词'}</h2>${lineChart(ser,weeks,nk)}</div><div><h2>${en?E('Baidu AI search answers'):'百度 AI 搜索回答'}</h2>${lineChart(aiSer,weeks,Math.max(ai?ai.n:9,1))}<p class="note">${en?E('Generic questions only (the ones that do not name Saidehang or Cedrat). AI answers vary from run to run, so read the trend over several months.'):'仅统计通用问题（问题本身不含赛得航或 Cedrat）。AI 回答每次都会变化，应看几个月的趋势。'}</p></div></section>
   <section><h2>${en?E`Keywords — week ${esc(W.week)}`:`关键词——${esc(W.week)}`}</h2><div class="scroll"><table class="stack"><thead><tr><th>${en?E('Keyword'):'关键词'}</th><th>${en?E('Saidehang (mobile)'):'赛得航（移动端）'}</th>${sp?`<th>${en?E('Saidehang (desktop)'):'赛得航（电脑端）'}</th>`:''}<th>${en?E('Baidu AI summary names'):'百度 AI 摘要提到'}</th><th>${en?E('Rivals present'):'在场的对手'}</th></tr></thead><tbody>${kwRows}</tbody></table></div>
